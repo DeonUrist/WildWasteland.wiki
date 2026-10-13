@@ -1,5 +1,835 @@
 [
   {
+    "title": "Character Body",
+    "page": "Character-Body",
+    "module": "PlayerBody",
+    "framework": "Body",
+    "status": "Testing",
+    "f6": "`[PlayerBody] Character`, `BodyFirstPerson`, `FirstPersonArms`, `FirstPersonArmSkin`",
+    "f7": "Player body & animation → Body & model, First person",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Equipment On Body",
+    "page": "Equipment-On-Body",
+    "module": "PlayerBody",
+    "framework": "Body",
+    "status": "Testing",
+    "f6": "`[PlayerBody] EquipmentOnBody`",
+    "f7": "Player body & animation → Body & model",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Female Pain Sounds",
+    "page": "Female-Pain-Sounds",
+    "module": "PlayerBody",
+    "framework": "Body",
+    "status": "Testing",
+    "f6": "`[PlayerBody] FemalePainSounds`",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Pick Assist",
+    "page": "Pick-Assist",
+    "module": "PlayerBody",
+    "framework": "Body",
+    "status": "Testing",
+    "f6": "`[PlayerBody] PickAssist`",
+    "f7": "Player body & animation → Camera",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Blast Lance From Car",
+    "page": "Blast-Lance-From-Car",
+    "module": "PlayerBody",
+    "framework": "Body",
+    "status": "Testing",
+    "f6": "`[PlayerBody / Vehicles] LanceIgnoresOwnCar`",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Third Person Camera",
+    "page": "Third-Person-Camera",
+    "module": "PlayerBody",
+    "framework": "Camera",
+    "status": "Testing",
+    "f6": "`[PlayerBody] ThirdPerson`, `ToggleObserving`, `DynamicCrosshair`",
+    "f7": "Player body & animation → Camera",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Camera Culling",
+    "page": "Camera-Culling",
+    "module": "PlayerBody",
+    "framework": "Camera",
+    "status": "Testing",
+    "f6": "`[PlayerBody / Camera culling] CameraCulling`, `CameraCullingInVehicles`",
+    "f7": "Player body & animation → Camera",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Smooth Weapon Sway",
+    "page": "Smooth-Weapon-Sway",
+    "module": "PlayerBody",
+    "framework": "Camera",
+    "status": "Testing",
+    "f6": "`[PlayerBody] SmoothWeaponSway`",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "First Person Jump Legs",
+    "page": "First-Person-Jump-Legs",
+    "module": "PlayerBody",
+    "framework": "Camera",
+    "status": "Done",
+    "f6": "`[PlayerBody] FirstPersonJumpLegs`",
+    "f7": "Player body & animation → First person",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Player Animations",
+    "page": "Player-Animations",
+    "module": "PlayerBody",
+    "framework": "Animation",
+    "status": "Testing",
+    "f6": "`[PlayerBody] Enabled`",
+    "f7": "Player body & animation → Animation tuning",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Smooth Aim Down Sights",
+    "page": "Smooth-Aim-Down-Sights",
+    "module": "PlayerBody",
+    "framework": "Animation",
+    "status": "Testing",
+    "f6": "`[PlayerBody] SmoothAimDownSights`",
+    "f7": "Player body & animation → Camera",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Animation Framework",
+    "page": "Animation-Framework",
+    "module": "PlayerBody",
+    "framework": "Animation",
+    "status": "Testing",
+    "f6": "`[PlayerBody] Enabled`",
+    "f7": "Player body & animation → Animation framework",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Weapon Pose Editor",
+    "page": "Weapon-Pose-Editor",
+    "module": "PlayerBody",
+    "framework": "Animation",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Player body & animation → Weapon pose editor (`[PlayerBody / Editors] WeaponAdjustment`)",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Climbing",
+    "page": "Climbing",
+    "module": "PlayerBody",
+    "framework": "Climbing",
+    "status": "Testing",
+    "f6": "`[PlayerBody / Climbing] Climbing`, `JumpTriggersClimbing`",
+    "f7": "Player body & animation → Climbing",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Automatic Step Up",
+    "page": "Automatic-Step-Up",
+    "module": "PlayerBody",
+    "framework": "Climbing",
+    "status": "Testing",
+    "f6": "`[PlayerBody / Climbing] AutomaticStepUp`",
+    "f7": "Player body & animation → Climbing",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Driver Seat Body",
+    "page": "Driver-Seat-Body",
+    "module": "PlayerBody",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "`[PlayerBody] ReplaceDriver`",
+    "f7": "Player body & animation → Car seat poses",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Vehicle HUD And Hotkeys",
+    "page": "Vehicle-HUD-And-Hotkeys",
+    "module": "PlayerBody",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "`[PlayerBody / Vehicles] VehicleStatusHint`, `VehicleHotkeyHint`",
+    "f7": "Player body & animation → Vehicles & ModAPI",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Ignition Key",
+    "page": "Ignition-Key",
+    "module": "PlayerBody",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "`[PlayerBody / Vehicles] IgnitionKey`",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Rustliner Doorways",
+    "page": "Rustliner-Doorways",
+    "module": "PlayerBody",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "`[PlayerBody / Vehicles] RustlinerDoorways`",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "NPC Senses",
+    "page": "NPC-Senses",
+    "module": "NPC",
+    "framework": "Detection",
+    "status": "Testing",
+    "f6": "`[NPC] EnableNpcDetection`",
+    "f7": "NPC AI & navigation → Detection",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Player Shout",
+    "page": "Player-Shout",
+    "module": "NPC",
+    "framework": "Detection",
+    "status": "Testing",
+    "f6": "`[Keys] NPC shout` (+ `NPC shout modifier`)",
+    "f7": "NPC AI & navigation → Detection",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Structure Maps",
+    "page": "Structure-Maps",
+    "module": "NPC",
+    "framework": "Navigation",
+    "status": "Testing",
+    "f6": "`[NPC] EnableNpcPathfinding`",
+    "f7": "NPC AI & navigation → Navigation & baking",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Friends Pass Through",
+    "page": "Friends-Pass-Through",
+    "module": "NPC",
+    "framework": "Navigation",
+    "status": "Testing",
+    "f6": "`[NPC] FriendsPassThrough`",
+    "f7": "NPC AI & navigation → Navigation & baking",
+    "since": "0.1.0"
+  },
+  {
+    "title": "NPC Brain",
+    "page": "NPC-Brain",
+    "module": "NPC",
+    "framework": "Brain",
+    "status": "Testing",
+    "f6": "`[NPC] EnableNpcPathfinding`",
+    "f7": "NPC AI & navigation → Brain & combat",
+    "since": "0.1.0"
+  },
+  {
+    "title": "NPC Aim And Reloads",
+    "page": "NPC-Aim-And-Reloads",
+    "module": "NPC",
+    "framework": "Brain",
+    "status": "Testing",
+    "f6": "`[NPC] NpcAim`",
+    "f7": "NPC AI & navigation → Brain & combat",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Gunmen Animations",
+    "page": "Gunmen-Animations",
+    "module": "NPC",
+    "framework": "Brain",
+    "status": "Testing",
+    "f6": "`[NPC] EnableNpcPathfinding`",
+    "f7": "NPC AI & navigation → Brain & combat (`[NPC / Brain] ApocaplayerClips`)",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Idle Behaviour",
+    "page": "Idle-Behaviour",
+    "module": "NPC",
+    "framework": "Brain",
+    "status": "Testing",
+    "f6": "`[NPC] EnableIdleBehavior`",
+    "f7": "NPC AI & navigation → Idle & movement",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Ambush Predators",
+    "page": "Ambush-Predators",
+    "module": "NPC",
+    "framework": "Brain",
+    "status": "Testing",
+    "f6": "`[NPC] Ambush`",
+    "f7": "NPC AI & navigation → Animals",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Simple Convoy Bandits",
+    "page": "Simple-Convoy-Bandits",
+    "module": "NPC",
+    "framework": "Brain",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "NPC AI & navigation → Brain & combat",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Burrowing Scorpions",
+    "page": "Burrowing-Scorpions",
+    "module": "NPC",
+    "framework": "Animals",
+    "status": "Testing",
+    "f6": "`[NPC] Burrow`",
+    "f7": "NPC AI & navigation → Animals",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Pouncing Spiders",
+    "page": "Pouncing-Spiders",
+    "module": "NPC",
+    "framework": "Animals",
+    "status": "Testing",
+    "f6": "`[NPC] Pounce`",
+    "f7": "NPC AI & navigation → Animals",
+    "since": "0.1.0"
+  },
+  {
+    "title": "NPC Dogs",
+    "page": "NPC-Dogs",
+    "module": "NPC",
+    "framework": "Animals",
+    "status": "Testing",
+    "f6": "`[NPC] DogBite`, `[NPC] DogAnimations`, `[NPC] DogsLieDown`, `[NPC] DogJumpAttack`",
+    "f7": "NPC AI & navigation → Animals",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Dog Companion Compatibility",
+    "page": "Dog-Companion-Compatibility",
+    "module": "NPC",
+    "framework": "Animals",
+    "status": "Testing",
+    "f6": "`[NPC] DogCompanionCompat`",
+    "f7": "NPC AI & navigation → Animals",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Spider Nests And Webs",
+    "page": "Spider-Nests-And-Webs",
+    "module": "NPC",
+    "framework": "Hazards",
+    "status": "Testing",
+    "f6": "`[NPC] SpiderNests`",
+    "f7": "NPC AI & navigation → Hazards (nests, webs, storms)",
+    "since": "0.1.0"
+  },
+  {
+    "title": "NPC Sandstorms",
+    "page": "NPC-Sandstorms",
+    "module": "NPC",
+    "framework": "Hazards",
+    "status": "Testing",
+    "f6": "`[NPC] Storms`",
+    "f7": "NPC AI & navigation → Hazards (nests, webs, storms)",
+    "since": "0.1.0"
+  },
+  {
+    "title": "NPC Debug Overlay",
+    "page": "NPC-Debug-Overlay",
+    "module": "NPC",
+    "framework": "Debug",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "NPC AI & navigation → AI overview / Debug (`[NPC / Debug] ShowNavigation`)",
+    "since": "0.1.0"
+  },
+  {
+    "title": "NPC Tools",
+    "page": "NPC-Tools",
+    "module": "NPC",
+    "framework": "Debug",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "NPC AI & navigation → all eight pages",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Projectiles And Tracers",
+    "page": "Projectiles-And-Tracers",
+    "module": "Guns",
+    "framework": "Tracers",
+    "status": "Testing",
+    "f6": "`[Guns] Projectiles`",
+    "f7": "Weapons & HUD → Tracers & projectiles",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Vehicle Part Damage",
+    "page": "Vehicle-Part-Damage",
+    "module": "Guns",
+    "framework": "Tracers",
+    "status": "Testing",
+    "f6": "`[Guns / Projectiles] VehicleDamage`",
+    "f7": "Weapons & HUD → Tracers & projectiles",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Guns NPC Aim",
+    "page": "Guns-NPC-Aim",
+    "module": "Guns",
+    "framework": "Tracers",
+    "status": "Testing",
+    "f6": "`[Guns] NpcAim`",
+    "f7": "Weapons & HUD → NPC aim",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Melee On Wheels",
+    "page": "Melee-On-Wheels",
+    "module": "Guns",
+    "framework": "Tracers",
+    "status": "Testing",
+    "f6": "`[Guns] MeleeOnWheels`",
+    "f7": "Weapons & HUD → Tracers & projectiles",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Melee On Corpses",
+    "page": "Melee-On-Corpses",
+    "module": "Guns",
+    "framework": "Tracers",
+    "status": "Testing",
+    "f6": "`[Guns] Projectiles`",
+    "f7": "Weapons & HUD → Tracers & projectiles (`[Guns / Melee]`)",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Monster Projectiles",
+    "page": "Monster-Projectiles",
+    "module": "Guns",
+    "framework": "Tracers",
+    "status": "Testing",
+    "f6": "`[Guns] MonsterProjectilesHitWalls`",
+    "f7": "Weapons & HUD → Bosses & orbs",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Boss Health",
+    "page": "Boss-Health",
+    "module": "Guns",
+    "framework": "Bosses",
+    "status": "Testing",
+    "f6": "`[Guns] BossHealth`",
+    "f7": "Weapons & HUD → Bosses & orbs",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Per Gun Magazines",
+    "page": "Per-Gun-Magazines",
+    "module": "Guns",
+    "framework": "Ammo",
+    "status": "Testing",
+    "f6": "`[Guns] PerGunMagazines`",
+    "f7": "Weapons & HUD → Ammo & magazines",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Hold To Unload",
+    "page": "Hold-To-Unload",
+    "module": "Guns",
+    "framework": "Ammo",
+    "status": "Testing",
+    "f6": "`[Guns] Unloading`",
+    "f7": "Weapons & HUD → Ammo & magazines",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Backpack Overflow",
+    "page": "Backpack-Overflow",
+    "module": "Guns",
+    "framework": "Ammo",
+    "status": "Testing",
+    "f6": "`[Guns] BackpackOverflow`",
+    "f7": "Weapons & HUD → Armor & overflow",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Armor Overflow",
+    "page": "Armor-Overflow",
+    "module": "Guns",
+    "framework": "Ammo",
+    "status": "Testing",
+    "f6": "`[Guns] ArmorOverflow`",
+    "f7": "Weapons & HUD → Armor & overflow",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Crosshair Styles",
+    "page": "Crosshair-Styles",
+    "module": "HUD",
+    "framework": "Crosshair",
+    "status": "Testing",
+    "f6": "`[HUD] Crosshair`",
+    "f7": "Weapons & HUD → HUD",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Selection Dot",
+    "page": "Selection-Dot",
+    "module": "HUD",
+    "framework": "Crosshair",
+    "status": "Testing",
+    "f6": "`[HUD] SelectionDot`",
+    "f7": "Weapons & HUD → HUD",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Hit Marker",
+    "page": "Hit-Marker",
+    "module": "HUD",
+    "framework": "HitFeedback",
+    "status": "Testing",
+    "f6": "`[HUD] HitMarker`",
+    "f7": "Weapons & HUD → HUD (TEST HIT / TEST HEADSHOT)",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Damage Numbers",
+    "page": "Damage-Numbers",
+    "module": "HUD",
+    "framework": "HitFeedback",
+    "status": "Testing",
+    "f6": "`[HUD] FloatingDamage`",
+    "f7": "Weapons & HUD → HUD (TEST HIT / TEST HEADSHOT)",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Headshot Sound",
+    "page": "Headshot-Sound",
+    "module": "HUD",
+    "framework": "HitFeedback",
+    "status": "Testing",
+    "f6": "`[HUD] HeadshotSound`",
+    "f7": "Weapons & HUD → HUD (TEST HEADSHOT)",
+    "since": "0.1.0"
+  },
+  {
+    "title": "HUD Tools",
+    "page": "HUD-Tools",
+    "module": "HUD",
+    "framework": "-",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Weapons & HUD → HUD",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Raider Patrols And Convoys",
+    "page": "Raider-Patrols-And-Convoys",
+    "module": "Patrols",
+    "framework": "Spawning",
+    "status": "Testing",
+    "f6": "`[Patrols] Automatic spawns`",
+    "f7": "Patrols & vehicles → Spawning & cleanup, Patrol editor",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Spawn Warning",
+    "page": "Spawn-Warning",
+    "module": "Patrols",
+    "framework": "Spawning",
+    "status": "Testing",
+    "f6": "`[Patrols] Spawn warning`",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Patrols Cleanup",
+    "page": "Patrols-Cleanup",
+    "module": "Patrols",
+    "framework": "Spawning",
+    "status": "Testing",
+    "f6": "`[Patrols] Cleanup`",
+    "f7": "Patrols & vehicles → Spawning & cleanup",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Vehicle Templates",
+    "page": "Vehicle-Templates",
+    "module": "Patrols",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Patrols & vehicles → Patrol editor, Template recorder",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Custom Paintjobs",
+    "page": "Custom-Paintjobs",
+    "module": "Patrols",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "`[Patrols] Custom paintjobs`",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Car Explosions And Wrecks",
+    "page": "Car-Explosions-And-Wrecks",
+    "module": "Patrols",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "`[Patrols] Always explode cars`",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Raider Music",
+    "page": "Raider-Music",
+    "module": "Patrols",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "`[Patrols] Raider music`",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Integrated Motorcycles",
+    "page": "Integrated-Motorcycles",
+    "module": "Patrols",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Raider Crews",
+    "page": "Raider-Crews",
+    "module": "Patrols",
+    "framework": "Crews",
+    "status": "Testing",
+    "f6": "`[Patrols] Raiders overheat`, `[Patrols] Simple convoy bandits AI`",
+    "f7": "Patrols & vehicles → Driving AI tuning",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Driving AI",
+    "page": "Driving-AI",
+    "module": "Patrols",
+    "framework": "Crews",
+    "status": "Testing",
+    "f6": "`[Patrols] Tactical driving`",
+    "f7": "Patrols & vehicles → Driving AI tuning, AI overlay & debug spawns",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Ranged Combat",
+    "page": "Ranged-Combat",
+    "module": "Patrols",
+    "framework": "Crews",
+    "status": "Testing",
+    "f6": "`[Patrols] Ranged combat`",
+    "f7": "Patrols & vehicles → Combat tuning",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Human Turrets",
+    "page": "Human-Turrets",
+    "module": "Patrols",
+    "framework": "Crews",
+    "status": "Testing",
+    "f6": "`[Patrols] Human turrets`",
+    "f7": "Seat & turret poses → Turret spot editor, Turret rider pose; Patrols & vehicles → Combat tuning",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Ram Damage",
+    "page": "Ram-Damage",
+    "module": "Patrols",
+    "framework": "Crews",
+    "status": "Testing",
+    "f6": "`[Patrols] Ram damage`, `[Patrols] Ram damage in car`",
+    "f7": "Patrols & vehicles → Combat tuning",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Patrols Melee Wheels",
+    "page": "Patrols-Melee-Wheels",
+    "module": "Patrols",
+    "framework": "Crews",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Seat And Arm Poses",
+    "page": "Seat-And-Arm-Poses",
+    "module": "Patrols",
+    "framework": "Crews",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Seat & turret poses → Driver & passenger poses, Raider arm & weapon poses, Turret rider pose",
+    "since": "0.1.0"
+  },
+  {
+    "title": "World Traffic",
+    "page": "World-Traffic",
+    "module": "Patrols",
+    "framework": "Traffic",
+    "status": "Testing",
+    "f6": "`[Patrols] World traffic`",
+    "f7": "Patrols & vehicles → World traffic",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Faction Battles",
+    "page": "Faction-Battles",
+    "module": "Patrols",
+    "framework": "Traffic",
+    "status": "Testing",
+    "f6": "`[Patrols] Faction battles`",
+    "f7": "Patrols & vehicles → World traffic",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Traffic Debug Map",
+    "page": "Traffic-Debug-Map",
+    "module": "Patrols",
+    "framework": "Traffic",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Patrols & vehicles → World traffic",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Coyote Merchants",
+    "page": "Coyote-Merchants",
+    "module": "Patrols",
+    "framework": "Merchants",
+    "status": "Testing",
+    "f6": "`[Patrols] Merchants`",
+    "f7": "Merchants → Merchants, Merchant item placement",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Merchant Item Placement",
+    "page": "Merchant-Item-Placement",
+    "module": "Patrols",
+    "framework": "Editor",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Merchants → Merchant item placement",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Patrol Editor",
+    "page": "Patrol-Editor",
+    "module": "Patrols",
+    "framework": "Editor",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Patrols & vehicles → Patrol editor",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Template Recorder",
+    "page": "Template-Recorder",
+    "module": "Patrols",
+    "framework": "Editor",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Patrols & vehicles → Template recorder",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Turret Spot Editor",
+    "page": "Turret-Spot-Editor",
+    "module": "Patrols",
+    "framework": "Editor",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Seat & turret poses → Turret spot editor",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Bus Passenger Pose Editor",
+    "page": "Bus-Passenger-Pose-Editor",
+    "module": "Patrols",
+    "framework": "Editor",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Seat & turret poses → Bus passenger pose editor",
+    "since": "0.1.0"
+  },
+  {
+    "title": "AI Overlay And Debug Spawns",
+    "page": "AI-Overlay-And-Debug-Spawns",
+    "module": "Patrols",
+    "framework": "Editor",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Patrols & vehicles → AI overlay & debug spawns",
+    "since": "0.1.0"
+  },
+  {
+    "title": "Patrols Save Data",
+    "page": "Patrols-Save-Data",
+    "module": "Patrols",
+    "framework": "Persistence",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "-",
+    "since": "0.1.0"
+  },
+  {
+    "title": "War Rig",
+    "page": "War-Rig",
+    "module": "Patrols",
+    "framework": "WarRig",
+    "status": "Testing",
+    "f6": "`[Patrols] War Rig spawns`",
+    "f7": "Patrols & vehicles → War Rig",
+    "since": "0.1.0"
+  },
+  {
+    "title": "War Rig Storm Shelter",
+    "page": "War-Rig-Storm-Shelter",
+    "module": "Patrols",
+    "framework": "WarRig",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Patrols & vehicles → War Rig",
+    "since": "0.1.0"
+  },
+  {
+    "title": "War Rig Ground Recovery",
+    "page": "War-Rig-Ground-Recovery",
+    "module": "Patrols",
+    "framework": "WarRig",
+    "status": "Testing",
+    "f6": "`[Patrols] War Rig ground recovery`",
+    "f7": "Patrols & vehicles → War Rig",
+    "since": "0.1.0"
+  },
+  {
     "title": "Women of Wasteland",
     "page": "Backlog-Candidates",
     "module": "Future",
