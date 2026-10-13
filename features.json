@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Women of Wasteland",
+    "page": "Backlog-Candidates",
+    "module": "Future",
+    "framework": "NPC / Bodies",
+    "status": "Backlog",
+    "f6": "-",
+    "f7": "-",
+    "since": "-"
+  },
+  {
+    "title": "Apocapocket",
+    "page": "Backlog-Candidates",
+    "module": "Future",
+    "framework": "Inventory",
+    "status": "Backlog",
+    "f6": "-",
+    "f7": "-",
+    "since": "-"
+  },
+  {
+    "title": "Apocaunloader (leftover)",
+    "page": "Backlog-Candidates",
+    "module": "Future",
+    "framework": "Guns / Ammo",
+    "status": "Backlog",
+    "f6": "-",
+    "f7": "-",
+    "since": "-"
+  },
+  {
+    "title": "Health Stacks",
+    "page": "Backlog-Candidates",
+    "module": "Future",
+    "framework": "Player / Items",
+    "status": "Backlog",
+    "f6": "-",
+    "f7": "-",
+    "since": "-"
+  },
+  {
+    "title": "Apocatremors",
+    "page": "Backlog-Candidates",
+    "module": "Future",
+    "framework": "NPC / Hazards",
+    "status": "Backlog",
+    "f6": "-",
+    "f7": "-",
+    "since": "-"
+  },
+  {
+    "title": "Cave Darkness",
+    "page": "Backlog-Candidates",
+    "module": "Future",
+    "framework": "Player / Camera",
+    "status": "Backlog",
+    "f6": "-",
+    "f7": "-",
+    "since": "-"
+  },
+  {
+    "title": "Ultimate Tools",
+    "page": "Backlog-Candidates",
+    "module": "Future",
+    "framework": "Vehicles / Tools",
+    "status": "Backlog",
+    "f6": "-",
+    "f7": "-",
+    "since": "-"
+  },
+  {
+    "title": "Apocaclimber (absorbed)",
+    "page": "Backlog-Candidates",
+    "module": "Future",
+    "framework": "PlayerBody / Climbing",
+    "status": "Backlog",
+    "f6": "-",
+    "f7": "-",
+    "since": "-"
+  },
+  {
+    "title": "iTween Guard",
+    "page": "Backlog-Candidates",
+    "module": "Future",
+    "framework": "Core / Fixes",
+    "status": "Backlog",
+    "f6": "-",
+    "f7": "-",
+    "since": "-"
+  }
+]

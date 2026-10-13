@@ -4,14 +4,16 @@
 |---|---|
 | Module | PlayerBody |
 | Framework | Camera |
-| Status | Testing |
+| Status | Done |
 | F6 toggle | `[PlayerBody] FirstPersonJumpLegs` |
 | F7 tools | Player body & animation → First person |
 | Source | Apocaplayer 2.3.9 (FirstPersonJump.cs) |
 | Since | 0.1.0 |
 
 ## What it does
-With the body shown in first person, the jump animation lifted the thighs so far that a knee came into view. The forward thigh lift is limited so the knees stay below the hips, looking down still shows the legs.
+Fixed in v0.1.2 (#9). Crouched jumps keep the animated body inside the crouched player capsule, so the body does not rise above the first-person camera. The animation supplies the leg bends without extra thigh or knee rotations. Landing blends back to idle or locomotion without the floating recovery bounce.
+
+The Guns module follows the final animated head position for jump headshots in both first and third person.
 
 ## How to use
 Automatic with `BodyFirstPerson` on.
@@ -19,5 +21,5 @@ Automatic with `BodyFirstPerson` on.
 ## Settings
 | Where | Setting | Default | Meaning |
 |---|---|---|---|
-| F6 | `[PlayerBody] FirstPersonJumpLegs` | true | Limit the thigh lift while jumping in first person. |
-| F7 | `[PlayerBody / First person] FirstPersonJumpKneeCorrection` | 1 | Strength 0..1. |
+| F6 | `[PlayerBody] FirstPersonJumpLegs` | true | Retained; enables verbose jump alignment diagnostics when VerboseLog is on. |
+| F7 | `[PlayerBody / First person] FirstPersonJumpKneeCorrection` | 1 | Retained for config compatibility; extra thigh correction was removed in v0.1.2. |
