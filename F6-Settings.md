@@ -38,7 +38,7 @@ Every toggle can be flipped while playing. A module's `Enabled` switch stops the
 | `[PlayerBody / Camera culling] CameraCullingInVehicles` | false | Also while driving (needs CameraCulling). |
 | `[PlayerBody / Vehicles] VehicleStatusHint` | true | Ignition off / handbrake / playing cassette with volume, top right while driving. |
 | `[PlayerBody / Vehicles] VehicleHotkeyHint` | true | The vehicle hotkeys on the left while driving (hiding them keeps the keys working). |
-| `[PlayerBody / Vehicles] IgnitionKey` | true | Adds an "Ignition" row to the game's Controls screen (default E): one press starts the engine, another stops it. Off also removes the row and the hint. |
+| `[PlayerBody / Vehicles] IgnitionKey` | true | Adds an "Ignition" row to the game's Controls screen (default E): each press performs one ignition/start panel click (ignition on, crank, then stop on standard cars). Off also removes the row and the hint. |
 | `[PlayerBody / Vehicles] RustlinerDoorways` | true | Walk through the Rustliner bus doorways without catching on the frames. |
 | `[PlayerBody / Vehicles] LanceIgnoresOwnCar` | true | A blast lance thrown from the driver's seat flies out of your own car instead of blowing up on it. |
 | `[Keys] Observe (third person)` | LeftAlt | Orbit the third-person camera (held, or toggled with ToggleObserving). |

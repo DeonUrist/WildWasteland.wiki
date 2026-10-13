@@ -164,7 +164,7 @@
     "page": "Vehicle-HUD-And-Hotkeys",
     "module": "PlayerBody",
     "framework": "Vehicles",
-    "status": "Testing",
+    "status": "Done",
     "f6": "`[PlayerBody / Vehicles] VehicleStatusHint`, `VehicleHotkeyHint`",
     "f7": "Player body & animation → Vehicles & ModAPI",
     "since": "0.1.0"
@@ -174,7 +174,7 @@
     "page": "Ignition-Key",
     "module": "PlayerBody",
     "framework": "Vehicles",
-    "status": "Testing",
+    "status": "Verified",
     "f6": "`[PlayerBody / Vehicles] IgnitionKey`",
     "f7": "-",
     "since": "0.1.0"

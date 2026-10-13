@@ -20,7 +20,7 @@ The Wild Wasteland tool window: every debug page, editor and technical setting o
 | | Car seat poses | PlayerBody | `PlayerBody / Car seat` (first-person driving offsets, camera forward, seat drop). [[Driver-Seat-Body]] |
 | | First person | PlayerBody | `PlayerBody / First person` (body offsets, chest lean, jump knee correction). |
 | | Animation tuning | PlayerBody | `PlayerBody / Animation` + `/ Animation (fallback clips)`. [[Player-Animations]] |
-| | Vehicles & ModAPI | PlayerBody | `PlayerBody / Vehicles` (HeadlightsKey), `/ ModAPI` (VerboseModApi). |
+| | Vehicles & ModAPI | PlayerBody | `PlayerBody / ModAPI` (VerboseModApi); vehicle hints use the game's Controls bindings. |
 | NPC AI & navigation | AI overview | NPC | Agents / alert / ghosts, brains (registered, engaged, think interval), structures found / baked, current bake (phase, %, ms), ms per cell, idle controllers, animation framework and Guns integration state, overlay toggles, per-job times of the module. [[NPC-Tools]] |
 | | Detection | NPC | Counts, light level and current sight, storms, shout keys; `NPC / Detection`, `NPC / Senses`. [[NPC-Senses]] |
 | | Navigation & baking | NPC | Structures, bake, ms/cell, pass-through pairs; `NPC / Nav`. [[Structure-Maps]] |
@@ -70,4 +70,4 @@ The numpad editors keep running in the game **after F7 is closed**; F7 only swit
 
 ## tools.cfg sections
 
-`[Core]`; `PlayerBody / Editors, Camera, First person, Car seat, Camera culling, Climbing, Animation, Animation (fallback clips), Model, Vehicles, ModAPI`; `NPC / Detection, Senses, Nav, Brain, NpcAim, Idle, Movement, Behaviour, Burrow, Hunt, Ambush, Pounce, Dogs, Nests, Webs, Debug`; `Guns / Tracers, Ballistics, NPC aim, Melee, Ammo`; `HUD / Hit feedback, Crosshair, Headshot sound`; `Patrols / Debug, Traffic tuning, Audio, Combat tuning, Turret pose, Driving, AI, Loot, Spawner, Cleanup, Pose, Pose.<Human>`. About 544 entries; the file is created on the first start with every default.
+`[Core]`; `PlayerBody / Editors, Camera, First person, Car seat, Camera culling, Climbing, Animation, Animation (fallback clips), Model, ModAPI`; `NPC / Detection, Senses, Nav, Brain, NpcAim, Idle, Movement, Behaviour, Burrow, Hunt, Ambush, Pounce, Dogs, Nests, Webs, Debug`; `Guns / Tracers, Ballistics, NPC aim, Melee, Ammo`; `HUD / Hit feedback, Crosshair, Headshot sound`; `Patrols / Debug, Traffic tuning, Audio, Combat tuning, Turret pose, Driving, AI, Loot, Spawner, Cleanup, Pose, Pose.<Human>`. About 544 entries; the file is created on the first start with every default.

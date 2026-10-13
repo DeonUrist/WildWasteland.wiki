@@ -10,7 +10,7 @@ One BepInEx 5 plugin for **Apocalypter** that combines five former mods as modul
 
 | Module | Replaces | Features | Testing | Verified | Done | F7 pages |
 |---|---|---|---|---|---|---|
-| [Player body & animation (`PlayerBody`)](PlayerBody-Module) | Apocaplayer 2.3.9 (incl. the absorbed Apocaclimber) | 19 | 18 | 0 | 1 | Player body & animation → Animation framework, Body & model, Camera, Climbing, Weapon pose editor, Car seat poses, First person, Animation tuning, Vehicles & ModAPI |
+| [Player body & animation (`PlayerBody`)](PlayerBody-Module) | Apocaplayer 2.3.9 (incl. the absorbed Apocaclimber) | 19 | 16 | 1 | 2 | Player body & animation → Animation framework, Body & model, Camera, Climbing, Weapon pose editor, Car seat poses, First person, Animation tuning, Vehicles & ModAPI |
 | [NPC AI & navigation (`NPC`)](NPC-Module) | NPC Overhaul (NPCAI) 1.9.15 | 18 | 18 | 0 | 0 | NPC AI & navigation → AI overview, Detection, Navigation & baking, Brain & combat, Idle & movement, Animals, Hazards (nests, webs, storms), Debug |
 | [Guns, ammo & tracers (`Guns`)](Guns-Module) | Gunplay 1.3.0 (incl. the absorbed Apocaunloader 1.3.0 ammo mechanics) | 11 | 11 | 0 | 0 | Weapons & HUD → Tracers & projectiles, NPC aim, Ammo & magazines, Armor & overflow, Bosses & orbs |
 | [Combat HUD (`HUD`)](HUD-Module) | Gunplay HUD 1.2.2 | 6 | 6 | 0 | 0 | Weapons & HUD → HUD |
@@ -27,7 +27,7 @@ Status values: `Backlog`, `Working on`, `Testing`, `Verified`, `Done` (the GitHu
 - **Camera**: [Third Person Camera](Third-Person-Camera) (Testing), [Camera Culling](Camera-Culling) (Testing), [Smooth Weapon Sway](Smooth-Weapon-Sway) (Testing), [First Person Jump Legs](First-Person-Jump-Legs) (Done)
 - **Animation**: [Player Animations](Player-Animations) (Testing), [Smooth Aim Down Sights](Smooth-Aim-Down-Sights) (Testing), [Animation Framework](Animation-Framework) (Testing), [Weapon Pose Editor](Weapon-Pose-Editor) (Testing)
 - **Climbing**: [Climbing](Climbing) (Testing), [Automatic Step Up](Automatic-Step-Up) (Testing)
-- **Vehicles**: [Driver Seat Body](Driver-Seat-Body) (Testing), [Vehicle HUD And Hotkeys](Vehicle-HUD-And-Hotkeys) (Testing), [Ignition Key](Ignition-Key) (Testing), [Rustliner Doorways](Rustliner-Doorways) (Testing)
+- **Vehicles**: [Driver Seat Body](Driver-Seat-Body) (Testing), [Vehicle HUD And Hotkeys](Vehicle-HUD-And-Hotkeys) (Done), [Ignition Key](Ignition-Key) (Verified), [Rustliner Doorways](Rustliner-Doorways) (Testing)
 
 ### [NPC AI & navigation](NPC-Module)
 
