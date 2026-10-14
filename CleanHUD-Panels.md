@@ -19,3 +19,9 @@ Shows HP/armor bottom left, bandage/first-aid/weapon slots bottom centre and cur
 F7 → Game → HUD → Clean HUD enables the replacement. Needs adds water/food/sleep. HP and armor numbers adds bar values. Insanity appears top right while above zero. Vehicle ignition, handbrake and playing cassette/volume use matching vector icons to its left; hiding Insanity lets them pack against the right edge. Needs and HP/armor numbers are on by default in RC1. Scale ranges from 0.5 to 1.5 and grows each panel away from its screen edge. Switch Clean HUD off to restore native graphics.
 
 Edit `config\WildWasteland\CleanHUD\layout.json` to reposition groups; it reloads within two seconds. Modded-item icons may initially be blank until their queued render finishes. Validate weapon switching/reloads, healing, F9 hide/show and module off/on in game.
+
+## Apocapocket compatibility (0.1.6 RC3, Testing)
+
+With optional Apocapocket 2.0.10 enabled, the slot row shows three to six logical inventory entries according to backpack capacity. Extra-slot weapons highlight their logical slot while retaining the original native-slot icons. Ordinary stored/held items use Apocapocket's icons and an ITEM presentation without weapon ammo fields. The row fits inside its existing area and key badges show the current primary bindings.
+
+Apocapocket stays a separate plugin and owns its inventory, input and saves; no new Wild Wasteland config entries are required. Switching CleanHUD off restores the native pocket graphics. Without Apocapocket, the row retains three slots. Check backpack changes, extra-slot draw/holster, item retrieval, rebinding, save/load and module off/on; [detailed test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.6/notes/compat-Apocapocket-CleanHUD.md). Status remains Testing.

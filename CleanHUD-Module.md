@@ -34,3 +34,5 @@ Missing WW settings copy the standalone choices individually, even when WW is al
 Uses the shared runner and scheduler. Scene discovery and modded-icon CPU work use 500 microsecond slices. HUD numbers, paths, slot FSMs and menu objects are cached. There is no main-thread worker join. Module off restores the native graphics/menus and disposes owned UI and unfinished renders. In-game verification and standalone performance comparison remain pending; first-use Unity icon rendering/readback/upload cannot be preempted by slicing.
 
 The public compass API is `WildWasteland.Modules.CleanHUD.Api`; old standalone consumers need migration. There are no cross-module type dependencies or compatibility shim.
+
+From 0.1.6 RC3, an optional reflection bridge supports Apocapocket 2.0.10 logical inventory and native widget lifecycle. It preserves stable slot display during operations/saves and borrows ordinary-item textures without owning them. [CleanHUD Panels](CleanHUD-Panels) documents use and testing; Apocapocket remains separate and compatibility remains Testing.
