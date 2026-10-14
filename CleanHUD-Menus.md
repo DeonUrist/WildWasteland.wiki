@@ -1,0 +1,25 @@
+# CleanHUD Menus
+
+| Field | Value |
+|---|---|
+| Module | CleanHUD |
+| Framework | Menu |
+| Status | Testing |
+| F6 toggle | - |
+| F7 tools | Game → HUD → Clean menus; Debug → EnableCheats |
+| Source | CleanHUD 1.5.1 / 119a2f8 (Menu.cs, Keys.cs, GlyphText.cs) |
+| Since | 0.1.4 |
+
+## What it does
+
+Restyles title and pause menus with the CleanHUD font/panels. Native button FSM events still handle new/load/save/quit. Settings cover graphics, audio, gameplay, player/car and controls; cheats appear only with EnableCheats. Controls include game bindings and loaded mods' configurable and hardcoded keys, with duplicate warnings.
+
+## How to use
+
+Enable Clean menus in F7 Game / HUD. Menus use mouse hover. In Controls, click a key then press its replacement; Backspace clears, Escape cancels. Escape returns from sub-screens/dialogs without resuming gameplay. Menus yield input to WW editors and Apocasetter.
+
+DLL key discovery is asynchronous; it never waits on the worker. If Controls opens before discovery completes, reopen it when discovery finishes. Scene keys are discovered in scheduler slices and cached for the title screen. Verify title/pause settings, save slots, native MODS access, key rebinding and off/on restoration in game.
+
+## Loading and autosaves
+
+Clean menus also owns the persistent loading screen. `plugins\WildWasteland\LoadingScreens\Screen1.png`, `Screen2.png`, etc. cycle with editable tips from `screens.json` (RC1 includes Screens 1–5). LOADING stays bottom left in the CleanHUD font through scene changes; the smaller tip is near top left. Apocasaver autosaves show AUTOSAVING until its presentation cleanup finishes. Changed images/tips apply on the next load/save; unchanged textures stay cached. Quit confirmation YES/NO labels are centered.

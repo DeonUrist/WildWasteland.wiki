@@ -11,7 +11,7 @@
 | Since | 0.1.0 |
 
 ## What it does
-Gives you a real character: a full body (Female, Male or Max) under the first-person camera and in the driver's seat, a third-person camera on foot and in cars, Mixamo animations for walking, running, crouching, aiming, reloading, throwing and melee, the carried gear on the body, ledge climbing and automatic step-up, vehicle hotkeys with a small status HUD, and first-person polish (smooth weapon sway, eased aim-down-sights). Its animation set is also used by the NPC and Patrols modules to animate gunmen and turret riders.
+Gives you a real character: a full body (Female, Male or Max) under the first-person camera and in the driver's seat, a third-person camera on foot and in cars, Mixamo animations for walking, running, crouching, aiming, reloading, throwing and melee, the carried gear on the body, ledge climbing, vehicle hotkeys with a small status HUD, and first-person polish (smooth weapon sway, eased aim-down-sights). Its animation set is also used by the NPC and Patrols modules to animate gunmen and turret riders.
 
 It replaces the standalone **Apocaplayer** (`com.denis.apocalypter.apocaplayer`) and the older **Apocaclimber** (`com.denis.apocalypter.apocaclimber`). Remove `BepInEx\plugins\Apocaplayer\` (and any Apocaclimber DLL) - otherwise this module stays off and says so in the log and on the F7 Modules page.
 
@@ -32,7 +32,6 @@ It replaces the standalone **Apocaplayer** (`com.denis.apocalypter.apocaplayer`)
 | [Animation Framework](Animation-Framework) | Animation | (service for other modules) |
 | [Weapon Pose Editor](Weapon-Pose-Editor) | Animation | - (F7 `[PlayerBody / Editors] WeaponAdjustment`) |
 | [Climbing](Climbing) | Climbing | `[PlayerBody / Climbing] Climbing`, `JumpTriggersClimbing` |
-| [Automatic Step Up](Automatic-Step-Up) | Climbing | `[PlayerBody / Climbing] AutomaticStepUp` |
 | [Driver Seat Body](Driver-Seat-Body) | Vehicles | `[PlayerBody] ReplaceDriver` |
 | [Vehicle HUD And Hotkeys](Vehicle-HUD-And-Hotkeys) | Vehicles | `[PlayerBody / Vehicles] VehicleStatusHint`, `VehicleHotkeyHint` |
 | [Ignition Key](Ignition-Key) | Vehicles | `[PlayerBody / Vehicles] IgnitionKey` |
@@ -44,10 +43,10 @@ It replaces the standalone **Apocaplayer** (`com.denis.apocalypter.apocaplayer`)
 | Body | `src/Modules/PlayerBody/Body/` | The character model (GLB), arms, props, ragdoll, equipment on the body, pain sounds, pick assist, projectile fixes | [Character Body](Character-Body), [Equipment On Body](Equipment-On-Body), [Female Pain Sounds](Female-Pain-Sounds), [Pick Assist](Pick-Assist), [Blast Lance From Car](Blast-Lance-From-Car) |
 | Camera | `src/Modules/PlayerBody/Camera/` | Third-person camera, occlusion cutaway, first-person sway and jump legs, cave handling | [Third Person Camera](Third-Person-Camera), [Camera Culling](Camera-Culling), [Smooth Weapon Sway](Smooth-Weapon-Sway), [First Person Jump Legs](First-Person-Jump-Legs) |
 | Animation | `src/Modules/PlayerBody/Animation/` | Locomotion and pose planning, weapon poses, aim lift and transitions, the animation framework (`Services.Animation`) | [Player Animations](Player-Animations), [Smooth Aim Down Sights](Smooth-Aim-Down-Sights), [Animation Framework](Animation-Framework), [Weapon Pose Editor](Weapon-Pose-Editor) |
-| Climbing | `src/Modules/PlayerBody/Climbing/` | Ledge climbing and automatic step-up (ex Apocaclimber) | [Climbing](Climbing), [Automatic Step Up](Automatic-Step-Up) |
+| Climbing | `src/Modules/PlayerBody/Climbing/` | Ledge climbing (ex Apocaclimber) | [Climbing](Climbing) |
 | Vehicles | `src/Modules/PlayerBody/Vehicles/` | Driver seat body, vehicle HUD and hotkeys, ignition key, Rustliner doorways | [Driver Seat Body](Driver-Seat-Body), [Vehicle HUD And Hotkeys](Vehicle-HUD-And-Hotkeys), [Ignition Key](Ignition-Key), [Rustliner Doorways](Rustliner-Doorways) |
 
-Jobs: `Ignition control` (0.5 s), `Climbing` (EarlyUpdate), `Climbing (physics)` (EarlyFixedUpdate), `Body update`, `Body late`, `ModAPI characters`, `Step up` (FixedUpdate), `Weapon pose hint + vehicle HUD` (Gui), plus an end-of-frame coroutine. Shared hooks: GetButtonDown, ActivateGameObject.DoActivateGameObject, CreateObject, SmoothLookAt; module patches: MouseLook, DoMousePick, iTweenMoveTo, PlayRandomSound (see [[Harmony-Hooks]]).
+Jobs: `Ignition control` (0.5 s), `Climbing` (EarlyUpdate), `Climbing (physics)` (EarlyFixedUpdate), `Body update`, `Body late`, `ModAPI characters`, `Weapon pose hint + vehicle HUD` (Gui), plus an end-of-frame coroutine. Shared hooks: GetButtonDown, ActivateGameObject.DoActivateGameObject, CreateObject, SmoothLookAt; module patches: MouseLook, DoMousePick, iTweenMoveTo, PlayRandomSound (see [[Harmony-Hooks]]).
 
 ## F6 section `[PlayerBody]`
 | Setting | Default | Meaning |
@@ -67,7 +66,7 @@ Jobs: `Ignition control` (0.5 s), `Climbing` (EarlyUpdate), `Climbing (physics)`
 | `FirstPersonJumpLegs` | true | Knees stay below the hips when jumping in first person. |
 | `SmoothAimDownSights` | true | The gun eases between hip and sights. |
 | `PickAssist` | true | Third person: items near the crosshair are picked even if the eye ray misses. |
-| `[PlayerBody / Climbing]` `Climbing`, `JumpTriggersClimbing`, `AutomaticStepUp` | true | Ledge climbing, Jump starts a climb, automatic step-up. |
+| `[PlayerBody / Climbing]` `Climbing`, `JumpTriggersClimbing` | true | Ledge climbing, Jump starts a climb. |
 | `[PlayerBody / Camera culling]` `CameraCulling`, `CameraCullingInVehicles` | false | See-through window between camera and body (prototype). |
 | `[PlayerBody / Vehicles]` `VehicleStatusHint`, `VehicleHotkeyHint`, `IgnitionKey`, `RustlinerDoorways`, `LanceIgnoresOwnCar` | true | Vehicle HUD, hotkey list, ignition row, bus doorway clearance, lance fix. |
 | `[Keys]` `Observe (third person)` | LeftAlt | Orbit the third-person camera. |

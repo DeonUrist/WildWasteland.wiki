@@ -1,0 +1,36 @@
+# Clean HUD & menus
+
+| Field | Value |
+|---|---|
+| Module | CleanHUD |
+| Framework | - |
+| Status | Testing |
+| F6 toggle | - (module switch in F7 Modules) |
+| F7 tools | Game → HUD; Modules → Performance; Debug → Clean HUD & menus |
+| Source | CleanHUD 1.5.1 / 119a2f8 |
+| Since | 0.1.4 |
+
+## What it does
+
+Replaces the native vitals, weapon/quick-slot display, compass, message text and title/pause menus. Combat HUD remains responsible for crosshairs and hit feedback. Disable standalone CleanHUD through Apocasetter and restart: the built-in module stays off while `com.denis.apocalypter.cleanhud` is loaded.
+
+## Features
+
+| Page | Framework | Control |
+|---|---|---|
+| [CleanHUD Panels](CleanHUD-Panels) | HUD | F7 Game → HUD → Clean HUD |
+| [CleanHUD Menus](CleanHUD-Menus) | Menu | F7 Game → HUD → Clean menus |
+| [CleanHUD Compass](CleanHUD-Compass) | Compass | Clean HUD |
+| [CleanHUD Message Log](CleanHUD-Message-Log) | MessageLog | Clean HUD |
+
+## Settings and files
+
+F7 Game / HUD: Clean HUD, Clean menus, Needs, HP and armor numbers, Insanity and Scale. Debug exposes EnableCheats. Module Enabled and job timings are in Modules. Entries live under CleanHUD / HUD and CleanHUD / Menu in `BepInEx\config\WildWasteland\settings.cfg`. Layout and game-key cache live in `config\WildWasteland\CleanHUD\`. All 46 textures/font assets are embedded.
+
+Missing WW settings copy the standalone choices individually, even when WW is already installed. Layout and game_keys.txt copy only if absent; old files are preserved. No new save data; menus retain native SaveSettings.es3, Settings.xml and PlayerPrefs behavior.
+
+## Performance and lifecycle
+
+Uses the shared runner and scheduler. Scene discovery and modded-icon CPU work use 500 microsecond slices. HUD numbers, paths, slot FSMs and menu objects are cached. There is no main-thread worker join. Module off restores the native graphics/menus and disposes owned UI and unfinished renders. In-game verification and standalone performance comparison remain pending; first-use Unity icon rendering/readback/upload cannot be preempted by slicing.
+
+The public compass API is `WildWasteland.Modules.CleanHUD.Api`; old standalone consumers need migration. There are no cross-module type dependencies or compatibility shim.

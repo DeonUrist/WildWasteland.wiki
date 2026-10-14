@@ -20,7 +20,7 @@ What the scheduler measures (a Stopwatch around every job):
 
 How to read it: the window pauses the game, so the numbers are from before you opened it. Procedure: reach the situation, open F7, Reset statistics, close, play 30 s, reopen, read.
 
-What it does **not** include: the Harmony handler bodies (the shared PlayMaker dispatchers and module patches), per-object components that keep their own Unity loops (raider crews and pilots, suspension tune, War Rig units, the camera cutaway, step-up contacts), coroutines and the camera pre-cull callback. Those show up in ModProfiler only.
+What it does **not** include: the Harmony handler bodies (the shared PlayMaker dispatchers and module patches), per-object components that keep their own Unity loops (raider crews and pilots, suspension tune, War Rig units, the camera cutaway), coroutines and the camera pre-cull callback. Those show up in ModProfiler only.
 
 ## ModProfiler
 

@@ -1,6 +1,6 @@
 # Scheduler And Frame Budget
 
-`src/Core/Scheduler.cs`, `Runner.cs`. The only update loop of the mod. No module has a MonoBehaviour with `Update` / `LateUpdate` / `FixedUpdate` / `OnGUI` on the runner; the exceptions are per-object components that must live on a game object (raider crews, pilots, riders, suspension, War Rig units, the camera cutaway, step-up contacts) - they gate on their module's `Running` flag and are destroyed or stop on Shutdown.
+`src/Core/Scheduler.cs`, `Runner.cs`. The only update loop of the mod. No module has a MonoBehaviour with `Update` / `LateUpdate` / `FixedUpdate` / `OnGUI` on the runner; the exceptions are per-object components that must live on a game object (raider crews, pilots, riders, suspension, War Rig units, the camera cutaway) - they gate on their module's `Running` flag and are destroyed or stop on Shutdown.
 
 ## The runner
 
