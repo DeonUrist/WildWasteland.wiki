@@ -12,7 +12,7 @@ One BepInEx 5 plugin for **Apocalypter** that combines five former mods as modul
 |---|---|---|---|---|---|---|
 | [Player body & animation (`PlayerBody`)](PlayerBody-Module) | Apocaplayer 2.3.9 (incl. the absorbed Apocaclimber) | 19 | 16 | 1 | 2 | Player body & animation → Animation framework, Body & model, Camera, Climbing, Weapon pose editor, Car seat poses, First person, Animation tuning, Vehicles & ModAPI |
 | [NPC AI & navigation (`NPC`)](NPC-Module) | NPC Overhaul (NPCAI) 1.9.15 | 18 | 18 | 0 | 0 | NPC AI & navigation → AI overview, Detection, Navigation & baking, Brain & combat, Idle & movement, Animals, Hazards (nests, webs, storms), Debug |
-| [Guns, ammo & tracers (`Guns`)](Guns-Module) | Gunplay 1.3.0 (incl. the absorbed Apocaunloader 1.3.0 ammo mechanics) | 11 | 11 | 0 | 0 | Weapons & HUD → Tracers & projectiles, NPC aim, Ammo & magazines, Armor & overflow, Bosses & orbs |
+| [Guns, ammo & tracers (`Guns`)](Guns-Module) | Gunplay 1.3.0 (incl. the absorbed Apocaunloader 1.3.0 ammo mechanics) | 15 | 15 | 0 | 0 | Weapons & HUD → Tracers & projectiles, NPC aim, Ammo & magazines, Armor & overflow, Bosses & orbs |
 | [Combat HUD (`HUD`)](HUD-Module) | Gunplay HUD 1.2.2 | 6 | 6 | 0 | 0 | Weapons & HUD → HUD |
 | [Patrols, traffic & War Rig (`Patrols`)](Patrols-Module) | Apocapatrol 2.14.4, War Rig 1.1.3, debug MerchantSpotter 1.0.2 | 29 | 29 | 0 | 0 | Patrols & vehicles → Patrol editor, Template recorder, World traffic, AI overlay & debug spawns, Driving AI tuning, Combat tuning, Spawning & cleanup, War Rig; Seat & turret poses → Turret spot editor, Bus passenger pose editor, Driver & passenger poses, Raider arm & weapon poses, Turret rider pose; Merchants → Merchant item placement, Merchants |
 | [Future (candidates)](Backlog-Candidates) | - | 9 | - | - | - | - |
@@ -40,9 +40,10 @@ Status values: `Backlog`, `Working on`, `Testing`, `Verified`, `Done` (the GitHu
 
 ### [Guns, ammo & tracers](Guns-Module)
 
-- **Tracers**: [Projectiles And Tracers](Projectiles-And-Tracers) (Testing), [Vehicle Part Damage](Vehicle-Part-Damage) (Testing), [Guns NPC Aim](Guns-NPC-Aim) (Testing), [Melee On Wheels](Melee-On-Wheels) (Testing), [Melee On Corpses](Melee-On-Corpses) (Testing), [Monster Projectiles](Monster-Projectiles) (Testing)
+- **Tracers**: [Projectiles And Tracers](Projectiles-And-Tracers) (Testing), [Vehicle Part Damage](Vehicle-Part-Damage) (Testing), [Guns NPC Aim](Guns-NPC-Aim) (Testing), [Melee On Wheels](Melee-On-Wheels) (Testing), [Melee On Corpses](Melee-On-Corpses) (Testing), [Monster Projectiles](Monster-Projectiles) (Testing), [Shotgun Spread](Shotgun-Spread) (Testing)
 - **Bosses**: [Boss Health](Boss-Health) (Testing)
 - **Ammo**: [Per Gun Magazines](Per-Gun-Magazines) (Testing), [Hold To Unload](Hold-To-Unload) (Testing), [Backpack Overflow](Backpack-Overflow) (Testing), [Armor Overflow](Armor-Overflow) (Testing)
+- **Camera**: [Ironsight Zoom](Ironsight-Zoom) (Testing), [Smooth Weapon Switch](Smooth-Weapon-Switch) (Testing), [Toggle Ironsights](Toggle-Ironsights) (Testing)
 
 ### [Combat HUD](HUD-Module)
 

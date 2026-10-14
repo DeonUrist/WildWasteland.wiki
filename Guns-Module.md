@@ -19,6 +19,10 @@ It replaces the standalone **Gunplay** (`com.denis.apocalypter.gunplay`) and **A
 | Page | Framework | F6 toggle |
 |---|---|---|
 | [Projectiles And Tracers](Projectiles-And-Tracers) | Tracers | `[Guns] Projectiles` |
+| [Shotgun Spread](Shotgun-Spread) | Tracers | `[Guns] Projectiles` |
+| [Ironsight Zoom](Ironsight-Zoom) | Camera | `[Guns] IronsightWheelZoom` |
+| [Toggle Ironsights](Toggle-Ironsights) | Camera | `[Guns] ToggleIronsights` |
+| [Smooth Weapon Switch](Smooth-Weapon-Switch) | Camera | `[Guns] SmoothWeaponSwitch` |
 | [Vehicle Part Damage](Vehicle-Part-Damage) | Tracers | `[Guns / Projectiles] VehicleDamage` |
 | [Guns NPC Aim](Guns-NPC-Aim) | Tracers | `[Guns] NpcAim` |
 | [Melee On Wheels](Melee-On-Wheels) | Tracers | `[Guns] MeleeOnWheels` |
@@ -35,6 +39,7 @@ It replaces the standalone **Gunplay** (`com.denis.apocalypter.gunplay`) and **A
 |---|---|---|---|
 | Tracers | `src/Modules/Guns/Tracers/` | Projectile simulation, tracers, impact effects, NPC lead, vehicle part damage, melee on wheels / corpses, monster orbs | [Projectiles And Tracers](Projectiles-And-Tracers), [Vehicle Part Damage](Vehicle-Part-Damage), [Guns NPC Aim](Guns-NPC-Aim), [Melee On Wheels](Melee-On-Wheels), [Melee On Corpses](Melee-On-Corpses), [Monster Projectiles](Monster-Projectiles) |
 | Bosses | `src/Modules/Guns/Bosses/` | Human boss health scaling | [Boss Health](Boss-Health) |
+| Camera | `src/Modules/Guns/Camera/` | Ironsight zoom and toggle aiming, weapon lowering and raising | [Ironsight Zoom](Ironsight-Zoom), [Toggle Ironsights](Toggle-Ironsights), [Smooth Weapon Switch](Smooth-Weapon-Switch) |
 | Ammo | `src/Modules/Guns/Ammo/` | Per-gun magazine ledger, hold-to-unload, backpack and armor overflow drops (ex Apocaunloader) | [Per Gun Magazines](Per-Gun-Magazines), [Hold To Unload](Hold-To-Unload), [Backpack Overflow](Backpack-Overflow), [Armor Overflow](Armor-Overflow) |
 
 Jobs: `Guns.Tracers` (every frame), `Guns.Bosses` (0.5 s), `Guns.Ammo` (every frame). Shared hooks: CreateObject, SetFsmFloat, Raycast.OnEnter, SensorGetDetectionRayHit, GetButtonDown, ActivateGameObject.OnEnter, Fsm.EnterState, Fsm.ProcessEvent (see [[Harmony-Hooks]]).
@@ -52,6 +57,9 @@ Jobs: `Guns.Tracers` (every frame), `Guns.Bosses` (0.5 s), `Guns.Ammo` (every fr
 | `MonsterProjectilesHitWalls` | true | Monster orbs stop at walls and vehicles. |
 | `MeleeOnWheels` | true | Melee weapons hit wheels hard, fitted ones too. |
 | `NpcAim` | true | NPCs aim at your body and lead moving targets. |
+| `IronsightWheelZoom` | true | Mouse-wheel zoom while aiming in first person. |
+| `ToggleIronsights` | false | Press Aim Down Sights once to aim, again to stop. |
+| `SmoothWeaponSwitch` | true | Lower and raise weapons when switching or holstering. |
 | `[Guns / Projectiles]` | | `BulletSpeed` 250, `BoltSpeed` 60, `HeadshotMultiplier` 1.5, `Tracers` true, `PlayerGunTracers` true, `VehicleDamage` true, `WheelPopOff` true |
 | `[Guns / Ranges]` | | `PistolRange` 60, `SmgRange` 70, `RifleRange` 120, `SniperRange` 250, `ShotgunRange` 35, `CrossbowRange` 90 (m) |
 | `[Guns / Ammo] HoldSeconds` | 0.35 | Hold time before unloading. |
@@ -59,11 +67,14 @@ Jobs: `Guns.Tracers` (every frame), `Guns.Bosses` (0.5 s), `Guns.Ammo` (every fr
 | `[Keys] Guns: unload fallback key` | R | Only used if the game's Reload input cannot be read. |
 
 ## F7
+Version 0.1.3 adds `[Guns / Ballistics] PlayerAccuracy` (100) and `NpcAccuracy` (50) for circular shotgun pellet distribution; see [Shotgun Spread](Shotgun-Spread).
+
 Group **Weapons & HUD**, five pages: each shows live values (bullets in flight, tracked magazines, bosses...), the related F6 switches and the technical settings from tools.cfg (`[Guns / Tracers]`, `[Guns / Ballistics]`, `[Guns / NPC aim]`, `[Guns / Melee]`, `[Guns / Ammo]`). These were hidden constants in Gunplay; their defaults are unchanged.
 
 ## Services
 - Provides `Services.Guns` (`IGunsApi`, ex `Gunplay.Api`): `ProjectilesEnabled`, `EffectiveRange(kind)`, `TryGetWeaponKind`, `HandlesFittedWheelMelee`. The NPC module uses it to stand its vanilla shot observers down; Patrols uses `HandlesFittedWheelMelee`.
 - Uses `Services.Npc` (shot noise, hurt reactions, distance spread; built-in fallbacks when the NPC module is off) and `Services.Hud` (hit numbers; sets `ExternalReporter` while projectiles are on, so the HUD does not count a hit twice).
+- Reads `Services.Animation.PlayerThirdPerson` so first-person ironsight zoom leaves third-person zoom to PlayerBody.
 
 ## Files
 - `BepInEx\plugins\WildWasteland\Guns\Sounds\knifestab.wav` (corpse stab sound; the old `plugins\Gunplay\Sounds\` copy is used if the new one is missing; without either, the game's knife sound plays).

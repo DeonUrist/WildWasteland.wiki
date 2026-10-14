@@ -480,6 +480,46 @@
     "since": "0.1.0"
   },
   {
+    "title": "Ironsight Zoom",
+    "page": "Ironsight-Zoom",
+    "module": "Guns",
+    "framework": "Camera",
+    "status": "Testing",
+    "f6": "`[Guns] IronsightWheelZoom`",
+    "f7": "-",
+    "since": "0.1.3"
+  },
+  {
+    "title": "Shotgun Spread",
+    "page": "Shotgun-Spread",
+    "module": "Guns",
+    "framework": "Tracers",
+    "status": "Testing",
+    "f6": "`[Guns] Projectiles`",
+    "f7": "Weapons & HUD → Tracers & projectiles",
+    "since": "0.1.3"
+  },
+  {
+    "title": "Smooth Weapon Switch",
+    "page": "Smooth-Weapon-Switch",
+    "module": "Guns",
+    "framework": "Camera",
+    "status": "Testing",
+    "f6": "`[Guns] SmoothWeaponSwitch`",
+    "f7": "-",
+    "since": "0.1.3"
+  },
+  {
+    "title": "Toggle Ironsights",
+    "page": "Toggle-Ironsights",
+    "module": "Guns",
+    "framework": "Camera",
+    "status": "Testing",
+    "f6": "`[Guns] ToggleIronsights`",
+    "f7": "-",
+    "since": "0.1.3"
+  },
+  {
     "title": "Crosshair Styles",
     "page": "Crosshair-Styles",
     "module": "HUD",
