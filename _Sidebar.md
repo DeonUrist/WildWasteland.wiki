@@ -115,5 +115,7 @@
   - [CleanHUD Menus](CleanHUD-Menus)
   - [CleanHUD Compass](CleanHUD-Compass)
   - [CleanHUD Message Log](CleanHUD-Message-Log)
+- [QuestsCompat](QuestsCompat-Module)
+  - [Quest compatibility](Quests-Compatibility)
 - [Future (candidates)](Backlog-Candidates)
 - [Feature status (board)](Feature-Status)

@@ -1,0 +1,33 @@
+# Quest compatibility
+
+| Field | Value |
+|---|---|
+| Module | QuestsCompat |
+| Framework | Compatibility |
+| Status | Testing |
+| F6 toggle | `[QuestsCompat] Enabled` in settings.cfg; F3 Modules switch |
+| F7 tools | Modules → Performance |
+| Source | Apocatalker 2.0.0 / Apocalypter Quests 1.8.0, external DLLs |
+| Since | 0.1.7 |
+
+## What it does
+
+Adds a CleanHUD conversation window while preserving original dialogue and quest buttons. The native M map and compass display quest flags and green turn-in diamonds; a moving giver carries their turn-in marker. Immersive Map keeps its original integration when installed. Hired followers retain Quests' following and seating logic while using WW weapon animations, shot/reload clips and explicit passenger targets.
+
+## Installation and controls
+
+Install Apocatalker 2.0.0 and Apocalypter Quests 1.8.0 separately under BepInEx/plugins, including their original dialogue, quest, faction, theme and voice files. Keep both enabled. WW's optional dependencies load them before the bridge. No extra quest assets are included in the WW release.
+
+Use the original Talk key (default F), quest log key (J) and hire controls. CleanHUD HUD off or module off restores the source dialogue window. The compatibility switch and timings are in F3 Modules. Original Talk/Quests config files retain their settings.
+
+## Saves and performance
+
+Quest progress retains the `ApocalypterQuests` ES3 key and original fallback-backup rules. Saves run after the native flush through SaveBus. Talk's default shared `ApocalypterTalk.story.txt` and optional manual StoryProfile files remain unchanged; the bridge does not automatically separate dialogue flags by save slot.
+
+Source update/pose/GUI work runs through named WW scheduler jobs. World discovery uses a 500 microsecond slice and quest logic runs every 0.5 seconds. Individual source callbacks, rendering, spawning and voice decoding cannot be preempted; in-game performance remains unmeasured.
+
+## Verification and limitations
+
+Confirm startup messages `Follower bridge ready` and `Apocatalker dialogue bridge ready`. Test conversation/quest buttons, CleanHUD fallback, objective/turn-in markers, hired gunner following and magazine reloads, shooting from cars, exiting and dismissal, save/load and autosave. Check Performance for World cache and Quest frame/logic costs.
+
+The bridge retains the managed dialogue model when the game destroys native BepInEx components during scene changes. If those components have already been destroyed, restart the game to compare fully standalone behaviour after disabling the bridge. Full test steps are in [the release's compatibility notes](https://github.com/DeonUrist/WildWasteland/blob/v0.1.7/notes/compat-Talk-Quests.md). Status remains Testing until Denis verifies it in game.

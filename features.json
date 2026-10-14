@@ -988,5 +988,15 @@
     "f6": "-",
     "f7": "-",
     "since": "-"
+  },
+  {
+    "title": "Quest compatibility",
+    "page": "Quests-Compatibility",
+    "module": "QuestsCompat",
+    "framework": "Compatibility",
+    "status": "Testing",
+    "f6": "`[QuestsCompat] Enabled` in settings.cfg; F3 Modules switch",
+    "f7": "Modules → Performance",
+    "since": "0.1.7"
   }
 ]
