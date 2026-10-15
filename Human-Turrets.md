@@ -26,3 +26,5 @@ Automatic. Place turret spots with the Turret spot editor.
 
 ## Notes
 Sound: `Patrols\Sounds\witness-me.wav` (silent leap when missing).
+
+Gungirl and Shoota are explicit gunner choices. With the NPC module running, eligible Flexa/Sprokka gunners also use the female population chance. Their appearance survives jumping off and female death replacements. Configure population in WW Settings > Debug > NPC AI & navigation > NPC population; see [[Women-Of-Wasteland]].

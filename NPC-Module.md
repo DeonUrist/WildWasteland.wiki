@@ -7,7 +7,7 @@
 | Status | Testing |
 | F6 toggle | `[NPC] Enabled` |
 | F7 tools | NPC AI & navigation → AI overview, Detection, Navigation & baking, Brain & combat, Idle & movement, Animals, Hazards (nests, webs, storms), Debug |
-| Source | NPC Overhaul (NPCAI) 1.9.15 |
+| Source | NPC Overhaul (NPCAI) 1.9.15; WomenOfWasteland 1.0.0 / 21d05c6 |
 | Since | 0.1.0 |
 
 ## What it does
@@ -18,6 +18,7 @@ It replaces the standalone **NPC Overhaul** mod (`com.denis.apocalypter.npcai`, 
 ## Features
 | Page | Framework | F6 toggle |
 |---|---|---|
+| [Women of Wasteland](Women-Of-Wasteland) | Women | - (WW Debug > NPC population) |
 | [NPC Senses](NPC-Senses) | Detection | `[NPC] EnableNpcDetection` |
 | [Player Shout](Player-Shout) | Detection | `[Keys] NPC shout` |
 | [Structure Maps](Structure-Maps) | Navigation | `[NPC] EnableNpcPathfinding` |
@@ -86,3 +87,5 @@ Group **NPC AI & navigation**: eight pages with live values (agents, brains, map
 
 ## Migration
 On the first Wild Wasteland start the settings of `com.denis.apocalypter.npcai.cfg` (and of `config\NPCAI\hidden-settings.not-saved`, if you made one) are copied; the senses sidecars and nest layouts of `config\NPCAI\` are copied to `config\WildWasteland\NPC\` (the old folder is still read when a file is missing there). Old files are never changed. The web test key is no longer F9 (the game's hide-UI key).
+
+From 0.1.11 RC8, [[Women-Of-Wasteland]] supplies female Flexa/Sprokka variants and crew appearance through Services.NpcAppearance. The default population is 33%; controls are in WW Settings > Debug > NPC AI & navigation > NPC population. Models, textures and voices install only where missing under NPC/Models and NPC/Sounds/Gungirl.

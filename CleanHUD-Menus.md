@@ -22,4 +22,6 @@ DLL key discovery is asynchronous; it never waits on the worker. If Controls ope
 
 ## Loading and autosaves
 
-Clean menus also owns the persistent loading screen. `plugins\WildWasteland\LoadingScreens\Screen1.png`, `Screen2.png`, etc. cycle with editable tips from `screens.json` (RC1 includes Screens 1–5). LOADING stays bottom left in the CleanHUD font through scene changes; the smaller tip is near top left. Apocasaver autosaves show AUTOSAVING until its presentation cleanup finishes. Changed images/tips apply on the next load/save; unchanged textures stay cached. Quit confirmation YES/NO labels are centered.
+Clean menus also owns the persistent loading screen. `plugins\WildWasteland\LoadingScreens\Screen1.png`, `Screen2.png`, etc. are selected randomly on each load/autosave (repeats allowed), with editable tips from `screens.json` (RC1 includes Screens 1–5). LOADING stays bottom left in the CleanHUD font through scene changes; the smaller tip is near top left. Apocasaver autosaves show AUTOSAVING until its presentation cleanup finishes. Changed images/tips apply on the next load/save; unchanged textures stay cached. Quit confirmation YES/NO labels are centered.
+
+From 0.1.11 RC8, Clean menus also styles Apocasaver's save-name prompt with the CleanHUD panel, font and gold input. Its original 24-character limit, Enter guard, confirmation/cancel actions and save lifecycle are retained. Disabling Clean menus restores Apocasaver's original prompt.

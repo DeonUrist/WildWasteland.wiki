@@ -39,6 +39,7 @@
   - [Ignition Key](Ignition-Key)
   - [Rustliner Doorways](Rustliner-Doorways)
 - [NPC AI & navigation](NPC-Module)
+  - [Women of Wasteland](Women-Of-Wasteland)
   - [NPC Senses](NPC-Senses)
   - [Player Shout](Player-Shout)
   - [Structure Maps](Structure-Maps)

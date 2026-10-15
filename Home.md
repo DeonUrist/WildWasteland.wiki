@@ -11,13 +11,13 @@ One BepInEx 5 plugin for **Apocalypter** that combines five former mods as modul
 | Module | Replaces | Features | Testing | Verified | Done | F7 pages |
 |---|---|---|---|---|---|---|
 | [Player body & animation (`PlayerBody`)](PlayerBody-Module) | Apocaplayer 2.3.9 (incl. the absorbed Apocaclimber) | 18 | 15 | 1 | 2 | Player body & animation → Animation framework, Body & model, Camera, Climbing, Weapon pose editor, Car seat poses, First person, Animation tuning, Vehicles & ModAPI |
-| [NPC AI & navigation (`NPC`)](NPC-Module) | NPC Overhaul (NPCAI) 1.9.15 | 18 | 18 | 0 | 0 | NPC AI & navigation → AI overview, Detection, Navigation & baking, Brain & combat, Idle & movement, Animals, Hazards (nests, webs, storms), Debug |
+| [NPC AI & navigation (`NPC`)](NPC-Module) | NPC Overhaul (NPCAI) 1.9.15; WomenOfWasteland 1.0.0 / 21d05c6 | 19 | 19 | 0 | 0 | NPC AI & navigation → AI overview, Detection, Navigation & baking, Brain & combat, Idle & movement, Animals, Hazards (nests, webs, storms), Debug |
 | [Guns, ammo & tracers (`Guns`)](Guns-Module) | Gunplay 1.3.0 (incl. the absorbed Apocaunloader 1.3.0 ammo mechanics) | 15 | 15 | 0 | 0 | Weapons & HUD → Tracers & projectiles, NPC aim, Ammo & magazines, Armor & overflow, Bosses & orbs |
 | [Combat HUD (`HUD`)](HUD-Module) | Gunplay HUD 1.2.2 | 6 | 6 | 0 | 0 | Weapons & HUD → HUD |
 | [Patrols, traffic & War Rig (`Patrols`)](Patrols-Module) | Apocapatrol 2.14.4, War Rig 1.1.3, debug MerchantSpotter 1.0.2 | 29 | 29 | 0 | 0 | Patrols & vehicles → Patrol editor, Template recorder, World traffic, AI overlay & debug spawns, Driving AI tuning, Combat tuning, Spawning & cleanup, War Rig; Seat & turret poses → Turret spot editor, Bus passenger pose editor, Driver & passenger poses, Raider arm & weapon poses, Turret rider pose; Merchants → Merchant item placement, Merchants |
 | [CleanHUD (`CleanHUD`)](CleanHUD-Module) | CleanHUD 1.5.1 / 119a2f8 | 4 | 4 | 0 | 0 | Game → HUD; Modules → Performance; Debug → Clean HUD & menus |
 | [QuestsCompat (`QuestsCompat`)](QuestsCompat-Module) | Optional bridge for Apocatalker 2.0.0 / Apocalypter Quests 1.8.0 | 1 | 1 | 0 | 0 | Modules → Talk & Quests compatibility; Performance |
-| [Future (candidates)](Backlog-Candidates) | - | 9 | - | - | - | - |
+| [Future (candidates)](Backlog-Candidates) | - | 8 | - | - | - | - |
 
 Status values: `Backlog`, `Working on`, `Testing`, `Verified`, `Done` (the GitHub project columns).
 
@@ -33,6 +33,7 @@ Status values: `Backlog`, `Working on`, `Testing`, `Verified`, `Done` (the GitHu
 
 ### [NPC AI & navigation](NPC-Module)
 
+- **Women**: [Women of Wasteland](Women-Of-Wasteland) (Testing)
 - **Detection**: [NPC Senses](NPC-Senses) (Testing), [Player Shout](Player-Shout) (Testing)
 - **Navigation**: [Structure Maps](Structure-Maps) (Testing), [Friends Pass Through](Friends-Pass-Through) (Testing)
 - **Brain**: [NPC Brain](NPC-Brain) (Testing), [NPC Aim And Reloads](NPC-Aim-And-Reloads) (Testing), [Gunmen Animations](Gunmen-Animations) (Testing), [Idle Behaviour](Idle-Behaviour) (Testing), [Ambush Predators](Ambush-Predators) (Testing), [Simple Convoy Bandits](Simple-Convoy-Bandits) (Testing)
@@ -73,7 +74,6 @@ Status values: `Backlog`, `Working on`, `Testing`, `Verified`, `Done` (the GitHu
 
 ### Future (candidates)
 
-- **NPC / Bodies**: Women of Wasteland (Backlog)
 - **Inventory**: Apocapocket (Backlog)
 - **Guns / Ammo**: Apocaunloader (leftover) (Backlog)
 - **Player / Items**: Health Stacks (Backlog)

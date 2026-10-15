@@ -12,7 +12,7 @@
 
 ## What it does
 
-Adds a CleanHUD conversation window while preserving original dialogue and quest buttons. The native M map and compass display quest flags and green turn-in diamonds; a moving giver carries their turn-in marker. Immersive Map keeps its original integration when installed. Hired followers retain Quests' following and seating logic while using WW weapon animations, shot/reload clips and explicit passenger targets.
+Adds a CleanHUD conversation window while preserving original dialogue and quest buttons. The native M map and compass display flags for all quest phases, including returns, colored to match each quest's tracker bar; a moving giver carries their turn-in marker. Immersive Map keeps its original integration when installed. Hired followers retain Quests' following and seating logic while using WW weapon animations, shot/reload clips and explicit passenger targets.
 
 ## Installation and controls
 
@@ -37,4 +37,7 @@ The bridge retains the managed dialogue model when the game destroys native BepI
 The follower hook now binds the actual Hire.TryMount method. RC4 used Mount, which failed initialization and left the source NPCAI/Convoys requirement active. Confirm Follower bridge ready at startup, then test hiring, following, gun animations/reloads and passenger shooting with WW NPC and Patrols enabled.
 
 Dialogue answer rows are compact and gold/yellow, with smaller line height and spacing. Quest notifications use the CleanHUD message log. Map markers show icons only, without names beside them; ambiguous mode shows question marks. Original dialogue and notifications return when CleanHUD is disabled. [RC5 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.8/notes/patch-map-hiring-dialogue.md).
-Active objectives, distance and time also use the CleanHUD font, warm white text, gold accents and shadows in the top right. The tracker follows the Insanity anchor and sits below its icon only while Insanity is enabled and above zero. Each active quest has its own stacked row; long lines wrap. The original ShowTracker setting and quest-log visibility are respected. CleanHUD off restores the original tracker. Verify several active quests, changing Insanity visibility, long objectives and no duplicate tracker.
+Active objectives, distance and time also use the CleanHUD font, warm white text, gold accents and shadows in the top right. From RC8, the tracker clears the compass bottom edge by 24 scaled pixels regardless of Insanity visibility. Each quest has a stable color shared by its tracker bar and map/compass flags. Each active quest has its own stacked row; long lines wrap. The original ShowTracker setting and quest-log visibility are respected. CleanHUD off restores the original tracker. Verify several active quests, changing Insanity visibility, long objectives and no duplicate tracker.
+## Delivery recovery (RC7 and RC8, Testing)
+
+Distant camps remain eligible. At a ready destination with no recipient, a fresh NPC scan and 15 seconds of active play within 30 m change the quest to return its goods and explain that nobody was there. Known-cleared destination camps fail immediately. Missing/dead return givers or ready but empty return points fail the return; unloaded or still-spawning camps do not count as empty. Original deadlines and saved quest fields are retained. [Delivery test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.11/notes/release-0.1.10-RC7.md).

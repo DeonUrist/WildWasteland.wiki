@@ -2,14 +2,6 @@
 
 The remaining standalone mods that could become modules (or features) of Wild Wasteland, from `docs/modules.md` section 4 (snapshot of `V:\Repos\Apocalypter`, 2026-10-13). Each entry is a backlog item for the project board (module **Future**, status **Backlog**); `tools/wiki-index.py` reads these headings into `features.json` and [[Feature-Status]]. Nothing here is decided; the notes say what a port would have to solve.
 
-## Women of Wasteland
-- Module: Future
-- Framework: NPC / Bodies
-- Status: Backlog
-- Source: womenofwasteland 1.0.0 / 21d05c6 (`com.denis.apocalypter.womenofwasteland`)
-
-Female raider bodies, split out of Apocaraider 1.7.0. Would be a framework of the NPC module (or PlayerBody's model loader shared through a service). Needs its model assets shipped like PlayerBody's.
-
 ## Apocapocket
 - Module: Future
 - Framework: Inventory

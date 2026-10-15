@@ -180,6 +180,16 @@
     "since": "0.1.0"
   },
   {
+    "title": "Women of Wasteland",
+    "page": "Women-Of-Wasteland",
+    "module": "NPC",
+    "framework": "Women",
+    "status": "Testing",
+    "f6": "- (in-game WW Debug settings only)",
+    "f7": "Debug > NPC AI & navigation > NPC population; Female appearance & voices",
+    "since": "0.1.11"
+  },
+  {
     "title": "NPC Senses",
     "page": "NPC-Senses",
     "module": "NPC",
@@ -898,16 +908,6 @@
     "f6": "-",
     "f7": "Game → HUD → Clean HUD",
     "since": "0.1.4"
-  },
-  {
-    "title": "Women of Wasteland",
-    "page": "Backlog-Candidates",
-    "module": "Future",
-    "framework": "NPC / Bodies",
-    "status": "Backlog",
-    "f6": "-",
-    "f7": "-",
-    "since": "-"
   },
   {
     "title": "Apocapocket",
