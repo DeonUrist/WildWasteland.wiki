@@ -27,3 +27,5 @@ Rebind Headlight and Handbrake in the game's Controls screen; their hints update
 Icons: `Models/Hud/ignition.png`, `handbrake.png`, `cassette.png` (text fallback when missing).
 
 Resolved on 2026-10-13 (issue #17): removed the redundant HeadlightsKey option and extra light-toggle action. Vehicle status icons and native control hints remain available.
+
+RC19 hotkey fix (Testing): PlayerBody no longer suppresses the native INPUT_Headlight handler while seated. HEADLIGHTS and its rebound key use the game's dashboard-switch events in either camera view. Test repeated key presses and alternating the panel click with the key; each action should toggle the lights once.

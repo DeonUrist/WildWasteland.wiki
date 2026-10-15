@@ -38,6 +38,8 @@ Compared with the standalone mods (details per module in the repo's `docs/perf-l
 
 ## Levers if it is still slow
 
+RC19 includes the 2026-10-15 performance pass across all local modules: map-camera/IMGUI gating, fewer compass layout updates, phased NPC work and sliced exit selection, cached navigation/traffic/follower lookups, and fixed-rate projectile simulation. These changes remain Testing; no in-game speedup is claimed. Compare the same camp-fight, driving, loading and convoy scenarios against RC18 using the Performance page and PlayerBody Perf log, including worst job times and GC counts.
+
 - `[NPC / Pathfinding] ScaleWithActors` (think less often in big fights); `[NPC] EnableIdleBehavior` / `SpiderNests` off in crowded places.
 - Patrols: lower `Max patrols`, `Max convoys`, `Max cars in event`, `PatrolSizePercent`; `World traffic` off; `Cleanup` on; DebugMap and the AI overlay off (F7).
 - `[Guns / Tracers] MaxTracers` (F7), `PlayerGunTracers` off.

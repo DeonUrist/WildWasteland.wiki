@@ -16,6 +16,8 @@ In first person, scroll while aiming down sights to zoom smoothly up to 4x beyon
 ## How to use
 Aim down sights, then scroll up to zoom in or down to zoom out.
 
+RC19 (Testing): the active weapon's own sights must be fully raised. Empty hands, melee weapons and lowered sights cannot activate extra zoom; lowering or holstering the weapon resets it immediately.
+
 ## Settings
 | Where | Setting | Default | Meaning |
 |---|---|---|---|
