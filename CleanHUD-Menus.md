@@ -35,3 +35,11 @@ From 0.1.19 RC16, the stacked DISCORD/GITHUB buttons share one background so the
 Clean menus also owns the persistent loading screen. `plugins\WildWasteland\LoadingScreens\Screen1.png`, `Screen2.png`, etc. are selected randomly on each load/autosave (repeats allowed), with editable tips from `screens.json` (RC1 includes Screens 1–5). LOADING stays bottom left in the CleanHUD font through scene changes; the smaller tip is near top left. Apocasaver autosaves show AUTOSAVING until its presentation cleanup finishes. Changed images/tips apply on the next load/save; unchanged textures stay cached. Quit confirmation YES/NO labels are centered.
 
 From 0.1.11 RC8, Clean menus also styles Apocasaver's save-name prompt with the CleanHUD panel, font and gold input. Its original 24-character limit, Enter guard, confirmation/cancel actions and save lifecycle are retained. Disabling Clean menus restores Apocasaver's original prompt.
+
+## Language picker and accents (0.1.25 RC22, Testing)
+
+When optional ApocaLanguage is loaded and ShowLanguageButton is enabled, LANGUAGE opens a CleanHUD panel beside the main menu with the same top alignment. The language names are shown in English using the main menu font, including SIMPLIFIED CHINESE and TRADITIONAL CHINESE. Selecting one calls ApocaLanguage's existing SelectLanguage callback; X, Escape or clicking outside closes the picker. Native corner language buttons stay hidden while Clean menus is enabled and return when it is off. ApocaLanguage is not bundled.
+
+Eight 24-pixel swatches share a frame at screen bottom-centre, raised to leave room for its shadow. Display order: White, Gray, Red, Yellow, Green, Mint, Blue, Purple. Green is a saturated phosphor tint and Mint is #00FF91. The choice persists in settings.cfg under [CleanHUD / Menu] Accent (default Yellow) and colors CleanHUD's yellow text and gold/beige borders throughout its menus and HUD. Swatch colors, item textures and semantic warning/quest colors remain independent. Existing saved choices are preserved when display order changes.
+
+Check all language names and both panel tops on title/ESC screens, all eight accents, the bottom margin and persistence after restarting. Status remains Testing. [RC22 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.25/notes/release-0.1.25-RC22.md).

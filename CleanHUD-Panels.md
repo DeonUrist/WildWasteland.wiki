@@ -39,3 +39,7 @@ Apocapocket stays a separate plugin and owns its inventory, input and saves; no 
 With optional ApocaChaseCamera 0.2.5 installed separately, CleanHUD shows speed, RPM and current/total gears as smaller unboxed text above the weapon panel. The line was lowered by one font height from the initial text-only build. RPM turns red near the limiter; size, height and enable use ChaseCamera's own settings. The compass follows its rendered driving heading. Turning CleanHUD off restores ChaseCamera's original instruments.
 
 The one-off disappearance reported during testing remains unexplained and could not be reproduced; ESC twice restored it. `ChaseCamera readout hidden:` diagnostics require WW global verbose logging and record snapshot age plus view/input/focus flags on a hide transition. No visibility workaround was added. [RC9 changes and tests](https://github.com/DeonUrist/WildWasteland/blob/v0.1.12/notes/release-0.1.12-RC9.md).
+
+## Shared accent (0.1.25 RC22, Testing)
+
+The title/ESC menu's bottom-centre swatches choose White, Gray, Red, Yellow, Green, Mint, Blue or Purple. [CleanHUD / Menu] Accent in settings.cfg saves the choice, default Yellow. It applies to CleanHUD's original yellow text and gold/beige borders, including HUD, inventory, dialogue, journal and map panels. Three owned embedded panel textures recolor in a bounded scheduler slice; disk assets, borrowed item textures and semantic warning/quest colors keep their own colors. Check changes in the gameplay HUD and inventory/map, then restart to verify persistence.
