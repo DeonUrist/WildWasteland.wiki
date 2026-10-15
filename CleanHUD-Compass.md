@@ -30,10 +30,12 @@ Locations use the game's native mapIcon parents and distance, within 1 km only. 
 
 F3 SETTINGS → Game → HUD places Compass Off/On above Patrols on compass, then Locations on compass, Map Off/On, Map markers Off/Ambiguous/On and Map Routes Off/Ambiguous/On. Compass Off hides the entire strip. Map Off closes and disables the native debug map; On restores the game Map key.
 
-Map markers Off hides symbols, Ambiguous shows white question marks, and On shows distinct symbols/colors. Map icons have no name labels. Map Routes Off hides the traffic overlay, Ambiguous uses gray Unknown routes/groups, and On shows faction colors and full names. The modes are independent. Existing Patrols route choices seed the new setting once; native map graphics are restored when CleanHUD is disabled.
+Map markers Off hides symbols, Ambiguous shows white question marks, and On shows distinct symbols/colors. Map icons have no name labels. From 0.1.23 RC20, Map Routes controls only route lines (Off/gray Ambiguous/faction colors On); World traffic markers independently controls moving dots/names, with ambiguity following Map markers. Existing Patrols route choices seed the setting once; native map graphics are restored when CleanHUD is disabled.
 From 0.1.11 RC8, all quest phases use flags on the map and compass, including returns. Each quest keeps a stable color matching the small bar beside its tracker row, including after phase changes and save/load.
 
 ## Remembered locations (0.1.19 RC16, Testing)
+
+RC20 loads POI artwork from `plugins/WildWasteland/CleanHUD/Icons/`, shared by map and compass: Building_* uses building.png, unclassified locations other.png, and camps/caves/wrecks retain separate files. Replace transparent PNGs and restart; preserve customized files when updating. Generic API markers retain diamond.png as fallback. See [CleanHUD Map](CleanHUD-Map).
 
 Approaching a location within 100 horizontal metres reveals its real symbol/color on both map and compass. Visits are recorded even when markers, ambiguity or fog are off. Switching Off/On/Ambiguous does not forget discoveries, and saving/loading preserves them independently for each slot/world seed. Cleared red scrapyards become white using Patrols' saved cleared state; unloaded/unknown camps are not treated as cleared.
 

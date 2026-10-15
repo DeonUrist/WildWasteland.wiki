@@ -906,7 +906,7 @@
     "framework": "Map",
     "status": "Testing",
     "f6": "-",
-    "f7": "Game → HUD → Map; Fog of war; Map markers; Map Routes",
+    "f7": "Game → HUD → Map; Fog of war; Map markers; World traffic markers; Map Routes",
     "since": "0.1.19"
   },
   {

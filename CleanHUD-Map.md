@@ -6,7 +6,7 @@
 | Framework | Map |
 | Status | Testing |
 | F6 toggle | - |
-| F7 tools | Game → HUD → Map; Fog of war; Map markers; Map Routes |
+| F7 tools | Game → HUD → Map; Fog of war; Map markers; World traffic markers; Map Routes |
 | Source | WW map overlay; Immersive Map 1.12.0 exploration format |
 | Since | 0.1.19 |
 
@@ -14,11 +14,15 @@
 
 Adds CleanHUD framing and a glyph hint to the native debug map, plus saved fog of war. Travel reveals terrain even with fog hidden; explored areas survive toggles and save/load. Unexplored location symbols are hidden, while quest flags remain visible.
 
-Map markers and routes offer Off / Ambiguous / On, defaulting to Ambiguous for fresh settings. Location symbols switch from question marks to their real icon/color when approached within 100 horizontal metres, sharing discovery with the compass. Cleared red scrapyards become white. Existing settings are preserved.
+Map markers and routes offer Off / Ambiguous / On. From 0.1.23 RC20, fresh settings use Map markers Ambiguous, World traffic markers On and Map Routes Off. World traffic markers independently controls moving dots/names; Map Routes controls route lines only. Ambiguous markers show gray Unknown traffic and undiscovered question marks. Location symbols switch to their real icon/color when approached within 100 horizontal metres, sharing discovery with the compass. Cleared red scrapyards become white. Existing settings are preserved.
 
 ## Settings
 
 F3 Settings → Game → HUD exposes Map, Fog of war, Map markers and Map Routes. The additional `CleanHUD / Map` entries in settings.cfg are FogRevealRadius (500 m), FogEdgeFade (200 m) and FogOpacity (1); FogOfWar defaults true. Relevant settings import from Immersive Map where applicable.
+
+RC20 adds World traffic markers (`TrafficMarkers`, default true). Mouse wheel zooms the map up to 1.5x and resets on close; weapon/body wheel zoom stands down while the map is open. The green player chevron is 18x21 HUD units with a 22x25 outline, above routes and marker icons.
+
+Editable map/compass artwork lives in `plugins/WildWasteland/CleanHUD/Icons/`: building.png for Building_*, other.png for unclassified POIs, plus camp.png, cave.png, wreck.png and unknown.png. diamond.png remains the generic compass API fallback; player.png is the player chevron. Use transparent white PNGs, preserve customized files on updates and restart after replacing them. Higher-resolution images retain their UI draw size.
 
 ## Saves and compatibility
 

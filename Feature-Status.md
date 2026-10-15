@@ -96,7 +96,7 @@ Totals: Backlog 8, Working on 0, Testing 91, Verified 1, Done 2 (102 entries).
 | CleanHUD Panels | CleanHUD | HUD | Testing | - | Game → HUD | [CleanHUD-Panels](CleanHUD-Panels) |
 | CleanHUD Menus | CleanHUD | Menu | Testing | - | Game → HUD → Clean menus; Debug → EnableCheats | [CleanHUD-Menus](CleanHUD-Menus) |
 | CleanHUD Compass | CleanHUD | Compass | Testing | - | Game → HUD → Clean HUD | [CleanHUD-Compass](CleanHUD-Compass) |
-| CleanHUD Map | CleanHUD | Map | Testing | - | Game → HUD → Map; Fog of war; Map markers; Map Routes | [CleanHUD-Map](CleanHUD-Map) |
+| CleanHUD Map | CleanHUD | Map | Testing | - | Game → HUD → Map; Fog of war; Map markers; World traffic markers; Map Routes | [CleanHUD-Map](CleanHUD-Map) |
 | CleanHUD Message Log | CleanHUD | MessageLog | Testing | - | Game → HUD → Clean HUD | [CleanHUD-Message-Log](CleanHUD-Message-Log) |
 | Optional Engine Sim bridge | EngineSimCompat | Compatibility | Testing | - (module switch in F3 Modules) | Modules → Engine Sim compatibility; Performance | [Engine-Sim-Compatibility](Engine-Sim-Compatibility) |
 | Apocapocket | Future | Inventory | Backlog | - | - | [Backlog-Candidates](Backlog-Candidates) |

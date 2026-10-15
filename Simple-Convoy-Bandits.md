@@ -11,7 +11,7 @@
 | Since | 0.1.0 |
 
 ## What it does
-Convoy raiders the Patrols module marks get cheap senses and a simple brain (look every 0.8 s, think every 0.6 s, hold at 70 % of the gun's reach with a clear line, one obstacle sweep). Keeps big convoys affordable.
+Convoy raiders the Patrols module marks get cheap senses and a simple brain. From 0.1.23 RC20 they chase through baked navigation/feelers, think at the brain interval within its existing cap and target the player only after awareness or fought-memory. Calm crew stop leftover running and can follow travel orders back to their car or as foot travelers. The firing hold rule remains unchanged. Crew fought-memory defaults to 90 s; camp NPCs retain their ordinary sight-loss/search behavior. [Crew changes and tests](https://github.com/DeonUrist/WildWasteland/blob/v0.1.23/notes/feature-crew-foot-patrols.md).
 
 ## How to use
 Automatic, through `Services.Npc.SetSimpleConvoyBandit*` (Patrols).

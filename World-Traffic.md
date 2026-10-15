@@ -24,4 +24,10 @@ Turn on `[Patrols] World traffic` (experimental, opt in). Status and tuning on t
 | F7 | `[Patrols / Traffic tuning] FollowRoads, MaxRoadConnectorMetres, MaxGroups, MaxRealCars, LoadRange, UnloadRange, DestinationGraceSeconds, ConvoyGuardRange, PatrolMemorySeconds` | true, 350, 24, 24, 650, 1000, 180, 300, 20 | Simulation limits. |
 
 ## Notes
+
+### Foot patrols (0.1.23 RC20, Testing)
+
+Game → World → Foot patrols defaults On and requires world traffic. Groups of 2–5 Scrapyard/Coyote travelers leave uncleared camps at least 500 m from the player, visit real POIs and return. They simulate at distance and become NPCs nearby; a loaded destination receives them as residents. Crew stranded without a usable car can form foot journeys after combat. Journeys persist in the existing traffic sidecar. They have no route ink or compass markers; moving map dots/names follow World traffic markers, fog and Map markers ambiguity.
+
+New tuning is under Patrols / Traffic tuning in tools.cfg: maximum generated groups 2, spawn chance 35%, checks 60 s, simulated speed 1.3 m/s, load/unload 280/400 m, preferred POI distance 1000 m and source distance 500 m. [Detailed settings and tests](https://github.com/DeonUrist/WildWasteland/blob/v0.1.23/notes/feature-crew-foot-patrols.md). Status remains Testing.
 The traffic state is saved with the game. Road cache: `config\WildWasteland\Patrols\roads\` (the old `config\Apocapatrol.roads\` is read as well).

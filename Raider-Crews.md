@@ -25,4 +25,10 @@ Automatic.
 | F7 | `[Patrols / Driving] BailChance / StuckBailChance` | 25 / 100 | Who gets out. |
 
 ## Notes
+
+### Dismounted crew and return to car (0.1.23 RC20, Testing)
+
+Crew on foot use baked navigation/feelers and only acquire the player through normal awareness or fought-memory. They stop leftover native running when combat ends. Return to car (default On, Debug switches) sends calm survivors back to a usable car, preserves seat order and lets a living passenger/gunner take a dead driver's place; departure waits for everyone. Stuck/destroyed/taken/unusable cars cancel regrouping, allowing stranded crew to become foot travelers. Regroups are not saved; foot journeys are.
+
+NPC / Senses FoughtMemorySeconds defaults to 90 s for crew; ordinary camp NPCs retain their sight-loss/search behavior. NPC / Idle TravelRunBeyond defaults to 25 m. See [crew settings and diagnostics](https://github.com/DeonUrist/WildWasteland/blob/v0.1.23/notes/feature-crew-foot-patrols.md). Check combat end, a dead driver, a stuck/destroyed car and save/load before marking Verified.
 Raises `Services.CrewBailedOut(car, pax, npc)` after every bail-out. A seated crew member's line-of-sight sensors without a target are short-circuited (Core LOS hook).

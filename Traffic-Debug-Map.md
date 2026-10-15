@@ -14,6 +14,8 @@
 On the game's debug map: every traffic route as a line, group labels, cleared camps, battle skulls and merchants.
 
 ## How to use
+
+From 0.1.23 RC20 with CleanHUD enabled, F3 → Game → HUD → World traffic markers controls moving dots/names (default On), independently of Map Routes (fresh default Off), which controls route lines. Ambiguous Map markers shows gray Unknown traffic; fog hides unexplored traffic. Foot travelers draw a dot/name without route ink or compass markers. Existing route settings are preserved. The legacy switches below remain the fallback without CleanHUD's map service.
 F7 → World traffic → DebugMap on, then open the game's debug map.
 
 ## Settings

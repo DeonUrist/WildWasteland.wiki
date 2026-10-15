@@ -16,11 +16,17 @@ Shows HP/armor bottom left, bandage/first-aid/weapon slots bottom centre and cur
 
 ## How to use
 
+From 0.1.23 RC20, the native bolts balance appears above the top-left edge of HP/armor with a small gold bolt icon and black outlines. Replace `plugins/WildWasteland/CleanHUD/Icons/bolt.png` with white artwork on a transparent PNG and restart; 128x128 is suitable, and displayed size stays 26x26 HUD units. Vehicle Hints and Vehicle Icons have separate Off/On controls (default on). Gear/RPM/Speed Hud is the renamed ChaseCam HUD control, immediately under Vehicle Hints.
+
 F7 → Game → HUD → Clean HUD enables the replacement. Needs adds water/food/sleep. HP and armor numbers adds bar values. Insanity appears top right while above zero. Vehicle ignition, handbrake and playing cassette/volume use matching vector icons to its left; hiding Insanity lets them pack against the right edge. Needs and HP/armor numbers are on by default in RC1. Scale ranges from 0.5 to 1.5 and grows each panel away from its screen edge. Switch Clean HUD off to restore native graphics.
 
 Edit `config\WildWasteland\CleanHUD\layout.json` to reposition groups; it reloads within two seconds. Modded-item icons may initially be blank until their queued render finishes. Validate weapon switching/reloads, healing, F9 hide/show and module off/on in game.
 
 From 0.1.19 RC16, water, food and sleep icons/numbers flash yellow at 80–90 and red above 90. Check both thresholds and that the regular colors return below 80; status remains Testing.
+
+## Inventory sheet (0.1.23 RC20, Testing)
+
+Tab/rebound Player Sheet opens a CleanHUD inventory with padded faction/day/time labels, a framed survivor portrait, equipment in its original positions and one ammo/supplies box including grenade/battery counts. It clears the HP/armor and weapon panels. Opening pauses, frees the mouse and blocks actions through the same modal session as F3. Click binoculars, armor, flashlight or backpack to drop them through the native item actions. Tab/Escape closes and restores input. Check all four equipment drops and capacity/effect changes, plus both needs layouts. [RC20 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.23/notes/release-0.1.23-RC20.md).
 
 ## Apocapocket compatibility (0.1.6 RC3, Testing)
 
