@@ -94,7 +94,7 @@ Totals: Backlog 8, Working on 0, Testing 93, Verified 1, Done 2 (104 entries).
 | War Rig Storm Shelter | Patrols | WarRig | Testing | - | Patrols & vehicles → War Rig | [War-Rig-Storm-Shelter](War-Rig-Storm-Shelter) |
 | War Rig Ground Recovery | Patrols | WarRig | Testing | `[Patrols] War Rig ground recovery` | Patrols & vehicles → War Rig | [War-Rig-Ground-Recovery](War-Rig-Ground-Recovery) |
 | CleanHUD Panels | CleanHUD | HUD | Testing | - | Game → HUD | [CleanHUD-Panels](CleanHUD-Panels) |
-| CleanHUD Menus | CleanHUD | Menu | Testing | - | Game → HUD → Clean menus; Debug → EnableCheats | [CleanHUD-Menus](CleanHUD-Menus) |
+| CleanHUD Menus | CleanHUD | Menu | Testing | - | F3 Debug → Clean menus; title/ESC → WILD WASTELAND; F3 accent swatches | [CleanHUD-Menus](CleanHUD-Menus) |
 | CleanHUD Compass | CleanHUD | Compass | Testing | - | Game → HUD → Clean HUD | [CleanHUD-Compass](CleanHUD-Compass) |
 | CleanHUD Map | CleanHUD | Map | Testing | - | Game → HUD → Map; Fog of war; Map markers; World traffic markers; Map Routes | [CleanHUD-Map](CleanHUD-Map) |
 | Binocular Exploration | CleanHUD | Map | Testing | - | Game → HUD → Fog of war / World traffic markers | [Binocular-Exploration](Binocular-Exploration) |

@@ -2,6 +2,10 @@
 
 Wild Wasteland runs every module's periodic work through one scheduler so the whole mod has one frame budget, and it measures itself. 0.1.0 has **not been measured in the game yet**; the numbers in the repo's `docs/perf-log.md` are to be filled by the first in-game run.
 
+## Settings (RC24)
+
+F3 Performance keeps the optimization module switch, presets and overall measurement preview, including Reset counters / Write census file. Every individual feature mode, shadow result, feature statistic and tuning override below that preview is now in F3 Developer. Enable Debug in F6, then Developer mode at the bottom of F3 Debug to reveal it. Existing saved choices and defaults are preserved.
+
 ## The budget
 
 - Managed time of the whole mod: average <= **0.5 ms per frame**, worst frame <= **2 ms**, in every scenario (idle, camp fight, driving across a tile boundary, loading a save, convoy with many vehicles).

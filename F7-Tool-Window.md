@@ -1,6 +1,6 @@
 # Internal SETTINGS menu (formerly F7)
 
-Press **F3** by default in RC1. Rebind **In-Game Settings Button** in F6 → Wild Wasteland. The menu pauses the game; Escape or CLOSE closes it. Changes apply live unless the setting says restart.
+Press **F3** by default in RC1. Rebind **In-Game Settings Button** in F6 → Wild Wasteland. The menu pauses the game; Escape or BACK closes it. Changes apply live unless the setting says restart.
 
 | Page | Controls |
 |---|---|
@@ -8,9 +8,11 @@ Press **F3** by default in RC1. Rebind **In-Game Settings Button** in F6 → Wil
 | Game → World | Enemy Vehicles (Loner / New arrival / Fury road), New POI. |
 | Game → HUD | Crosshair and hit feedback first, then Needs, HP/armor numbers, Insanity, driving HUD choices, compass and independent map/traffic/route modes. |
 | Modules | Every module switch, conflicts/errors, and scheduler performance. |
-| Performance | Separate experimental optimization presets, switches and frame-time diagnostics. See [[Performance-Module]]. |
+| Performance | Optimization enable switch, presets, frame-time preview and Reset counters / Write census file. See [[Performance-Module]]. |
 | Debug | Requires Enable Debug in F6. Patrol editor access first, then logging, navigation display and switches (Ground recovery first). Clean HUD/Clean menus and Allow stew pot spilling live here. Developer mode is the final checkbox. |
-| Developer | Requires both Enable Debug and Developer mode. Contains the remaining advanced editors, settings and diagnostics. |
+| Developer | Requires both Enable Debug and Developer mode. Individual performance modes, feature statistics, shadow results and tuning overrides, followed by the advanced editors, settings and diagnostics. |
+
+RC24 uses CleanHUD's panel, atlas text throughout, 54-unit rows, right-side toggles, text choices, filled slider bars and the shared eight-color palette. Gold WILD WASTELAND entries above SETTINGS open this menu from title and ESC screens; closing returns to that menu and preserves its pause.
 
 Gameplay settings, module switches and hotkeys live in `BepInEx\config\WildWasteland\settings.cfg`. Technical settings and editor controls live in `tools.cfg`. Debug editor keys act only in their appropriate in-game context after closing SETTINGS. [[Weapon-Pose-Editor]], [[Patrol-Editor]], [[Template-Recorder]], [[Turret-Spot-Editor]], [[Bus-Passenger-Pose-Editor]] and [[Merchant-Item-Placement]] explain their controls.
 

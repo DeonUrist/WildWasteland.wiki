@@ -6,7 +6,7 @@
 | Framework | Menu |
 | Status | Testing |
 | F6 toggle | - |
-| F7 tools | Game → HUD → Clean menus; Debug → EnableCheats |
+| F7 tools | F3 Debug → Clean menus; title/ESC → WILD WASTELAND; F3 accent swatches |
 | Source | CleanHUD 1.5.1 / 119a2f8 (Menu.cs, Keys.cs, GlyphText.cs) |
 | Since | 0.1.4 |
 
@@ -16,7 +16,7 @@ Restyles title and pause menus with the CleanHUD font/panels. Native button FSM 
 
 ## How to use
 
-Enable Clean menus in F7 Game / HUD. Menus use mouse hover. In Controls, click a key then press its replacement; Backspace clears, Escape cancels. Escape returns from sub-screens/dialogs without resuming gameplay. Menus yield input to WW editors and Apocasetter.
+Enable Clean menus in F3 Debug. Menus use mouse hover. In Controls, click a key then press its replacement; Backspace clears, Escape cancels. Escape returns from sub-screens/dialogs without resuming gameplay. Menus yield input to WW editors and Apocasetter.
 
 DLL key discovery is asynchronous; it never waits on the worker. If Controls opens before discovery completes, reopen it when discovery finishes. Scene keys are discovered in scheduler slices and cached for the title screen. Verify title/pause settings, save slots, native MODS access, key rebinding and off/on restoration in game.
 
@@ -27,6 +27,10 @@ From 0.1.16 RC13, the title menu shows UPDATE AVAILABLE in the top right, labele
 Controls uses a draggable scrollbar and mouse-wheel scrolling, with background dragging disabled. Duplicate counts and conflicting bindings remain in Controls; the main screen no longer displays the red duplicate-key warning. UPDATE AVAILABLE uses a dark weapon-info-style panel behind its existing notice and mod label.
 
 Smaller framed DISCORD and GITHUB buttons stack vertically at the bottom right of the title/pause main screens, above MODS. They open https://discord.gg/f56btNbPg and https://github.com/DeonUrist/WildWasteland. Settings and confirmation dialogs hide them, and disabling Clean menus restores the native menus. No config entries or save formats change. Test scrollbar/track/wheel behavior, stationary background dragging, both links, visibility and Controls-only duplicate warnings. [RC15 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.18/notes/release-0.1.18-RC15.md). Status remains Testing.
+
+## F3 settings (0.1.27 RC24, Testing)
+
+The config uses the shared CleanHUD panel and atlas for every label, value and wrapped description, matching the menu scale and 54-unit setting rows. Boolean controls have right-side boxes, choices use text, key bindings use frames and sliders use filled gradient bars. Eight live swatches color the controls and headings. A fixed gold WILD WASTELAND entry immediately above SETTINGS opens config from title/ESC menus; Back/Escape returns to the menu without resuming paused gameplay. Graphics has an explicit Apply Display button. In-game verification remains Testing.
 
 ## Loading and autosaves
 

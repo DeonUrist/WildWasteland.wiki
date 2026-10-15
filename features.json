@@ -886,7 +886,7 @@
     "framework": "Menu",
     "status": "Testing",
     "f6": "-",
-    "f7": "Game → HUD → Clean menus; Debug → EnableCheats",
+    "f7": "F3 Debug → Clean menus; title/ESC → WILD WASTELAND; F3 accent swatches",
     "since": "0.1.4"
   },
   {

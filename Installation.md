@@ -1,6 +1,6 @@
 # Installation
 
-Wild Wasteland (WW) is one BepInEx 5 plugin, `WildWasteland.dll`, combining gameplay modules. Version 0.1.26 RC23 is experimental; features marked Testing await Denis's in-game verification.
+Wild Wasteland (WW) is one BepInEx 5 plugin, `WildWasteland.dll`, combining gameplay modules. Version 0.1.27 RC24 is experimental; features marked Testing await Denis's in-game verification.
 
 ## 1. What it replaces
 
