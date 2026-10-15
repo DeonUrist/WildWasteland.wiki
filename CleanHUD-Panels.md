@@ -25,3 +25,9 @@ Edit `config\WildWasteland\CleanHUD\layout.json` to reposition groups; it reload
 With optional Apocapocket 2.0.10 enabled, the slot row shows three to six logical inventory entries according to backpack capacity. Extra-slot weapons highlight their logical slot while retaining the original native-slot icons. Ordinary stored/held items use Apocapocket's icons and an ITEM presentation without weapon ammo fields. The row fits inside its existing area and key badges show the current primary bindings.
 
 Apocapocket stays a separate plugin and owns its inventory, input and saves; no new Wild Wasteland config entries are required. Switching CleanHUD off restores the native pocket graphics. Without Apocapocket, the row retains three slots. Check backpack changes, extra-slot draw/holster, item retrieval, rebinding, save/load and module off/on; [detailed test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.6/notes/compat-Apocapocket-CleanHUD.md). Status remains Testing.
+
+## ChaseCamera compatibility (0.1.12 RC9, Testing)
+
+With optional ApocaChaseCamera 0.2.5 installed separately, CleanHUD shows speed, RPM and current/total gears as smaller unboxed text above the weapon panel. The line was lowered by one font height from the initial text-only build. RPM turns red near the limiter; size, height and enable use ChaseCamera's own settings. The compass follows its rendered driving heading. Turning CleanHUD off restores ChaseCamera's original instruments.
+
+The one-off disappearance reported during testing remains unexplained and could not be reproduced; ESC twice restored it. `ChaseCamera readout hidden:` diagnostics require WW global verbose logging and record snapshot age plus view/input/focus flags on a hide transition. No visibility workaround was added. [RC9 changes and tests](https://github.com/DeonUrist/WildWasteland/blob/v0.1.12/notes/release-0.1.12-RC9.md).

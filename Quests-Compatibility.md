@@ -41,3 +41,9 @@ Active objectives, distance and time also use the CleanHUD font, warm white text
 ## Delivery recovery (RC7 and RC8, Testing)
 
 Distant camps remain eligible. At a ready destination with no recipient, a fresh NPC scan and 15 seconds of active play within 30 m change the quest to return its goods and explain that nobody was there. Known-cleared destination camps fail immediately. Missing/dead return givers or ready but empty return points fail the return; unloaded or still-spawning camps do not count as empty. Original deadlines and saved quest fields are retained. [Delivery test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.11/notes/release-0.1.10-RC7.md).
+
+## Crew restrictions (0.1.12 RC9, Testing)
+
+Seated vehicle crew cannot be hired or offer new quests. Former crew on foot can be hired under the original rules but cannot offer new quests. Existing turn-ins and follower dismissal remain available; cached acceptance and scripted quest.give are guarded too.
+
+Bailout and turret survivors retain their existing numbered native names in a per-slot `QuestsCompat/Saves/<slot>.crew.txt` sidecar, saved after the native flush. Save-time capture includes crew that have not been spoken to. New worlds clear the history; pre-patch survivors whose origin tags were already lost cannot be reconstructed. No NPC is renamed, retained or respawned by this history. [Behavior and test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.12/notes/patch-crew-quest-restrictions.md).

@@ -30,3 +30,5 @@ Press the game's Change Camera key. Hold (or with `ToggleObserving` press) the O
 
 ## Notes
 Shots, picks and use still start from your first-person eye: only the picture is drawn from behind. After every frame the camera's matrices are reset so the game's mouse picks stay correct.
+
+From 0.1.12 RC9, optional ApocaChaseCamera 0.2.5 can use its original Apocaplayer bridge with WW's PlayerBody types. ChaseCamera retains the unarmed driving camera, aim recenter, cutaway and origin handling; armed and special views retain their original ownership rules. Keep it installed separately. Vanilla UI uses its original instruments; CleanHUD shows smaller unboxed speed/RPM/gear text above the weapon panel. Status remains Testing; [RC9 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.12/notes/release-0.1.12-RC9.md).
