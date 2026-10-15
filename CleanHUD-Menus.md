@@ -22,6 +22,12 @@ DLL key discovery is asynchronous; it never waits on the worker. If Controls ope
 
 From 0.1.16 RC13, the title menu shows UPDATE AVAILABLE in the top right, labeled WILD WASTELAND, when this mod's GitHub releases contain a newer version than the installed build. Clicking opens that release page. The asynchronous check runs once per game launch, includes experimental prereleases, and does not depend on the Apocasetter index or installer. The button follows Clean menus and hides in settings, confirmation dialogs and the pause menu. Network/API failures leave it hidden and log a `WW update check:` warning. Status remains Testing: check the matching-version log `WW update check: installed 0.1.16; no newer release`, then restart after a newer release to verify the notice and link. No config entries or save formats change.
 
+## Menu controls and links (0.1.18 RC15, Testing)
+
+Controls uses a draggable scrollbar and mouse-wheel scrolling, with background dragging disabled. Duplicate counts and conflicting bindings remain in Controls; the main screen no longer displays the red duplicate-key warning. UPDATE AVAILABLE uses a dark weapon-info-style panel behind its existing notice and mod label.
+
+Smaller framed DISCORD and GITHUB buttons stack vertically at the bottom right of the title/pause main screens, above MODS. They open https://discord.gg/f56btNbPg and https://github.com/DeonUrist/WildWasteland. Settings and confirmation dialogs hide them, and disabling Clean menus restores the native menus. No config entries or save formats change. Test scrollbar/track/wheel behavior, stationary background dragging, both links, visibility and Controls-only duplicate warnings. [RC15 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.18/notes/release-0.1.18-RC15.md). Status remains Testing.
+
 ## Loading and autosaves
 
 Clean menus also owns the persistent loading screen. `plugins\WildWasteland\LoadingScreens\Screen1.png`, `Screen2.png`, etc. are selected randomly on each load/autosave (repeats allowed), with editable tips from `screens.json` (RC1 includes Screens 1–5). LOADING stays bottom left in the CleanHUD font through scene changes; the smaller tip is near top left. Apocasaver autosaves show AUTOSAVING until its presentation cleanup finishes. Changed images/tips apply on the next load/save; unchanged textures stay cached. Quit confirmation YES/NO labels are centered.
