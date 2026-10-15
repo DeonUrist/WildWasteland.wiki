@@ -20,6 +20,8 @@ F7 → Game → HUD → Clean HUD enables the replacement. Needs adds water/food
 
 Edit `config\WildWasteland\CleanHUD\layout.json` to reposition groups; it reloads within two seconds. Modded-item icons may initially be blank until their queued render finishes. Validate weapon switching/reloads, healing, F9 hide/show and module off/on in game.
 
+From 0.1.19 RC16, water, food and sleep icons/numbers flash yellow at 80–90 and red above 90. Check both thresholds and that the regular colors return below 80; status remains Testing.
+
 ## Apocapocket compatibility (0.1.6 RC3, Testing)
 
 With optional Apocapocket 2.0.10 enabled, the slot row shows three to six logical inventory entries according to backpack capacity. Extra-slot weapons highlight their logical slot while retaining the original native-slot icons. Ordinary stored/held items use Apocapocket's icons and an ITEM presentation without weapon ammo fields. The row fits inside its existing area and key badges show the current primary bindings.

@@ -115,6 +115,7 @@
   - [CleanHUD Panels](CleanHUD-Panels)
   - [CleanHUD Menus](CleanHUD-Menus)
   - [CleanHUD Compass](CleanHUD-Compass)
+  - [CleanHUD Map](CleanHUD-Map)
   - [CleanHUD Message Log](CleanHUD-Message-Log)
 - [EngineSimCompat](EngineSimCompat-Module)
   - [Optional Engine Sim bridge](Engine-Sim-Compatibility)

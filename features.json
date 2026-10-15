@@ -900,6 +900,16 @@
     "since": "0.1.4"
   },
   {
+    "title": "CleanHUD Map",
+    "page": "CleanHUD-Map",
+    "module": "CleanHUD",
+    "framework": "Map",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Game → HUD → Map; Fog of war; Map markers; Map Routes",
+    "since": "0.1.19"
+  },
+  {
     "title": "CleanHUD Message Log",
     "page": "CleanHUD-Message-Log",
     "module": "CleanHUD",

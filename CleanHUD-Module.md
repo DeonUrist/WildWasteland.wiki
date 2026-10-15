@@ -21,6 +21,7 @@ Replaces the native vitals, weapon/quick-slot display, compass, message text and
 | [CleanHUD Panels](CleanHUD-Panels) | HUD | F7 Game → HUD → Clean HUD |
 | [CleanHUD Menus](CleanHUD-Menus) | Menu | F7 Game → HUD → Clean menus |
 | [CleanHUD Compass](CleanHUD-Compass) | Compass | Clean HUD |
+| [CleanHUD Map](CleanHUD-Map) | Map | Map; Fog of war; Map markers; Map Routes |
 | [CleanHUD Message Log](CleanHUD-Message-Log) | MessageLog | Clean HUD |
 | [Quest compatibility](Quests-Compatibility) | Optional dialogue/journal/map bridge | Clean HUD; QuestsCompat |
 
@@ -28,7 +29,7 @@ Replaces the native vitals, weapon/quick-slot display, compass, message text and
 
 F7 Game / HUD: Clean HUD, Clean menus, Needs, HP and armor numbers, Insanity and Scale. Debug exposes EnableCheats. Module Enabled and job timings are in Modules. Entries live under CleanHUD / HUD and CleanHUD / Menu in `BepInEx\config\WildWasteland\settings.cfg`. Layout and game-key cache live in `config\WildWasteland\CleanHUD\`. All 46 textures/font assets are embedded.
 
-Missing WW settings copy the standalone choices individually, even when WW is already installed. Layout and game_keys.txt copy only if absent; old files are preserved. No new save data; menus retain native SaveSettings.es3, Settings.xml and PlayerPrefs behavior.
+Missing WW settings copy the standalone choices individually, even when WW is already installed. Layout and game_keys.txt copy only if absent; old files are preserved. Menus retain native SaveSettings.es3, Settings.xml and PlayerPrefs behavior. From 0.1.19 RC16, per-slot fog and location-discovery sidecars live in CleanHUD/Saves; see the Map and Compass pages.
 
 ## Performance and lifecycle
 

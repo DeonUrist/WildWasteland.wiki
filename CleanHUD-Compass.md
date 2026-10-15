@@ -20,7 +20,7 @@ Edit the compass section of `config\WildWasteland\CleanHUD\layout.json`. Public 
 
 ## Vehicle groups and nearby locations (0.1.5 RC2, Testing)
 
-SETTINGS → Game → HUD exposes **Patrols on compass** and **Locations on compass (1 km)** separately, both on by default (`CleanHUD / HUD` ShowConvoys / ShowLocations in settings.cfg). Each offers Off / Ambiguous / On. From 0.1.14 RC11, ambiguous patrols keep their car icons and all appear white; ambiguous locations use white question marks. Both retain distances. AmbiguousPatrols / AmbiguousLocations default false and preserve the original On/Off choices. Quest flags and map modes are unchanged.
+SETTINGS → Game → HUD exposes **Patrols on compass** and **Locations on compass (1 km)** separately (`CleanHUD / HUD` ShowConvoys / ShowLocations in settings.cfg). Each offers Off / Ambiguous / On. From 0.1.14 RC11, ambiguous patrols keep their car icons and all appear white; undiscovered ambiguous locations use white question marks. Both retain distances. From 0.1.19 RC16, fresh settings default to Ambiguous; existing saved choices are preserved.
 
 Vehicle groups use one car icon with distance: merchants yellow, Coyotes green (including Coyote convoys), patrols red, other convoys orange. Groups remain tracked as physical vehicles or virtual world traffic; retired/captured groups are removed, and traffic members are not shown twice. Manual/parked merchants and editor spawn groups are included. This is independent of the debug map.
 
@@ -32,3 +32,9 @@ F3 SETTINGS → Game → HUD places Compass Off/On above Patrols on compass, the
 
 Map markers Off hides symbols, Ambiguous shows white question marks, and On shows distinct symbols/colors. Map icons have no name labels. Map Routes Off hides the traffic overlay, Ambiguous uses gray Unknown routes/groups, and On shows faction colors and full names. The modes are independent. Existing Patrols route choices seed the new setting once; native map graphics are restored when CleanHUD is disabled.
 From 0.1.11 RC8, all quest phases use flags on the map and compass, including returns. Each quest keeps a stable color matching the small bar beside its tracker row, including after phase changes and save/load.
+
+## Remembered locations (0.1.19 RC16, Testing)
+
+Approaching a location within 100 horizontal metres reveals its real symbol/color on both map and compass. Visits are recorded even when markers, ambiguity or fog are off. Switching Off/On/Ambiguous does not forget discoveries, and saving/loading preserves them independently for each slot/world seed. Cleared red scrapyards become white using Patrols' saved cleared state; unloaded/unknown camps are not treated as cleared.
+
+Discovery is stored in `config/WildWasteland/CleanHUD/Saves/<slot>.locations.txt`; no new discovery settings are required. Verify approaching, moving away, display toggles, save/load and cleared scrapyards on both displays. See [CleanHUD Map](CleanHUD-Map) for separate fog exploration and [RC16 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.19/notes/release-0.1.19-RC16.md).
