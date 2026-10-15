@@ -18,6 +18,8 @@ Adds a CleanHUD conversation window while preserving original dialogue and quest
 
 Install Apocatalker 2.0.0 and Apocalypter Quests 1.8.0 separately under BepInEx/plugins, including their original dialogue, quest, faction, theme and voice files. Keep both enabled. WW's optional dependencies load them before the bridge. No extra quest assets are included in the WW release.
 
+RC23 warns and attempts integration with Quests versions other than the tested 1.8.0 baseline, including installed 1.8.2; it no longer rejects the version number alone. Missing runtime hooks still fail normally. Test dialogue, tracker, journal, notifications and follower behavior with the installed version before declaring it verified.
+
 Use the original Talk key (default F), quest log key (J) and hire controls. CleanHUD HUD off or module off restores the source dialogue and journal windows. The compatibility switch and timings are in F3 Modules. Original Talk/Quests config files retain their settings.
 
 ## Saves and performance

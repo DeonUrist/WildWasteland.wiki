@@ -14,19 +14,19 @@
 
 Adds CleanHUD framing and a glyph hint to the native debug map, plus saved fog of war. Travel reveals terrain even with fog hidden; explored areas survive toggles and save/load. Unexplored location symbols are hidden, while quest flags remain visible.
 
-Map markers and routes offer Off / Ambiguous / On. From 0.1.23 RC20, fresh settings use Map markers Ambiguous, World traffic markers On and Map Routes Off. World traffic markers independently controls moving dots/names; Map Routes controls route lines only. Ambiguous markers show gray Unknown traffic and undiscovered question marks. Location symbols switch to their real icon/color when approached within 100 horizontal metres, sharing discovery with the compass. Cleared red scrapyards become white. Existing settings are preserved.
+Map markers, World traffic markers and Map Routes independently offer Off / Ambiguous / On. From 0.1.26 RC23, fresh settings use Map markers Ambiguous, World traffic markers Ambiguous and Map Routes Off. Location ambiguity no longer controls traffic ambiguity. Locations gain real icons/colors within 100 horizontal metres or when observed through binoculars; discoveries are shared with the compass and saved. Binocular-identified patrols/travelers gain real moving map names/colors for their current group lifetime. Cleared red scrapyards become white. Existing settings migrate.
 
 ## Settings
 
-F3 Settings → Game → HUD exposes Map, Fog of war, Map markers and Map Routes. The additional `CleanHUD / Map` entries in settings.cfg are FogRevealRadius (500 m), FogEdgeFade (200 m) and FogOpacity (1); FogOfWar defaults true. Relevant settings import from Immersive Map where applicable.
+F3 Settings → Game → HUD exposes Map, Fog of war, Map markers, World traffic markers and Map Routes. Additional `CleanHUD / Map` entries in settings.cfg are FogRevealRadius (base 500 m), FogEdgeFade (200 m) and FogOpacity (1); FogOfWar defaults true. RC23 reveals twice the base radius, normally 1 km. Binoculars extend the viewed cone to 2x normal range (2 km); the scoped sniper extends fog only to 1.5x (1.5 km), without names or identification. See [[Binocular-Exploration]]. Relevant settings import from Immersive Map where applicable.
 
-RC20 adds World traffic markers (`TrafficMarkers`, default true). Mouse wheel zooms the map up to 1.5x and resets on close; weapon/body wheel zoom stands down while the map is open. The green player chevron is 18x21 HUD units with a 22x25 outline, above routes and marker icons.
+RC23 migrates the old TrafficMarkers boolean to `TrafficMarkersMode` with independent detail. Mouse wheel zooms the map up to 1.5x and resets on close; weapon/body/binocular wheel zoom stands down while the map is open. The green player chevron is 18x21 HUD units with a 22x25 outline, above routes and marker icons.
 
 Editable map/compass artwork lives in `plugins/WildWasteland/CleanHUD/Icons/`: building.png for Building_*, other.png for unclassified POIs, plus camp.png, cave.png, wreck.png and unknown.png. diamond.png remains the generic compass API fallback; player.png is the player chevron. Use transparent white PNGs, preserve customized files on updates and restart after replacing them. Higher-resolution images retain their UI draw size.
 
 ## Saves and compatibility
 
-Exploration saves to `config/WildWasteland/CleanHUD/Saves/<slot>.fog.bin`. If absent, matching `config/ImmersiveMap/slots/<slot>_seed<N>.bin` exploration imports once. A loaded standalone Immersive Map disables only WW fog. Location discoveries use a separate `<slot>.locations.txt` sidecar with a world-seed header. From 0.1.20 RC17, fog writes immediately at SaveLoadGame wait/SaveGame so save-and-quit cannot drop its pending write; location discovery retains SaveBus.AfterSave. Native game save keys and sidecar formats remain unchanged.
+Exploration saves to `config/WildWasteland/CleanHUD/Saves/<slot>.fog.bin`. If absent, matching `config/ImmersiveMap/slots/<slot>_seed<N>.bin` exploration imports once. With standalone Immersive Map loaded, WW fog waits for the replacement restart; Apocasetter queues the standalone for disable when available. Location discoveries use a separate `<slot>.locations.txt` sidecar with a world-seed header. From 0.1.20 RC17, fog writes immediately at SaveLoadGame wait/SaveGame so save-and-quit cannot drop its pending write; location discovery retains SaveBus.AfterSave. Native game save keys and sidecar formats remain unchanged.
 
 Fog uses a world-anchored Alpha8 window with chunk copies, rather than rebuilding the full exploration texture. Uploads are limited to four per second while the map is open. Native location discovery uses the existing sliced scene traversal.
 

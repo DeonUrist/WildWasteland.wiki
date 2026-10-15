@@ -18,16 +18,17 @@ Replaces the native vitals, weapon/quick-slot display, compass, message text and
 
 | Page | Framework | Control |
 |---|---|---|
-| [CleanHUD Panels](CleanHUD-Panels) | HUD | F7 Game → HUD → Clean HUD |
-| [CleanHUD Menus](CleanHUD-Menus) | Menu | F7 Game → HUD → Clean menus |
+| [CleanHUD Panels](CleanHUD-Panels) | HUD | F3 Debug → Switches → Clean HUD |
+| [CleanHUD Menus](CleanHUD-Menus) | Menu | F3 Debug → Switches → Clean menus |
 | [CleanHUD Compass](CleanHUD-Compass) | Compass | Clean HUD |
 | [CleanHUD Map](CleanHUD-Map) | Map | Map; Fog of war; Map markers; World traffic markers; Map Routes |
+| [Binocular Exploration](Binocular-Exploration) | Map | Binoculars; scoped sniper fog reveal |
 | [CleanHUD Message Log](CleanHUD-Message-Log) | MessageLog | Clean HUD |
 | [Quest compatibility](Quests-Compatibility) | Optional dialogue/journal/map bridge | Clean HUD; QuestsCompat |
 
 ## Settings and files
 
-F7 Game / HUD: Clean HUD, Clean menus, Needs, HP and armor numbers, Insanity, Vehicle Hints, Gear/RPM/Speed Hud, Vehicle Icons and Scale. Debug exposes EnableCheats. Module Enabled and job timings are in Modules. Entries live under CleanHUD / HUD, CleanHUD / Menu and CleanHUD / Map in `BepInEx\config\WildWasteland\settings.cfg`. Layout and game-key cache live in `config\WildWasteland\CleanHUD\`. From RC20, editable map/compass and bolt PNGs ship separately in `plugins\WildWasteland\CleanHUD\Icons\`; remaining UI/font assets stay embedded. Preserve customized PNGs on updates. The inventory sheet and bolts balance are documented in [CleanHUD Panels](CleanHUD-Panels).
+From RC23, F3 Game / HUD contains Needs, HP and armor numbers, Insanity, vehicle hints/icons, Gear/RPM/Speed HUD (Off / 3rd person / On), compass/map choices and Scale. Clean HUD/Clean menus switches live in Debug; advanced tools are in Developer when enabled. Module Enabled and job timings are in Modules. Entries live under CleanHUD / HUD, CleanHUD / Menu and CleanHUD / Map in `BepInEx\config\WildWasteland\settings.cfg`. Layout and game-key cache live in `config\WildWasteland\CleanHUD\`. From RC20, editable map/compass and bolt PNGs ship separately in `plugins\WildWasteland\CleanHUD\Icons\`; remaining UI/font assets stay embedded. Preserve customized PNGs on updates. The inventory sheet and bolts balance are documented in [CleanHUD Panels](CleanHUD-Panels).
 
 Missing WW settings copy the standalone choices individually, even when WW is already installed. Layout and game_keys.txt copy only if absent; old files are preserved. Menus retain native SaveSettings.es3, Settings.xml and PlayerPrefs behavior. From 0.1.19 RC16, per-slot fog and location-discovery sidecars live in CleanHUD/Saves; see the Map and Compass pages.
 

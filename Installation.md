@@ -1,6 +1,6 @@
 # Installation
 
-Wild Wasteland (WW) is one BepInEx 5 plugin, `WildWasteland.dll`, that contains five former mods as modules. Version 0.1.0 is a test build: ported and reviewed, in-game verification pending.
+Wild Wasteland (WW) is one BepInEx 5 plugin, `WildWasteland.dll`, combining gameplay modules. Version 0.1.26 RC23 is experimental; features marked Testing await Denis's in-game verification.
 
 ## 1. What it replaces
 
@@ -12,9 +12,11 @@ Move these out of `BepInEx\plugins\` **before** the first start (into `BepInEx\d
 | NPC Overhaul / NPCAI 1.9.15 (`plugins\NPCAI\`) | [[NPC-Module]] | `[NPC] Enabled` |
 | Gunplay 1.3.0 (`plugins\Gunplay\`), Apocaunloader | [[Guns-Module]] | `[Guns] Enabled` |
 | Gunplay HUD 1.2.2 (`plugins\GunplayHUD\`) | [[HUD-Module]] | `[HUD] Enabled` |
+| CleanHUD, Immersive Map | [[CleanHUD-Module]] | `[CleanHUD] Enabled` |
+| Stew Pot 0.1.1 | [[Survival-Module]] | `[Survival] Enabled` |
 | Apocapatrol 2.14.4 (`plugins\Apocapatrol\`), War Rig 1.1.3 (`plugins\WarRig\`), Merchant Object Spotter | [[Patrols-Module]] | `[Patrols] Enabled` |
 
-If one of them is still loaded, the module that replaces it stays **off** (never both at once): the log says `[<Module>] OFF: the standalone mod '<name>' is installed. Remove it from BepInEx\plugins ...` and the F7 Modules page shows the same. Apocaraider (the old monolith) is not detected - remove it by hand.
+From RC23, Apocasetter and its installer queue replaced standalones for disable. The title menu names/counts them and asks for a restart; the installer then moves files into the recoverable disabled cache, retaining configs. WW waits before taking over to avoid duplicate features. This also covers WomenOfWasteland, HealthStacks and iTweenGuard. Without the installer/API, follow the manual-disable notice. Optional Talk, Quests, Engine Sim, ChaseCamera and Apocapocket remain installed separately. Apocaraider (the old monolith) is not detected - remove it by hand.
 
 ## 2. Files
 

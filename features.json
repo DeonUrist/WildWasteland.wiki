@@ -910,6 +910,16 @@
     "since": "0.1.19"
   },
   {
+    "title": "Binocular Exploration",
+    "page": "Binocular-Exploration",
+    "module": "CleanHUD",
+    "framework": "Map",
+    "status": "Testing",
+    "f6": "-",
+    "f7": "Game → HUD → Fog of war / World traffic markers",
+    "since": "0.1.26"
+  },
+  {
     "title": "CleanHUD Message Log",
     "page": "CleanHUD-Message-Log",
     "module": "CleanHUD",
@@ -1018,5 +1028,15 @@
     "f6": "`[QuestsCompat] Enabled` in settings.cfg; F3 Modules switch",
     "f7": "Modules → Performance",
     "since": "0.1.7"
+  },
+  {
+    "title": "Stew Pot",
+    "page": "Stew-Pot",
+    "module": "Survival",
+    "framework": "StewPot",
+    "status": "Testing",
+    "f6": "`[Survival] Enabled` in settings.cfg",
+    "f7": "Debug → Switches → Survival → Allow stew pot spilling",
+    "since": "0.1.26"
   }
 ]

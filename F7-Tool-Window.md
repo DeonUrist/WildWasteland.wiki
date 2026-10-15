@@ -6,9 +6,11 @@ Press **F3** by default in RC1. Rebind **In-Game Settings Button** in F6 → Wil
 |---|---|
 | Game → Player | Male/Female body, Full Body, First Person Arms, Climbing, Third Person Camera and Occlusion. |
 | Game → World | Enemy Vehicles (Loner / New arrival / Fury road), New POI. |
-| Game → HUD | Clean HUD, Clean menus, Needs, HP/armor numbers, Insanity, Scale, crosshair, grabbing dot, hit feedback, toggle ironsights, Shout and modifier keys. |
+| Game → HUD | Crosshair and hit feedback first, then Needs, HP/armor numbers, Insanity, driving HUD choices, compass and independent map/traffic/route modes. |
 | Modules | Every module switch, conflicts/errors, and scheduler performance. |
-| Debug | Visible only with Enable Debug in F6. Logging first: general VerboseLog, then all other WW verbose/log switches labeled by section. Tools/editors follow, then diagnostics and remaining settings. Fine tuning stays in tools.cfg. |
+| Performance | Separate experimental optimization presets, switches and frame-time diagnostics. See [[Performance-Module]]. |
+| Debug | Requires Enable Debug in F6. Patrol editor access first, then logging, navigation display and switches (Ground recovery first). Clean HUD/Clean menus and Allow stew pot spilling live here. Developer mode is the final checkbox. |
+| Developer | Requires both Enable Debug and Developer mode. Contains the remaining advanced editors, settings and diagnostics. |
 
 Gameplay settings, module switches and hotkeys live in `BepInEx\config\WildWasteland\settings.cfg`. Technical settings and editor controls live in `tools.cfg`. Debug editor keys act only in their appropriate in-game context after closing SETTINGS. [[Weapon-Pose-Editor]], [[Patrol-Editor]], [[Template-Recorder]], [[Turret-Spot-Editor]], [[Bus-Passenger-Pose-Editor]] and [[Merchant-Item-Placement]] explain their controls.
 

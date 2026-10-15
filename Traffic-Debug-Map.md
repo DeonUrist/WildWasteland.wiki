@@ -15,7 +15,7 @@ On the game's debug map: every traffic route as a line, group labels, cleared ca
 
 ## How to use
 
-From 0.1.23 RC20 with CleanHUD enabled, F3 → Game → HUD → World traffic markers controls moving dots/names (default On), independently of Map Routes (fresh default Off), which controls route lines. Ambiguous Map markers shows gray Unknown traffic; fog hides unexplored traffic. Foot travelers draw a dot/name without route ink or compass markers. Existing route settings are preserved. The legacy switches below remain the fallback without CleanHUD's map service.
+From 0.1.26 RC23 with CleanHUD enabled, F3 → Game → HUD → World traffic markers offers Off / Ambiguous / On (default Ambiguous), independently of location markers and Map Routes (fresh default Off). Ambiguous traffic appears as gray Unknown until seen through binoculars, then keeps its real name/color for that group's current lifetime, including virtual travel. Observation works with compass markers off. Fog and Off still hide traffic. Foot travelers draw a dot/name without route ink or compass markers. Existing settings migrate. The legacy switches below remain the fallback without CleanHUD's map service. See [[Binocular-Exploration]].
 F7 → World traffic → DebugMap on, then open the game's debug map.
 
 ## Settings

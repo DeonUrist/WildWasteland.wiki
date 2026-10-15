@@ -11,7 +11,7 @@
 | Since | 0.1.3 |
 
 ## What it does
-In first person, scroll while aiming down sights to zoom smoothly up to 4x beyond the weapon's normal view. This also applies to scopes. Leaving sights resets the zoom; third person keeps its own zoom controls. Transparent effects use the zoomed projection too.
+In first person, scroll while aiming down sights to zoom smoothly up to 3x beyond the weapon's normal view from 0.1.26 RC23. This also applies to scopes. Leaving sights resets the zoom; third person keeps its own zoom controls. Transparent effects use the zoomed projection too. Scoped sniper rifles extend the map fog cone to 1.5x normal exploration range, without identifying targets or showing names; see [[Binocular-Exploration]].
 
 ## How to use
 Aim down sights, then scroll up to zoom in or down to zoom out.
