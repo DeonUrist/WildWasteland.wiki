@@ -22,7 +22,7 @@ Replaces the native vitals, weapon/quick-slot display, compass, message text and
 | [CleanHUD Menus](CleanHUD-Menus) | Menu | F7 Game → HUD → Clean menus |
 | [CleanHUD Compass](CleanHUD-Compass) | Compass | Clean HUD |
 | [CleanHUD Message Log](CleanHUD-Message-Log) | MessageLog | Clean HUD |
-| [Quest compatibility](Quests-Compatibility) | Optional dialogue/map bridge | Clean HUD; QuestsCompat |
+| [Quest compatibility](Quests-Compatibility) | Optional dialogue/journal/map bridge | Clean HUD; QuestsCompat |
 
 ## Settings and files
 

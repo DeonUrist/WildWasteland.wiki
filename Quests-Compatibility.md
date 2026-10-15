@@ -18,7 +18,7 @@ Adds a CleanHUD conversation window while preserving original dialogue and quest
 
 Install Apocatalker 2.0.0 and Apocalypter Quests 1.8.0 separately under BepInEx/plugins, including their original dialogue, quest, faction, theme and voice files. Keep both enabled. WW's optional dependencies load them before the bridge. No extra quest assets are included in the WW release.
 
-Use the original Talk key (default F), quest log key (J) and hire controls. CleanHUD HUD off or module off restores the source dialogue window. The compatibility switch and timings are in F3 Modules. Original Talk/Quests config files retain their settings.
+Use the original Talk key (default F), quest log key (J) and hire controls. CleanHUD HUD off or module off restores the source dialogue and journal windows. The compatibility switch and timings are in F3 Modules. Original Talk/Quests config files retain their settings.
 
 ## Saves and performance
 
@@ -47,3 +47,9 @@ Distant camps remain eligible. At a ready destination with no recipient, a fresh
 Seated vehicle crew cannot be hired or offer new quests. Former crew on foot can be hired under the original rules but cannot offer new quests. Existing turn-ins and follower dismissal remain available; cached acceptance and scripted quest.give are guarded too.
 
 Bailout and turret survivors retain their existing numbered native names in a per-slot `QuestsCompat/Saves/<slot>.crew.txt` sidecar, saved after the native flush. Save-time capture includes crew that have not been spoken to. New worlds clear the history; pre-patch survivors whose origin tags were already lost cannot be reconstructed. No NPC is renamed, retained or respawned by this history. [Behavior and test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.12/notes/patch-crew-quest-restrictions.md).
+
+## CleanHUD journal (0.1.17 RC14, Testing)
+
+The J journal uses CleanHUD's panel and atlas font, gold quest headings, the source completed count and full journal text, including reputation, rewards, objectives, directions, deadlines and giver names. Scroll long journals with the mouse wheel. The source quest-log key and its rebinding still open and close it; the game continues running as before. Disabling Clean HUD or its module restores the original journal. No config entries or save data are added.
+
+Confirm `Quest journal bridge ready` at startup. Test opening/closing, long-journal scrolling, live objective/deadline updates, pause/load hiding and CleanHUD off/on without duplicate windows. [RC14 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.17/notes/release-0.1.17-RC14.md). Status remains Testing until Denis verifies it in game.
