@@ -22,10 +22,12 @@ F3 Settings → Game → HUD exposes Map, Fog of war, Map markers and Map Routes
 
 ## Saves and compatibility
 
-Exploration saves to `config/WildWasteland/CleanHUD/Saves/<slot>.fog.bin`. If absent, matching `config/ImmersiveMap/slots/<slot>_seed<N>.bin` exploration imports once. A loaded standalone Immersive Map disables only WW fog. Location discoveries use a separate `<slot>.locations.txt` sidecar with a world-seed header. Both writes run through SaveBus.AfterSave; native game save keys remain unchanged.
+Exploration saves to `config/WildWasteland/CleanHUD/Saves/<slot>.fog.bin`. If absent, matching `config/ImmersiveMap/slots/<slot>_seed<N>.bin` exploration imports once. A loaded standalone Immersive Map disables only WW fog. Location discoveries use a separate `<slot>.locations.txt` sidecar with a world-seed header. From 0.1.20 RC17, fog writes immediately at SaveLoadGame wait/SaveGame so save-and-quit cannot drop its pending write; location discovery retains SaveBus.AfterSave. Native game save keys and sidecar formats remain unchanged.
 
 Fog uses a world-anchored Alpha8 window with chunk copies, rather than rebuilding the full exploration texture. Uploads are limited to four per second while the map is open. Native location discovery uses the existing sliced scene traversal.
 
 ## Verification
+
+From 0.1.20 RC17, traffic routes are clipped to explored terrain in 50 m pieces, and route labels, merchants and battle skulls in fog are skipped. Fog off or CleanHUD absent restores the usual overlay. Test explored/unexplored boundaries and the fog switch, then explore further, save-and-quit and reload: the new exploration should remain. Logs include `Fog of war saved:` before leaving gameplay and `Fog of war loaded from` on reload. [RC17 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.20/notes/release-0.1.20-RC17.md). Status remains Testing.
 
 Travel, toggle fog off/back on, save/reload and cross terrain/floating-origin boundaries. Confirm explored areas remain revealed and quest flags stay visible. Approach locations, change marker modes and clear a scrapyard; map and compass must agree. Verify another slot/new world does not inherit discoveries. [RC16 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.19/notes/release-0.1.19-RC16.md). In-game and performance verification remain pending.
