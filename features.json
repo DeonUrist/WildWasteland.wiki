@@ -910,6 +910,16 @@
     "since": "0.1.4"
   },
   {
+    "title": "Optional Engine Sim bridge",
+    "page": "Engine-Sim-Compatibility",
+    "module": "EngineSimCompat",
+    "framework": "Compatibility",
+    "status": "Testing",
+    "f6": "- (module switch in F3 Modules)",
+    "f7": "Modules → Engine Sim compatibility; Performance",
+    "since": "0.1.13"
+  },
+  {
     "title": "Apocapocket",
     "page": "Backlog-Candidates",
     "module": "Future",
