@@ -17,3 +17,6 @@ Shows timed messages such as Ammo Full, Armor Full, codex unlocks and Saving gam
 ## Notes
 
 Automatic while Clean HUD is enabled/visible. Uses the module-owned UiTextSetText postfix, cached timed-state classification and pooled line graphics. Edit the log group in the new layout.json to move it. Verify full-ammo/armor messages, codex unlocks and save notifications; module off restores native message text.
+
+From 0.1.8 RC5, Apocalypter Quests 1.8.0 notifications such as NEW QUEST use this same message log. Messages received during dialogue appear when the HUD becomes visible again. Disabling CleanHUD restores the original quest popups. Test quest acceptance, completion and failure for one styled message without a centered duplicate.
+Active quest objectives use a separate persistent tracker in the top right, below visible Insanity, with matching font/colors/shadows and one wrapped row per quest. This remains visible until quest progress changes or the quest ends; the message log is reserved for transient notifications.

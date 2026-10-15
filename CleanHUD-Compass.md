@@ -24,4 +24,10 @@ SETTINGS → Game → HUD exposes **Convoys on compass** and **Locations on comp
 
 Vehicle groups use one car icon with distance: merchants yellow, Coyotes green (including Coyote convoys), patrols red, other convoys orange. Groups remain tracked as physical vehicles or virtual world traffic; retired/captured groups are removed, and traffic members are not shown twice. Manual/parked merchants and editor spawn groups are included. This is independent of the debug map.
 
-Locations use the game's native mapIcon parents, a camp silhouette and distance, within 1 km only. Discovery shares the existing scene-discovery slice and queues newly applied terrain tiles; no per-frame hierarchy scan. Targets follow terrain streaming and floating-origin shifts. Toggling one category leaves the other and external API markers alone. In-game verification remains pending with Denis.
+Locations use the game's native mapIcon parents and distance, within 1 km only. From 0.1.8 RC5, caves have white cave symbols, wrecks have separate white wreck symbols, and camps use red Scrapyard or green Coyote symbols. Discovery shares the existing scene-discovery slice and queues newly applied terrain tiles; no per-frame hierarchy scan. Targets follow terrain streaming and floating-origin shifts. Toggling one category leaves the other and external API markers alone. In-game verification remains pending with Denis.
+
+## Map and compass controls (0.1.8 RC5, Testing)
+
+F3 SETTINGS → Game → HUD places Compass Off/On above Convoys on compass, then Locations on compass, Map Off/On, Map markers Off/Ambiguous/On and Map Routes Off/Ambiguous/On. Compass Off hides the entire strip. Map Off closes and disables the native debug map; On restores the game Map key.
+
+Map markers Off hides symbols, Ambiguous shows white question marks, and On shows distinct symbols/colors. Map icons have no name labels. Map Routes Off hides the traffic overlay, Ambiguous uses gray Unknown routes/groups, and On shows faction colors and full names. The modes are independent. Existing Patrols route choices seed the new setting once; native map graphics are restored when CleanHUD is disabled.

@@ -37,3 +37,5 @@ Uses the shared runner and scheduler. Scene discovery and modded-icon CPU work u
 The public compass API is `WildWasteland.Modules.CleanHUD.Api`; old standalone consumers need migration. There are no cross-module type dependencies or compatibility shim.
 
 From 0.1.6 RC3, an optional reflection bridge supports Apocapocket 2.0.10 logical inventory and native widget lifecycle. It preserves stable slot display during operations/saves and borrows ordinary-item textures without owning them. [CleanHUD Panels](CleanHUD-Panels) documents use and testing; Apocapocket remains separate and compatibility remains Testing.
+
+From 0.1.8 RC5, Game/HUD also exposes Compass, Map, Map markers and Map Routes. New entries are stored in settings.cfg under CleanHUD / HUD and CleanHUD / Map. Cave/wreck/camp symbols are shared between map and compass; map icons have no name labels. Dialogue answers use compact gold text, and optional Quests notifications enter the message log. See the compass and quest compatibility pages for modes and verification.
