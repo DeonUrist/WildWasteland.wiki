@@ -20,6 +20,8 @@ Enable Clean menus in F7 Game / HUD. Menus use mouse hover. In Controls, click a
 
 DLL key discovery is asynchronous; it never waits on the worker. If Controls opens before discovery completes, reopen it when discovery finishes. Scene keys are discovered in scheduler slices and cached for the title screen. Verify title/pause settings, save slots, native MODS access, key rebinding and off/on restoration in game.
 
+From 0.1.16 RC13, the title menu shows UPDATE AVAILABLE in the top right, labeled WILD WASTELAND, when this mod's GitHub releases contain a newer version than the installed build. Clicking opens that release page. The asynchronous check runs once per game launch, includes experimental prereleases, and does not depend on the Apocasetter index or installer. The button follows Clean menus and hides in settings, confirmation dialogs and the pause menu. Network/API failures leave it hidden and log a `WW update check:` warning. Status remains Testing: check the matching-version log `WW update check: installed 0.1.16; no newer release`, then restart after a newer release to verify the notice and link. No config entries or save formats change.
+
 ## Loading and autosaves
 
 Clean menus also owns the persistent loading screen. `plugins\WildWasteland\LoadingScreens\Screen1.png`, `Screen2.png`, etc. are selected randomly on each load/autosave (repeats allowed), with editable tips from `screens.json` (RC1 includes Screens 1–5). LOADING stays bottom left in the CleanHUD font through scene changes; the smaller tip is near top left. Apocasaver autosaves show AUTOSAVING until its presentation cleanup finishes. Changed images/tips apply on the next load/save; unchanged textures stay cached. Quit confirmation YES/NO labels are centered.
