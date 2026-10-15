@@ -15,3 +15,5 @@ Engine Sim is entirely optional. Without it, Wild Wasteland works normally and t
 Existing vehicle hints and CleanHUD's engine-status icon are reused. Short click toggles the key, hold beyond 0.25 s cranks, and releasing ends cranking. Dashboard mouse use remains. No separate instrument panel or save format is added.
 
 See [Engine Sim compatibility](EngineSimCompat-Module) for installation, module fallback, performance limits, expected log lines and in-game checks. Runtime/performance verification remains with Denis; #127 stays Testing.
+
+The [0.1.24 RC21 release](https://github.com/DeonUrist/WildWasteland/releases/tag/v0.1.24) rebuilds the committed 1.7.0 bridge with the current CleanHUD assets and features. No new bridge settings or behavior changes are introduced in RC21; status remains Testing. [Release checks](https://github.com/DeonUrist/WildWasteland/blob/v0.1.24/notes/release-0.1.24-RC21.md).
