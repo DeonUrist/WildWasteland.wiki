@@ -16,7 +16,7 @@ One BepInEx 5 plugin for **Apocalypter** that combines five former mods as modul
 | [Combat HUD (`HUD`)](HUD-Module) | Gunplay HUD 1.2.2 | 6 | 6 | 0 | 0 | Weapons & HUD → HUD |
 | [Patrols, traffic & War Rig (`Patrols`)](Patrols-Module) | Apocapatrol 2.14.4, War Rig 1.1.3, debug MerchantSpotter 1.0.2 | 29 | 29 | 0 | 0 | Patrols & vehicles → Patrol editor, Template recorder, World traffic, AI overlay & debug spawns, Driving AI tuning, Combat tuning, Spawning & cleanup, War Rig; Seat & turret poses → Turret spot editor, Bus passenger pose editor, Driver & passenger poses, Raider arm & weapon poses, Turret rider pose; Merchants → Merchant item placement, Merchants |
 | [CleanHUD (`CleanHUD`)](CleanHUD-Module) | CleanHUD 1.5.1 / 119a2f8 | 5 | 5 | 0 | 0 | Game → HUD; Modules → Performance; Debug → Clean HUD & menus |
-| [EngineSimCompat (`EngineSimCompat`)](EngineSimCompat-Module) | Optional Engine Sim 1.3.0 bridge (ca2fd63) | 1 | 1 | 0 | 0 | Modules → Engine Sim compatibility; Performance |
+| [EngineSimCompat (`EngineSimCompat`)](EngineSimCompat-Module) | Optional Engine Sim 1.7.0 bridge (12d196d) | 1 | 1 | 0 | 0 | Modules → Engine Sim compatibility; Performance |
 | [QuestsCompat (`QuestsCompat`)](QuestsCompat-Module) | Optional bridge for Apocatalker 2.0.0 / Apocalypter Quests 1.8.0 | 1 | 1 | 0 | 0 | Modules → Talk & Quests compatibility; Performance |
 | [Future (candidates)](Backlog-Candidates) | - | 8 | - | - | - | - |
 
