@@ -11,7 +11,7 @@
 | Since | 0.1.0 |
 
 ## What it does
-With world traffic on, Coyote trader buses travel the map and park: General, Mechanic and Organic shops with stock, prices and wanted lists that are saved, guards with more health. Stop a loaded merchant near you with Alt+Q (30 m) or the car horn (100 m) for 5 minutes. Setup buses spawned from the editor stay parked for layout work.
+With world traffic on, Coyote trader buses travel the map and park: General, Mechanic and Organic shops with stock, prices and wanted lists that are saved, guards with more health. Stop a loaded merchant near you with Alt+Q (30 m) or the car horn (100 m) for at least 5 minutes. The wait extends while you remain within 100 m. Parked buses switch ignition off, hold the handbrake and suspend driving/start attempts with or without Engine Sim; normal startup resumes once you leave and the minimum wait has elapsed. Setup buses spawned from the editor stay parked for layout work. This parking behavior is Testing in 0.1.21 RC18.
 
 ## How to use
 Automatic with world traffic; shop types and rosters in the patrol editor's MERCHANTS tab.
