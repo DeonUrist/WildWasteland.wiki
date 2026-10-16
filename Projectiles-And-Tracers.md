@@ -34,4 +34,6 @@ Automatic.
 | F7 | `[Guns / Tracers] ImpactEffects`, `MetalSparks`, `MetalSparksScale` | true, true, 0.25 | Impact effects. |
 
 ## Notes
+RC27 (0.1.30): player crossbow projectiles deal 50 before falloff (native 20 x 2.5). Apocaspawner's Damage stat and native pickup/shop descriptions now show 50 while WW player projectiles are enabled, and native 20 when disabled. No new settings or save changes. Display verification remains Testing.
+
 All tracers are one mesh (one draw call). Each bullet costs one short raycast per frame. With the NPC module on, NPCs hear shots and react to hits through `Services.Npc`; with the HUD module on, your hits show numbers through `Services.Hud`. Bullets in flight follow the floating-origin shift.
