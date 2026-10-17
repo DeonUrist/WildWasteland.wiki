@@ -25,6 +25,8 @@ Turn on `[Patrols] World traffic` (experimental, opt in). Status and tuning on t
 
 ## Notes
 
+RC31 (0.1.34) vehicle routes prefer roads and gentler continuous terrain, including Vistas replacement roads when that optional mod is installed. Vehicle departures wait when the terrain is unavailable or no safe continuous route is found; they no longer fall back to an unchecked cross-country route. Saved remaining routes are checked before travel resumes. Test cars and heavy convoys separately around hills, road bends and camp entrances; foot routes retain their existing rules. Status remains Testing.
+
 ### Foot patrols (0.1.23 RC20, Testing)
 
 Game → World → Foot patrols defaults On and requires world traffic. Groups of 2–5 Scrapyard/Coyote travelers leave uncleared camps at least 500 m from the player, visit real POIs and return. They simulate at distance and become NPCs nearby; a loaded destination receives them as residents. Crew stranded without a usable car can form foot journeys after combat. Journeys persist in the existing traffic sidecar. They have no route ink or compass markers; moving map dots/names follow World traffic markers, fog and Map markers ambiguity.

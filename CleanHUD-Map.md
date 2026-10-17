@@ -30,6 +30,12 @@ Exploration saves to `config/WildWasteland/CleanHUD/Saves/<slot>.fog.bin`. If ab
 
 Fog uses a world-anchored Alpha8 window with chunk copies, rather than rebuilding the full exploration texture. Uploads are limited to four per second while the map is open. Native location discovery uses the existing sliced scene traversal.
 
+## High-ground scouting (0.1.34 RC31, Testing)
+
+Height above surrounding terrain extends exploration by up to 3x, with base radial fog reveal capped at 4 km before optic cone bonuses. Location and traffic compass range grows from 1 km to up to 3 km. Visible locations and live groups are identified only in view with an unobstructed sight line; normal close visits and binocular identification remain available. Test a summit, flat ground and targets behind ridges, then save/load to check exploration and location discoveries persist.
+
+With optional Vistas installed, its region and nearby landmark notifications use CleanHUD banners. WW handles high-ground scouting and, while WW Weather is enabled, sandstorms; Vistas' other weather remains available. Its debug overlay starts hidden. Vistas remains a separate installation.
+
 ## Verification
 
 From 0.1.20 RC17, traffic routes are clipped to explored terrain in 50 m pieces, and route labels, merchants and battle skulls in fog are skipped. Fog off or CleanHUD absent restores the usual overlay. Test explored/unexplored boundaries and the fog switch, then explore further, save-and-quit and reload: the new exploration should remain. Logs include `Fog of war saved:` before leaving gameplay and `Fog of war loaded from` on reload. [RC17 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.20/notes/release-0.1.20-RC17.md). Status remains Testing.

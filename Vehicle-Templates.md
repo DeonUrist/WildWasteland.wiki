@@ -25,3 +25,11 @@ Edit in F7 → Patrol editor (E on a template); record new ones with the Templat
 
 ## Notes
 Templates whose prefab is not loaded (another mod's vehicle) show gray in the editor. Third-party vehicle mods still plug in through the `Factory.Name` / `Factory.Template()` convention; the War Rig and the motorcycle chassis are registered directly.
+
+## Prepared builds and loading (0.1.34 RC31, Testing)
+
+Full car and War Rig builds are prepared during loading and cached for later spawns, including changed templates. Spawning no longer waits through the old per-stage/per-vehicle construction delays. Native Unity activation can still have an indivisible cost; no zero-cost spawning claim is made.
+
+Saved patrols are placed and their AI is prepared before control returns. Loading retains saved missing parts/wheels, damage, crew injuries/deaths, remaining loot and attached/detached trailer state rather than replacing the saved car with a fresh template. Check a damaged patrol and both connected/disconnected War Rig trailers after save/load.
+
+Default Coyote Scout is a Coyote bike; Coyote patrol is two Coyote PipeRats and a bike. Existing custom groups remain editable. Preserve customized templates and PatrolsAndLoot.json when updating.

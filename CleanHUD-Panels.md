@@ -28,6 +28,8 @@ From 0.1.19 RC16, water, food and sleep icons/numbers flash yellow at 80–90 an
 
 Tab/rebound Player Sheet opens a CleanHUD inventory with padded faction/day/time labels, a framed survivor portrait, equipment in its original positions and one ammo/supplies box including grenade/battery counts. It clears the HP/armor and weapon panels. Opening pauses, frees the mouse and blocks actions through the same modal session as F3. Click binoculars, armor, flashlight or backpack to drop them through the native item actions. Tab/Escape closes and restores input. Check all four equipment drops and capacity/effect changes, plus both needs layouts. [RC20 test steps](https://github.com/DeonUrist/WildWasteland/blob/v0.1.23/notes/release-0.1.23-RC20.md).
 
+RC31 restores the bottom-right **DROP** hint when hovering equipped items with Apocasetter installed. Press and release over the same icon to drop it. Binoculars also drop correctly, including while raised, and the empty slot updates. Verify all four equipment types, the dropped world item and restored input after closing Tab. Status remains Testing.
+
 ## Apocapocket compatibility (0.1.6 RC3, Testing)
 
 With optional Apocapocket 2.0.10 enabled, the slot row shows three to six logical inventory entries according to backpack capacity. Extra-slot weapons highlight their logical slot while retaining the original native-slot icons. Ordinary stored/held items use Apocapocket's icons and an ITEM presentation without weapon ammo fields. The row fits inside its existing area and key badges show the current primary bindings.

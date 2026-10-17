@@ -14,6 +14,8 @@
 
 Restyles title and pause menus with the CleanHUD font/panels. Native button FSM events still handle new/load/save/quit. Settings cover graphics, audio, gameplay, player/car and controls; cheats appear only with EnableCheats. Controls include game bindings and loaded mods' configurable and hardcoded keys, with duplicate warnings.
 
+RC31 (0.1.34) uses the game's font by default throughout the styled UI. **CleanFont** immediately after **Clean menus** in F3 Debug selects the previous CleanHUD font; it defaults off and updates the UI immediately.
+
 ## How to use
 
 Enable Clean menus in F3 Debug. Menus use mouse hover. In Controls, click a key then press its replacement; Backspace clears, Escape cancels. Escape returns from sub-screens/dialogs without resuming gameplay. Menus yield input to WW editors and Apocasetter.
@@ -39,6 +41,8 @@ RC30 (0.1.33) styles the Core title-menu Recommended mods notice with the shared
 From 0.1.19 RC16, the stacked DISCORD/GITHUB buttons share one background so their plate margins do not overlap. Destinations, visibility and space for MODS remain unchanged. Status remains Testing.
 
 Clean menus also owns the persistent loading screen. `plugins\WildWasteland\LoadingScreens\Screen1.png`, `Screen2.png`, etc. are selected randomly on each load/autosave (repeats allowed), with editable tips from `screens.json` (RC1 includes Screens 1–5). LOADING stays bottom left in the CleanHUD font through scene changes; the smaller tip is near top left. Apocasaver autosaves show AUTOSAVING until its presentation cleanup finishes. Changed images/tips apply on the next load/save; unchanged textures stay cached. Quit confirmation YES/NO labels are centered.
+
+RC31 adds a long loading progress bar framed in the current UI accent. It covers native world loading and WW preparation, including cached patrol builds and saved crew restoration. The module-list text above the bar is removed. Recommended mods stays hidden throughout loading. Check new game, load and autosave presentation with both font choices; status remains Testing.
 
 From 0.1.11 RC8, Clean menus also styles Apocasaver's save-name prompt with the CleanHUD panel, font and gold input. Its original 24-character limit, Enter guard, confirmation/cancel actions and save lifecycle are retained. Disabling Clean menus restores Apocasaver's original prompt.
 
