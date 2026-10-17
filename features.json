@@ -216,7 +216,7 @@
     "framework": "Navigation",
     "status": "Testing",
     "f6": "`[NPC] EnableNpcPathfinding`",
-    "f7": "NPC AI & navigation → Navigation & baking",
+    "f7": "NPC AI & navigation → Navigation & baking / Debug: cache reset, vanilla export and purple map diagnostic",
     "since": "0.1.0"
   },
   {

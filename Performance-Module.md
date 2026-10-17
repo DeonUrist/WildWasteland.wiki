@@ -12,7 +12,9 @@
 
 ## What it does
 
-Experimental vanilla runtime, PlayMaker, game-logic, rendering and world optimizations share the WW scheduler. The F3 Performance page offers the enable switch, Vanilla/Low/Balanced/Max presets and frame-time information, ending with Reset counters / Write census file. From RC24, all individual modes, feature statistics, shadow diagnostics and tuning overrides are in Developer, which requires Enable Debug in F6 and Developer mode in F3 Debug. Balanced is the fresh default; retain existing choices.
+Experimental vanilla runtime, PlayMaker, game-logic, rendering and world optimizations share the WW scheduler. The F3 Performance page offers the enable switch, PERFORMANCE / BALANCED / VISUALS / VANILLA presets and frame-time information, ending with Reset counters / Write census file. From RC24, all individual modes, feature statistics, shadow diagnostics and tuning overrides are in Developer, which requires Enable Debug in F6 and Developer mode in F3 Debug. From RC30 (0.1.33), Vanilla is the fresh default; existing saved Low/Balanced/Max/Vanilla values remain compatible and retain their choices.
+
+Vanilla disables preset-dependent changes to visuals and simulation, plus CT1 sliced item cleanup, and restores captured settings even when tuning overrides exist. Exact optimizations remain active. F3 Game > RESET also restores the Performance master, preset and tuning defaults. Verify switching away and back restores original settings; no new performance gain is claimed.
 
 Vehicle construction is paced through the shared build queue and NPC rig attachment is queued. Native Unity work can still cause indivisible spikes. No general performance gain or completed gameplay verification is claimed. Compare the same save and situation with features off before accepting an optimization; use Shadow only where offered.
 

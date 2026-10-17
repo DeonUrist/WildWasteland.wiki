@@ -34,6 +34,8 @@ The config uses the shared CleanHUD panel and atlas for every label, value and w
 
 ## Loading and autosaves
 
+RC30 (0.1.33) styles the Core title-menu Recommended mods notice with the shared CleanHUD panel, atlas and current accent. Plain mod names remain clickable links without the > NEXUS suffix. Only optional mods not active are listed. The shared scroll panel also holds standalone replacement/restart warnings and yields to menu modals, settings/editors and Apocasetter input blocking. Check appearance, accent changes, links and modal visibility in game; status remains Testing.
+
 From 0.1.19 RC16, the stacked DISCORD/GITHUB buttons share one background so their plate margins do not overlap. Destinations, visibility and space for MODS remain unchanged. Status remains Testing.
 
 Clean menus also owns the persistent loading screen. `plugins\WildWasteland\LoadingScreens\Screen1.png`, `Screen2.png`, etc. are selected randomly on each load/autosave (repeats allowed), with editable tips from `screens.json` (RC1 includes Screens 1–5). LOADING stays bottom left in the CleanHUD font through scene changes; the smaller tip is near top left. Apocasaver autosaves show AUTOSAVING until its presentation cleanup finishes. Changed images/tips apply on the next load/save; unchanged textures stay cached. Quit confirmation YES/NO labels are centered.

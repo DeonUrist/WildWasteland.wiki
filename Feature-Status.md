@@ -27,7 +27,7 @@ Totals: Backlog 8, Working on 0, Testing 93, Verified 1, Done 2 (104 entries).
 | Women of Wasteland | NPC | Women | Testing | - (in-game WW Debug settings only) | Debug > NPC AI & navigation > NPC population; Female appearance & voices | [Women-Of-Wasteland](Women-Of-Wasteland) |
 | NPC Senses | NPC | Detection | Testing | `[NPC] EnableNpcDetection` | NPC AI & navigation → Detection | [NPC-Senses](NPC-Senses) |
 | Player Shout | NPC | Detection | Testing | `[Keys] NPC shout` (+ `NPC shout modifier`) | NPC AI & navigation → Detection | [Player-Shout](Player-Shout) |
-| Structure Maps | NPC | Navigation | Testing | `[NPC] EnableNpcPathfinding` | NPC AI & navigation → Navigation & baking | [Structure-Maps](Structure-Maps) |
+| Structure Maps | NPC | Navigation | Testing | `[NPC] EnableNpcPathfinding` | NPC AI & navigation → Navigation & baking / Debug: cache reset, vanilla export and purple map diagnostic | [Structure-Maps](Structure-Maps) |
 | Friends Pass Through | NPC | Navigation | Testing | `[NPC] FriendsPassThrough` | NPC AI & navigation → Navigation & baking | [Friends-Pass-Through](Friends-Pass-Through) |
 | NPC Brain | NPC | Brain | Testing | `[NPC] EnableNpcPathfinding` | NPC AI & navigation → Brain & combat | [NPC-Brain](NPC-Brain) |
 | NPC Aim And Reloads | NPC | Brain | Testing | `[NPC] NpcAim` | NPC AI & navigation → Brain & combat | [NPC-Aim-And-Reloads](NPC-Aim-And-Reloads) |

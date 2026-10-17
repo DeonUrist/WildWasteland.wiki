@@ -20,4 +20,6 @@ RC1 defaults enable needs/health numbers, toggled observing and Patrols debug sp
 
 SETTINGS opens automatically after a new game reaches gameplay, never merely from loading a save. All feature statuses remain unchanged until Denis verifies them in game.
 
+RC30 (0.1.33) adds RESET on Game. It restores bound Game, Performance, Debug and Developer config entries, including Enable Debug and the optional ChaseCamera HUD enable switch. Performance and POI masters reset; other module master switches stay intact. Asset/pose files and saves are retained. Callbacks apply live and config writes are batched. Test with settings you intend to reset: the hidden Debug/Developer pages should disappear when Enable Debug returns to false. Performance now displays PERFORMANCE / BALANCED / VISUALS / VANILLA with Vanilla as the fresh default; existing saved choices remain compatible until changed or reset.
+
 From 0.1.15 RC12, logging controls appear once at the top of Debug. They retain their existing config keys, values and behavior; NPC verbose traces also work with general VerboseLog off. ModAPI verbose logging still needs the general switch. This changes their placement, not their logging dependencies.
