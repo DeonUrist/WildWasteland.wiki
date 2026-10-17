@@ -18,4 +18,6 @@ Vehicle construction is paced through the shared build queue and NPC rig attachm
 
 ## Verification
 
+RC29 (0.1.32) removes the additional RC3 distance limits from Item, Food and Weapon layers as an authorized mitigation for reported contents of vehicle-mounted boxes disappearing while driving. Original camera distances apply to these layers; car, NPC and hinge limits and static scenery LODs remain. More distant loose items may render, potentially affecting FPS. The cargo cause remains unconfirmed and the mitigation is Testing. Compare the same loaded boxes, route, preset and camera before accepting it. RC29 also resolves the ten reviewed compiler warnings without changing config keys/defaults or save formats.
+
 Denis performs normal startup, save/load, gameplay, rendering and frame-time comparisons. Some runtime hooks have targeted copied-save evidence recorded in the source repository's `notes/perf-handover.md`; this does not verify unrelated visual or gameplay behavior. See [[Performance]] for the measurement procedure. Status remains Testing.

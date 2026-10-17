@@ -23,3 +23,5 @@ Automatic when Dog Companion is installed and the dog bundle (with its sit clips
 
 ## Notes
 If Dog Companion changes its internals, the bridge turns itself off with a warning and Dog Companion keeps its own behaviour.
+
+RC29 (0.1.32, Testing): while WW owns the companion's custom animation, its skinned-mesh bounds update for the displayed pose in every camera mode. A head, leg or tail should remain visible when the rest of the dog is offscreen. Original renderer flags and bounds are restored during save/load and when the bridge releases the dog. This correction works independently of Performance mode and requires the existing dog animation bridge. Test standing, moving and seated poses, first/third person, and save/load; visual verification remains pending. The NPC Dogs Log switch adds `companion mesh bounds updating` when this correction activates.
