@@ -14,6 +14,8 @@
 
 A 20-litre pot accepts water and meat, cooks raw nutrition over native fire, removes insanity while boiling and tracks staleness/spoilage. Native rebound Use drinks and Secondary use adds held meat. Filling and drinking remain available with spilling disabled.
 
+Since 0.1.31 RC28, empty pots replace 25% of natural gas-stove loot rolls, using the same locations and native item count. Previously spawned items, merchants, manual spawns and loading saved items are unaffected. Untriggered loot in existing games is eligible. Natural loot requires Survival enabled but does not require Apocaspawner; optional Apocaspawner still offers Camp & Farming → Stew Pot.
+
 ## Settings
 
 | Where | Setting | Default | Meaning |
@@ -28,3 +30,5 @@ A 20-litre pot accepts water and meat, cooks raw nutrition over native fire, rem
 ## Verification
 
 Disable/restart the standalone replacement, spawn through optional Apocaspawner, then fill, drink, add meat, cook, save/reload and toggle Survival. Check no stream/content loss with spilling off, enable pouring, and disable during the stream. Detailed tests are in the source repository's `notes/port-Survival.md`. Status remains Testing.
+
+For natural loot, visit untriggered stove-bearing locations with Survival VerboseLog enabled. Expect `Natural Stew Pot selected: ItemSpawn...` and `StewPot registered: StewPot(Clone)` for successful substitutions. Check pickup/use and save/reload without duplicates; normal stoves should still appear. See the source repository's `notes/release-0.1.31-RC28.md`.
