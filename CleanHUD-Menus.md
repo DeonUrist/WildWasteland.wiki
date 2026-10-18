@@ -46,6 +46,12 @@ RC31 adds a long loading progress bar framed in the current UI accent. It covers
 
 From 0.1.11 RC8, Clean menus also styles Apocasaver's save-name prompt with the CleanHUD panel, font and gold input. Its original 24-character limit, Enter guard, confirmation/cancel actions and save lifecycle are retained. Disabling Clean menus restores Apocasaver's original prompt.
 
+## Tutorial, Codex and loading input (0.1.35 RC32, Testing)
+
+ESC > TUTORIAL and CODEX now open CleanHUD panels instead of leaving the main menu over the native screens. Tutorial retains all seven pages of original text, pictures and live videos in a taller panel. Codex retains all 15 pages, native discovery locks, placeholder pictures and names; compact cards fit both rows without scrolling. Pictures/videos preserve their aspect ratios. Previous/Next follows the native page order, and Back/Escape returns to the paused main menu. Clean menus off restores the native screen. The startup tutorial image and arrow stay hidden while Clean menus is on.
+
+F3 settings and F6/MODS cannot open while loading or autosave presentation is active. They work again after it ends, including rebound keys; the first-new-game Game settings waits for loading to finish. Test both menus during new/load/autosave screens and after handoff. No new config entries or save-format changes.
+
 ## Language picker and accents (0.1.25 RC22, Testing)
 
 When optional ApocaLanguage is loaded and ShowLanguageButton is enabled, LANGUAGE opens a CleanHUD panel beside the main menu with the same top alignment. The language names are shown in English using the main menu font, including SIMPLIFIED CHINESE and TRADITIONAL CHINESE. Selecting one calls ApocaLanguage's existing SelectLanguage callback; X, Escape or clicking outside closes the picker. Native corner language buttons stay hidden while Clean menus is enabled and return when it is off. ApocaLanguage is not bundled.

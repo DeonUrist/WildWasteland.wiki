@@ -30,3 +30,5 @@ Pick the character in F6. Turn on `BodyFirstPerson` to see the body in first per
 
 ## Notes
 Model files live in `plugins\WildWasteland\PlayerBody\Models`. The body is rebuilt automatically after a scene load or a character change; the TAB picture is restored when the module (or `ReplaceDriver`) is turned off.
+
+RC32 (0.1.35) moves the render-only held-weapon copy onto the native layer excluded by the flashlight but included by the camera and sun. This removes that copy's flashlight shadow while keeping its sunlight shadow. Native world items and light settings stay unchanged; other lights retain their existing layer masks. Check weapon switching, both views, flashlight against a wall and the sun shadow. No new setting or save-format change; status remains Testing.

@@ -24,3 +24,5 @@ Automatic. F7 → War Rig: status, spawn one 14 m ahead, re-apply the layout or 
 
 ## Notes
 Models: `Patrols\WarRig\WarRig.glb` and `WarRig_colliders.glb` (copied from `plugins\WarRig\`; without the collider file boxes are used). Saved rigs keep the ES3 prefab id 735710202610090001 and deterministic local reference ids.
+
+From RC32 (0.1.35), generated War Rig site markers use CleanHUD's diamond picture with map markers On. Ambiguous keeps the question mark; Clean HUD off or missing artwork retains the legacy fallback. Marker positions, detail controls and encounter state are unchanged. Check both marker modes and off/on restoration; status remains Testing.

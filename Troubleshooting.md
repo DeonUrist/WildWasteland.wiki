@@ -74,6 +74,10 @@ A module page on F7 shows "<Module> is not running (<state>)" when its module is
 
 **The game is slow with WW.** See [[Performance]]: F7 -> Debug & performance -> Performance shows which job costs what; `[NPC / Pathfinding] ScaleWithActors`, lower patrol caps, `World traffic` off and DebugMap / overlays off are the first levers.
 
+## Routine console output
+
+From RC32 (0.1.35), Vistas' routine Info/Debug output and PlayMaker's AddEventHandlerComponent diagnostics follow WW global VerboseLog, as do patrol-cache refill readiness messages. Warnings/errors and other mods' logs remain available. Leave VerboseLog off for normal play and enable it to diagnose a reproduction; Vistas' own Overlay/Trace/Probe switches control separate displays/files. Startup messages emitted before WW initializes can still appear. No BepInEx log-level configuration change is required.
+
 ## Reporting a problem
 
 Attach: `BepInEx\LogOutput.log` (with `[Debug] VerboseLog` on if the problem repeats), the startup summary, the module states from F7, which standalone mods are still installed, the save slot if it is a save problem, and the WW version from the F7 header.
