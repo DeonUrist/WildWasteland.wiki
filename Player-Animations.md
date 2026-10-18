@@ -28,3 +28,9 @@ Automatic. Without `Models/apocaplayer_anims.bundle` the game's raider clips and
 
 ## Notes
 Weapon poses and aim lift are edited with the [Weapon Pose Editor](Weapon-Pose-Editor).
+
+## Low Crawl (0.1.39 RC36, Testing)
+
+Y or the rebound Crawl key plays an embedded Low Crawl loop: W/S move forward/back, A/D cannot strafe, and the pose holds while stopped. Entering crawl holsters the weapon through native states without dropping it; drawing, firing, reloading, throwing, jumping and kicking are blocked until exit. Select the weapon manually after leaving crawl. Native speed, camera, capsule and overhead standing clearance remain in use. No new config or save format, and no MP downed-state system.
+
+Check both character models and camera views, stopping/reversing, entry during firing/reloading, overhead clearance, manual redraw, save/load and module off/on. Startup confirms `[PlayerBody] Low Crawl ready: native Y stance, forward/back only, weapons holstered.` Appearance and performance remain pending Denis's test.

@@ -24,3 +24,9 @@ Automatic (needs `[NPC] EnableNpcDetection`).
 | F7 | `[NPC / Idle] ReturnDelay` | 0 | Seconds before heading home after a fight. |
 | F7 | `[NPC / Idle] ReturnTries / RetrySeconds` | 10 / 5 | Failed attempts before home is forgotten; pause between tries. |
 | F7 | `[NPC / Idle] WalkRadius` | 200 | Camp walks only within this distance of the camera, m. |
+
+## Camp shopkeepers (0.1.39 RC36, Testing)
+
+Coyote Merchant, Mechanic and Organic Mechanic NPCs keep their authored shop spots instead of receiving the nearest guard home and Idle patrol points. The exclusion survives follower dismissal and reload; ordinary guards, combat and explicit travel orders keep their behavior. Already-displaced merchants are not teleported back. No config or save-format changes.
+
+Revisit a camp with ShowNavigation enabled and wait through idle walk/return intervals, then repeat after save/load and hire/dismiss where available. Shopkeepers must have no Idle homes, walks or markers while normal guards retain them. Runtime verification remains Denis's.

@@ -17,3 +17,9 @@ Player `You:` prefixes follow the UI accent; NPC prefixes and the dialogue headi
 Quest objectives and returns use flags with matching stable tracker colors. Empty delivery destinations require a ready camp, fresh scan and 15 active-play seconds before return-goods recovery. Unknown/unloaded/spawning camps are not empty. Hires retain walking/combat/reload and passenger behavior through typed WW services. Seated crew cannot be hired; current/former crew do not offer new jobs, while existing turn-ins remain available.
 
 Save-and-quit, normal saves, autosaves, two-slot isolation, old AQ1 import, runtime off/on, cursor restoration, voices and optional Talk all require Denis's acceptance. Check log lines [Quests] Native Quests 1.8.2 ready and [Quests] World ready. Full steps are in the repository's notes/port-Quests.md. No measured performance claim.
+
+## Conversation input and voice policy (0.1.39 RC36, Testing)
+
+Open quest conversations hold the player view still while the mouse interacts with the dialogue. Closing restores mouse look without accumulated turning. This applies to CleanHUD and fallback windows, including with PlayerBody off.
+
+Authored quest voicelines are temporarily silent while recordings are incomplete. Text, choices, rewards, recordings and saved voice settings remain intact; other game sounds and optional Talk's own audio retain their behavior. No new config or save format. Startup confirms `[Quests] Conversation mouse-look guard installed.` and `[Quests] Quest voicelines temporarily disabled (recording set incomplete).` Test dialogue open/close, CleanHUD/PlayerBody off and save/load; status stays Testing.
