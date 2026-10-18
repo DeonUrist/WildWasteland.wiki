@@ -16,6 +16,8 @@ Restyles title and pause menus with the CleanHUD font/panels. Native button FSM 
 
 RC31 (0.1.34) uses the game's font by default throughout the styled UI. **CleanFont** immediately after **Clean menus** in F3 Debug selects the previous CleanHUD font; it defaults off and updates the UI immediately.
 
+RC35 (0.1.38, Testing) locks the COLOR GRADING graphics row OFF. Core also forces the exact native color-grading volume, bool and toggle off independently of Clean menus and Performance presets. Other post effects retain their settings. Verify title/ESC graphics with Clean menus on/off and Performance Vanilla.
+
 ## How to use
 
 Enable Clean menus in F3 Debug. Menus use mouse hover. In Controls, click a key then press its replacement; Backspace clears, Escape cancels. Escape returns from sub-screens/dialogs without resuming gameplay. Menus yield input to WW editors and Apocasetter.

@@ -4,9 +4,9 @@ Press **F3** by default in RC1. Rebind **In-Game Settings Button** in F6 → Wil
 
 | Page | Controls |
 |---|---|
-| Game → Player | Male/Female body, Full Body, First Person Arms, Climbing, Third Person Camera and Occlusion. |
-| Game → World | Enemy Vehicles (Loner / New arrival / Fury road), New POI. |
-| Game → HUD | Crosshair and hit feedback first, then Needs, HP/armor numbers, Insanity, driving HUD choices, compass and independent map/traffic/route modes. |
+| PLAYER | Male/Female body, Full Body, First Person Arms, Climbing, Third Person Camera and Occlusion. |
+| WORLD | Enemy Vehicles (Loner / New arrival / Fury road), New POI, storm areas on map, compass marker detail and map fog/markers/traffic/routes. |
+| HUD | Crosshair and hit feedback first, then Needs, HP/armor numbers, Insanity, driving HUD choices, vehicle icons, overall Compass/Map display switches and scale. |
 | Modules | Every module switch, conflicts/errors, and scheduler performance. |
 | Performance | Optimization enable switch, presets, frame-time preview and Reset counters / Write census file. See [[Performance-Module]]. |
 | Debug | Requires Enable Debug in F6. Patrol editor access first, then logging, navigation display and switches (Ground recovery first). Clean HUD/Clean menus and Allow stew pot spilling live here. Developer mode is the final checkbox. |
@@ -23,3 +23,5 @@ SETTINGS opens automatically after a new game reaches gameplay, never merely fro
 RC30 (0.1.33) adds RESET on Game. It restores bound Game, Performance, Debug and Developer config entries, including Enable Debug and the optional ChaseCamera HUD enable switch. Performance and POI masters reset; other module master switches stay intact. Asset/pose files and saves are retained. Callbacks apply live and config writes are batched. Test with settings you intend to reset: the hidden Debug/Developer pages should disappear when Enable Debug returns to false. Performance now displays PERFORMANCE / BALANCED / VISUALS / VANILLA with Vanilla as the fresh default; existing saved choices remain compatible until changed or reset.
 
 From 0.1.15 RC12, logging controls appear once at the top of Debug. They retain their existing config keys, values and behavior; NPC verbose traces also work with general VerboseLog off. ModAPI verbose logging still needs the general switch. This changes their placement, not their logging dependencies.
+
+RC35 (0.1.38, Testing) splits Game into PLAYER, WORLD and HUD as shown above, retaining existing settings and values. Each page has RESET with the existing shared reset scope. Hurricane density, front width and storm depth now appear only under Debug → Weather → Storm tuning, excluded from WORLD and generic Developer listings. No config migration or new entries are needed.
