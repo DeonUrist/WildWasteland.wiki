@@ -38,4 +38,6 @@ Automatic. The game's own detection sensors are switched off while this is on an
 | F7 | `[NPC / Senses] LookInterval` | 0.15 | How often each NPC looks, s. |
 
 ## Notes
+Since 0.1.37 RC34, active dismounted foot travellers also investigate gunshots, engines, horns and shouts through the normal hearing and search paths. Hearing alone does not reveal a new shooter's live position. Range, storm, faction and gunshot responder limits still apply. This correction remains Testing; enable NPC VerboseLog to confirm `investigates Engine at ghost #...`, `investigates Gunshot at ghost #...` or `investigates Shout at ghost #...`.
+
 Hits and gunshots come from the Guns module when its projectiles are on, otherwise from the game's own shots and hits (never both). Saved knowledge: `config\WildWasteland\NPC\Saves\<slot>.senses.txt` (NPC Overhaul's old files are still read).
