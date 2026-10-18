@@ -33,6 +33,7 @@ It replaces the standalone **Apocaplayer** (`com.denis.apocalypter.apocaplayer`)
 | [Weapon Pose Editor](Weapon-Pose-Editor) | Animation | - (F7 `[PlayerBody / Editors] WeaponAdjustment`) |
 | [Climbing](Climbing) | Climbing | `[PlayerBody / Climbing] Climbing`, `JumpTriggersClimbing` |
 | [Driver Seat Body](Driver-Seat-Body) | Vehicles | `[PlayerBody] ReplaceDriver` |
+| [Steering Wheel Hands](Steering-Wheel-Hands) | Vehicles | First Person Arms; Full Body; ReplaceDriver |
 | [Vehicle HUD And Hotkeys](Vehicle-HUD-And-Hotkeys) | Vehicles | `[PlayerBody / Vehicles] VehicleStatusHint`, `VehicleHotkeyHint` |
 | [Ignition Key](Ignition-Key) | Vehicles | `[PlayerBody / Vehicles] IgnitionKey` |
 | [Rustliner Doorways](Rustliner-Doorways) | Vehicles | `[PlayerBody / Vehicles] RustlinerDoorways` |

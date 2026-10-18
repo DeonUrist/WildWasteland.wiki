@@ -10,7 +10,7 @@ One BepInEx 5 plugin for **Apocalypter** that combines five former mods as modul
 
 | Module | Replaces | Features | Testing | Verified | Done | F7 pages |
 |---|---|---|---|---|---|---|
-| [Player body & animation (`PlayerBody`)](PlayerBody-Module) | Apocaplayer 2.3.9 (incl. the absorbed Apocaclimber) | 18 | 15 | 1 | 2 | Player body & animation → Animation framework, Body & model, Camera, Climbing, Weapon pose editor, Car seat poses, First person, Animation tuning, Vehicles & ModAPI |
+| [Player body & animation (`PlayerBody`)](PlayerBody-Module) | Apocaplayer 2.3.9 (incl. the absorbed Apocaclimber) | 19 | 16 | 1 | 2 | Player body & animation → Animation framework, Body & model, Camera, Climbing, Weapon pose editor, Car seat poses, First person, Animation tuning, Vehicles & ModAPI |
 | [NPC AI & navigation (`NPC`)](NPC-Module) | NPC Overhaul (NPCAI) 1.9.15; WomenOfWasteland 1.0.0 / 21d05c6 | 19 | 19 | 0 | 0 | NPC AI & navigation → AI overview, Detection, Navigation & baking, Brain & combat, Idle & movement, Animals, Hazards (nests, webs, storms), Debug |
 | [Guns, ammo & tracers (`Guns`)](Guns-Module) | Gunplay 1.3.0 (incl. the absorbed Apocaunloader 1.3.0 ammo mechanics) | 15 | 15 | 0 | 0 | Weapons & HUD → Tracers & projectiles, NPC aim, Ammo & magazines, Armor & overflow, Bosses & orbs |
 | [Combat HUD (`HUD`)](HUD-Module) | Gunplay HUD 1.2.2 | 6 | 6 | 0 | 0 | Weapons & HUD → HUD |
@@ -18,7 +18,8 @@ One BepInEx 5 plugin for **Apocalypter** that combines five former mods as modul
 | [CleanHUD (`CleanHUD`)](CleanHUD-Module) | CleanHUD 1.5.1 / 119a2f8 | 6 | 6 | 0 | 0 | Game → HUD; Modules → Performance; Debug → Clean HUD & menus |
 | [EngineSimCompat (`EngineSimCompat`)](EngineSimCompat-Module) | Optional Engine Sim 1.7.0 bridge (12d196d) | 1 | 1 | 0 | 0 | Modules → Engine Sim compatibility; Performance |
 | [Performance (`Performance`)](Performance-Module) | Wild Wasteland 0.1.26, issue 133 | 0 | 0 | 0 | 0 | F3 Performance: presets and measurements; Developer: individual modes, stats and tuning |
-| [QuestsCompat (`QuestsCompat`)](QuestsCompat-Module) | Optional bridge for Apocatalker 2.0.0 / Apocalypter Quests 1.8.0 | 1 | 1 | 0 | 0 | Modules → Talk & Quests compatibility; Performance |
+| [Quests (`Quests`)](Quests-Module) | Apocalypter Quests 1.8.2 supplied source | 1 | 1 | 0 | 0 | Quests & hiring; Modules; Performance |
+| [QuestsCompat (`QuestsCompat`)](QuestsCompat-Module) | Apocatalker 2.0.0; optional external DLL | 1 | 1 | 0 | 0 | Quests & hiring; Modules; Performance |
 | [Survival (`Survival`)](Survival-Module) | Stew Pot 0.1.1, fd48061 | 1 | 1 | 0 | 0 | Debug → Switches → Survival; Developer |
 | [Future (candidates)](Backlog-Candidates) | - | 8 | - | - | - | - |
 
@@ -32,7 +33,7 @@ Status values: `Backlog`, `Working on`, `Testing`, `Verified`, `Done` (the GitHu
 - **Camera**: [Third Person Camera](Third-Person-Camera) (Testing), [Camera Culling](Camera-Culling) (Testing), [Smooth Weapon Sway](Smooth-Weapon-Sway) (Testing), [First Person Jump Legs](First-Person-Jump-Legs) (Done)
 - **Animation**: [Player Animations](Player-Animations) (Testing), [Smooth Aim Down Sights](Smooth-Aim-Down-Sights) (Testing), [Animation Framework](Animation-Framework) (Testing), [Weapon Pose Editor](Weapon-Pose-Editor) (Testing)
 - **Climbing**: [Climbing](Climbing) (Testing)
-- **Vehicles**: [Driver Seat Body](Driver-Seat-Body) (Testing), [Vehicle HUD And Hotkeys](Vehicle-HUD-And-Hotkeys) (Done), [Ignition Key](Ignition-Key) (Verified), [Rustliner Doorways](Rustliner-Doorways) (Testing)
+- **Vehicles**: [Driver Seat Body](Driver-Seat-Body) (Testing), [Steering Wheel Hands](Steering-Wheel-Hands) (Testing), [Vehicle HUD And Hotkeys](Vehicle-HUD-And-Hotkeys) (Done), [Ignition Key](Ignition-Key) (Verified), [Rustliner Doorways](Rustliner-Doorways) (Testing)
 
 ### [NPC AI & navigation](NPC-Module)
 
@@ -91,9 +92,13 @@ Status values: `Backlog`, `Working on`, `Testing`, `Verified`, `Done` (the GitHu
 - **PlayerBody / Climbing**: Apocaclimber (absorbed) (Backlog)
 - **Core / Fixes**: iTween Guard (Backlog)
 
+### [Quests](Quests-Module)
+
+- **Gameplay**: [Native quests and followers](Native-Quests-And-Followers) (Testing)
+
 ### [QuestsCompat](QuestsCompat-Module)
 
-- **Compatibility**: [Quest compatibility](Quests-Compatibility) (Testing)
+- **Compatibility**: [Optional Talk content](Quests-Compatibility) (Testing)
 
 ### [Survival](Survival-Module)
 

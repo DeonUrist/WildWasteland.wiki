@@ -36,6 +36,8 @@ Not migrated: each mod's `[General] Apocasetter` marker and `[Debug] VerboseLog`
 
 ### Saves
 
+From 0.1.36 RC33, native [Quests & hiring](Quests-Module) replaces standalone Apocalypter Quests 1.8.2. Disable that DLL and retain its files. Missing WW settings import from the original cfg; missing custom text and Voice Actors files import from active/Apocasetter-disabled Quests folders before embedded defaults fill gaps. Existing WW choices/files win. ES3 key ApocalypterQuests, AQ1 records, legacy fallback backups and numbered crew-history paths remain supported. Apocatalker stays optional and separate.
+
 Nothing to migrate: every save key and format is unchanged (see [[Saves-And-Compatibility]]). Old saves with patrols, motorcycles, War Rigs and per-gun magazines load directly.
 
 ## What changed for you

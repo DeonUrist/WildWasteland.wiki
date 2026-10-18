@@ -48,6 +48,8 @@ From 0.1.11 RC8, Clean menus also styles Apocasaver's save-name prompt with the 
 
 ## Tutorial, Codex and loading input (0.1.35 RC32, Testing)
 
+RC33 (0.1.36) adds the same artwork and progress bar to manual saves with SAVING. Escape and pointer navigation remain blocked through native save completion and any active Apocasaver transaction, then restore. Autosaves retain AUTOSAVING and source-owned cleanup. Test manual save, save-and-quit and autosave with and without Apocasaver; status remains Testing.
+
 ESC > TUTORIAL and CODEX now open CleanHUD panels instead of leaving the main menu over the native screens. Tutorial retains all seven pages of original text, pictures and live videos in a taller panel. Codex retains all 15 pages, native discovery locks, placeholder pictures and names; compact cards fit both rows without scrolling. Pictures/videos preserve their aspect ratios. Previous/Next follows the native page order, and Back/Escape returns to the paused main menu. Clean menus off restores the native screen. The startup tutorial image and arrow stay hidden while Clean menus is on.
 
 F3 settings and F6/MODS cannot open while loading or autosave presentation is active. They work again after it ends, including rebound keys; the first-new-game Game settings waits for loading to finish. Test both menus during new/load/autosave screens and after handoff. No new config entries or save-format changes.

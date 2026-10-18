@@ -150,6 +150,16 @@
     "since": "0.1.0"
   },
   {
+    "title": "Steering Wheel Hands",
+    "page": "Steering-Wheel-Hands",
+    "module": "PlayerBody",
+    "framework": "Vehicles",
+    "status": "Testing",
+    "f6": "First Person Arms; Full Body; ReplaceDriver",
+    "f7": "Developer → Player body & animation → Steering-wheel hands",
+    "since": "0.1.36 RC33"
+  },
+  {
     "title": "Vehicle HUD And Hotkeys",
     "page": "Vehicle-HUD-And-Hotkeys",
     "module": "PlayerBody",
@@ -1020,14 +1030,24 @@
     "since": "-"
   },
   {
-    "title": "Quest compatibility",
+    "title": "Native quests and followers",
+    "page": "Native-Quests-And-Followers",
+    "module": "Quests",
+    "framework": "Gameplay",
+    "status": "Testing",
+    "f6": "[Quests] Enabled; generated quests; hiring; voices",
+    "f7": "Quests & hiring; Modules; Performance",
+    "since": "0.1.36 RC33"
+  },
+  {
+    "title": "Optional Talk content",
     "page": "Quests-Compatibility",
     "module": "QuestsCompat",
     "framework": "Compatibility",
     "status": "Testing",
-    "f6": "`[QuestsCompat] Enabled` in settings.cfg; F3 Modules switch",
-    "f7": "Modules → Performance",
-    "since": "0.1.7"
+    "f6": "[QuestsCompat] Enabled",
+    "f7": "Quests & hiring; Modules; Performance",
+    "since": "0.1.7; native cutover 2026-10-18"
   },
   {
     "title": "Stew Pot",

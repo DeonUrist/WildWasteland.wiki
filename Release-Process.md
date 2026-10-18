@@ -2,7 +2,9 @@
 
 How a Wild Wasteland build gets from the repo into Denis's game and into a release. Repo rules: `AGENTS.md` sections 7-9 and 11. Releases only when Denis asks.
 
-## 1. Build (cloud, no compiler on the device VM)
+## 1. Build
+
+On Denis's Windows PC use `dotnet build WildWasteland.csproj -c Release -p:Deploy=true` with the game closed. Verification is a successful compile with zero errors and matching built/installed DLL MD5. Denis performs all in-game testing; do not launch or automate the game, run a harness, install a compiler or use WSL/mono here. The following commands are only for Claude cloud sessions.
 
 ```
 apt-get update && apt-get install -y mono-mcs mono-runtime
@@ -23,8 +25,8 @@ Windows alternative: `dotnet build WildWasteland.csproj` (`-p:Deploy=true` copie
 ## 3. Release
 
 1. Zip that unpacks into `BepInEx\plugins`: `WildWasteland\WildWasteland.dll`, `theme\`, the `<Module>\` asset folders, README. Tag `v<version>` == `[BepInPlugin]` version. Zips go to `V:\Repos\Apocalypter\_releases\`.
-2. GitHub release: `uploads.github.com` is blocked from the shells; create the release, Denis attaches the zip (or uses Mod Publisher).
-3. Apocasetter-Index: `mods/com.denis.apocalypter.wildwasteland.json` with `pluginFolder: "WildWasteland"`, `replaces: [apocaplayer, apocaclimber, npcai, gunplay, apocaunloader, gunplayhud, apocapatrol, warrig, merchantspotter]` (Apocasetter then shows "RUNS TWICE WITH" banners and disables the old mods when WW is installed from the window), `optional: [apocasetter, apocasaver, ...]`; later mark the absorbed mods `deprecated` with `replacedBy`.
+2. GitHub release: create the prerelease and upload the complete ZIP through `gh release upload` (working since 2026-10-15). Verify the uploaded asset's SHA256 against the local ZIP. Keep experimental features Testing.
+3. Only after Denis declares a build verified, update Apocasetter-Index: `mods/com.denis.apocalypter.wildwasteland.json` with `pluginFolder: "WildWasteland"`, `replaces` listing absorbed standalones and `optional` listing host mods; later mark absorbed mods `deprecated` with `replacedBy`. Experimental prereleases do not trigger an index update.
 4. README states which standalone mods it replaces.
 
 ## 4. Wiki

@@ -26,3 +26,5 @@ Automatic when you sit in a car.
 
 ## Notes
 Passengers are not posed by this module. Turning it off shows the game's driver again at once.
+
+From 0.1.36 RC33, [Steering Wheel Hands](Steering-Wheel-Hands) fits each wheel and adds mirrored SIDE/TOP hand, shoulder and elbow setup with a live numpad editor. Hands regrip during repeated turns and relax to the sides on return. Taking a tool hides the extra right first-person body arm while keeping the full third-person body. Entering a car centres the view forward once. These changes remain Testing.

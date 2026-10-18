@@ -1,6 +1,6 @@
 # Installation
 
-Wild Wasteland (WW) is one BepInEx 5 plugin, `WildWasteland.dll`, combining gameplay modules. Version 0.1.27 RC24 is experimental; features marked Testing await Denis's in-game verification.
+Wild Wasteland (WW) is one BepInEx 5 plugin, `WildWasteland.dll`, combining gameplay modules. Version 0.1.36 RC33 is experimental; features marked Testing await Denis's in-game verification.
 
 ## 1. What it replaces
 
@@ -14,9 +14,10 @@ Move these out of `BepInEx\plugins\` **before** the first start (into `BepInEx\d
 | Gunplay HUD 1.2.2 (`plugins\GunplayHUD\`) | [[HUD-Module]] | `[HUD] Enabled` |
 | CleanHUD, Immersive Map | [[CleanHUD-Module]] | `[CleanHUD] Enabled` |
 | Stew Pot 0.1.1 | [[Survival-Module]] | `[Survival] Enabled` |
+| Apocalypter Quests 1.8.2 | [[Quests-Module]] | `[Quests] Enabled` |
 | Apocapatrol 2.14.4 (`plugins\Apocapatrol\`), War Rig 1.1.3 (`plugins\WarRig\`), Merchant Object Spotter | [[Patrols-Module]] | `[Patrols] Enabled` |
 
-From RC23, Apocasetter and its installer queue replaced standalones for disable. The title menu names/counts them and asks for a restart; the installer then moves files into the recoverable disabled cache, retaining configs. WW waits before taking over to avoid duplicate features. This also covers WomenOfWasteland, HealthStacks and iTweenGuard. Without the installer/API, follow the manual-disable notice. Optional Talk, Quests, Engine Sim, ChaseCamera and Apocapocket remain installed separately. Apocaraider (the old monolith) is not detected - remove it by hand.
+From RC23, Apocasetter and its installer queue replaced standalones for disable. The title menu names/counts them and asks for a restart; the installer then moves files into the recoverable disabled cache, retaining configs. WW waits before taking over to avoid duplicate features. This also covers WomenOfWasteland, HealthStacks and iTweenGuard. Without the installer/API, follow the manual-disable notice. From RC33, Quests is included and its standalone must be disabled. Optional Talk, Engine Sim, ChaseCamera and Apocapocket remain installed separately. Apocaraider (the old monolith) is not detected - remove it by hand.
 
 ## 2. Files
 

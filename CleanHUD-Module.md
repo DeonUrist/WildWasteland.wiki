@@ -24,7 +24,8 @@ Replaces the native vitals, weapon/quick-slot display, compass, message text and
 | [CleanHUD Map](CleanHUD-Map) | Map | Map; Fog of war; Map markers; World traffic markers; Map Routes |
 | [Binocular Exploration](Binocular-Exploration) | Map | Binoculars; scoped sniper fog reveal |
 | [CleanHUD Message Log](CleanHUD-Message-Log) | MessageLog | Clean HUD |
-| [Quest compatibility](Quests-Compatibility) | Optional dialogue/journal/map bridge | Clean HUD; QuestsCompat |
+| [Native quests and followers](Native-Quests-And-Followers) | Native dialogue/journal/map presentation | Clean HUD; Quests |
+| [Talk compatibility](Quests-Compatibility) | Optional Talk dialogue bridge | Clean HUD; QuestsCompat |
 
 ## Settings and files
 
