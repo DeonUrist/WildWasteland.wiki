@@ -12,7 +12,7 @@ Passing through the Rustliner bus's side and rear doorways is adjusted to stop y
 
 ## Fight and look around
 
-You can aim and shoot, punch, use melee weapons, throw grenades and throw blast lances while seated. Your head and upper body follow the view; wider turns let you face farther sideways or back. Idle fists rest on the legs, then lift into punches and return to rest. Held melee weapons and lances remain visible during the appropriate seated actions.
+You can aim and shoot, punch, use melee weapons, throw grenades and throw blast lances while seated. Your head and upper body follow the view; wider turns let you face farther sideways or back. With nothing equipped and fists lowered, drivers grip the wheel and follow steering; unarmed passengers in WWMP rest their hands on their legs. Readied fists use the rest/punch pose; lowering them returns the driver to wheel grips. Version1.0.2 corrects the earlier empty-hands knee-rest regression. Held melee weapons and lances remain visible during the appropriate seated actions.
 
 A lance thrown from the driver's seat clears your own car rather than immediately striking its body or doors. Other obstacles can still stop it.
 
