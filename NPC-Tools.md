@@ -1,22 +1,5 @@
-# NPC Tools
+# How enemies fight and move
 
-| Field | Value |
-|---|---|
-| Module | NPC |
-| Framework | Debug |
-| Status | Testing |
-| F6 toggle | - |
-| F7 tools | NPC AI & navigation → all eight pages |
-| Source | Wild Wasteland 0.1.0 |
-| Since | 0.1.0 |
+Gunmen try to reach a useful firing position instead of continuously walking straight at you. They move around obstacles and use routes through nearby buildings, camps and caves.
 
-## What it does
-The F7 group NPC AI & navigation: **AI overview** (agents, brains, structures baked / baking, ms per cell, overlay toggles, frame time of every NPC job), **Detection**, **Navigation & baking**, **Brain & combat**, **Idle & movement**, **Animals**, **Hazards (nests, webs, storms)** (with test-web buttons) and **Debug** (status strings, write status to the log). Every page shows live values on top and its technical settings below (the former hidden settings of NPC Overhaul).
-
-## How to use
-Press F7, pick the group in the left column.
-
-## Settings
-| Where | Setting | Default | Meaning |
-|---|---|---|---|
-| F7 | `[NPC / ...] (tools.cfg)` | as NPC Overhaul | 179 technical settings, edited live. |
+Read the full 1.0 player guide: **[How enemies fight and move](Enemy-Tactics)**.

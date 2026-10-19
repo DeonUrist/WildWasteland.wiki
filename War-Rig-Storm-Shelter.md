@@ -1,25 +1,5 @@
-# War Rig Storm Shelter
+# The War Rig
 
-| Field | Value |
-|---|---|
-| Module | Patrols |
-| Framework | WarRig |
-| Status | Testing |
-| F6 toggle | - |
-| F7 tools | Patrols & vehicles → War Rig |
-| Source | War Rig 1.1.3 (NativeStormProtection.cs, DustStormBridge.cs) |
-| Since | 0.1.0 |
+The War Rig is a **six-wheel tanker trailer** with a furnished interior and a climbable hatch ladder. It couples to the **Rustchief** and appears in vehicle encounters, suitable trailer spawn locations and the added abandoned-rig encounter.
 
-## What it does
-Inside the tank you are sheltered from the game's sandstorms: no storm damage, tornado suction, radial force or dust on the screen. With the DustStorms mod installed, the tank is a full shelter (safe sleep) there too.
-
-## How to use
-Climb into the tank.
-
-## Settings
-| Where | Setting | Default | Meaning |
-|---|---|---|---|
-| - | `(none)` | - | Always on while a War Rig is loaded. |
-
-## Notes
-The storm hooks (SendEvent, SetFsmFloat via Core dispatchers; Explosion, Tornado, PlayMakerFSM.OnEnable as module patches) return at once while no War Rig is loaded.
+Read the full 1.0 player guide: **[The War Rig](War-Rig)**.

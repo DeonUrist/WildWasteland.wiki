@@ -1,0 +1,307 @@
+{
+  "version": "1.0.1",
+  "intro": "**Wild Wasteland** expands single-player **Apocalypter** with visible characters, climbing and low crawling, more capable enemies, travelling crews and convoys, quests, cooking, dangerous weather and a named save library. Choose the features you want and learn how to use them here.",
+  "scope": "This guide describes the released **single-player 1.0 series**, including the **1.0.1** map-fog correction, as of **19 October 2026**. Existing settings and keybindings survive updates, so check your own choices. Some gameplay, visual and save-recovery behavior remains under testing across different setups. Optional mods are identified on their own page; multiplayer features belong to the separate WWMP project.",
+  "groups": [
+    {
+      "title": "Start here",
+      "pages": [
+        [
+          "Getting-Started",
+          "Choose your setup and try the new actions."
+        ],
+        [
+          "Whats-New-In-1.0",
+          "See the main additions in the 1.0 release."
+        ],
+        [
+          "Installation",
+          "Install the complete package and open the settings."
+        ],
+        [
+          "Settings-And-Controls",
+          "Find everyday choices and rebind actions."
+        ]
+      ]
+    },
+    {
+      "title": "Your character and combat",
+      "pages": [
+        [
+          "Character-And-Equipment",
+          "Choose eight appearances and see your carried gear."
+        ],
+        [
+          "Cameras-And-Aiming",
+          "Switch views, zoom, aim and interact in third person."
+        ],
+        [
+          "Climbing-And-Crawling",
+          "Climb ledges and move through low spaces."
+        ],
+        [
+          "Driving-And-Seated-Combat",
+          "Operate your vehicle and fight from the seat."
+        ],
+        [
+          "Shooting-And-Projectiles",
+          "Use travelling bullets, bolts, range and cover."
+        ],
+        [
+          "Ammo-And-Magazines",
+          "Keep individual gun loads and recover ammunition."
+        ],
+        [
+          "Melee-And-Vehicle-Damage",
+          "Slash tyres, damage parts and survive road combat."
+        ],
+        [
+          "Combat-Feedback",
+          "Choose crosshairs, hit markers, damage numbers and sound."
+        ],
+        [
+          "Inventory-And-Supplies",
+          "Drop part of a supply and top up medical charges."
+        ]
+      ]
+    },
+    {
+      "title": "People, creatures and road encounters",
+      "pages": [
+        [
+          "Enemy-Awareness",
+          "Hide, distract enemies and break a pursuit."
+        ],
+        [
+          "Enemy-Tactics",
+          "Understand enemy movement, cover, aiming and reloads."
+        ],
+        [
+          "Wildlife-And-Nests",
+          "Face hounds, burrowing scorpions and webbed nests."
+        ],
+        [
+          "People-And-Settlements",
+          "Meet raiders, guards and shopkeepers."
+        ],
+        [
+          "Patrols-And-Convoys",
+          "Choose traffic progression and meet travelling groups."
+        ],
+        [
+          "Crews-And-Vehicle-Combat",
+          "Fight drivers, gunners, lance riders and survivors."
+        ],
+        [
+          "Merchants-And-Trading",
+          "Signal a trader bus and make a shopping stop."
+        ],
+        [
+          "Motorcycles",
+          "Ride, capture and keep a two-wheel vehicle."
+        ],
+        [
+          "War-Rig",
+          "Find a tanker, enter its interior and shelter from storms."
+        ],
+        [
+          "Customizing-Vehicles",
+          "Build your own traffic, vehicles and crew setups."
+        ]
+      ]
+    },
+    {
+      "title": "Exploration, quests and survival",
+      "pages": [
+        [
+          "New-Places-To-Explore",
+          "Discover the abandoned War Rig encounter."
+        ],
+        [
+          "Weather-And-Storms",
+          "Navigate dust fronts, hurricane walls and safe eyes."
+        ],
+        [
+          "Quests-And-Reputation",
+          "Take jobs, follow objectives and build faction standing."
+        ],
+        [
+          "Followers",
+          "Spend reputation to hire help for your journey."
+        ],
+        [
+          "Cooking-And-Stew",
+          "Find a pot, add meat, cook and drink."
+        ],
+        [
+          "HUD-And-Menus",
+          "Choose your displays, colors and menu presentation."
+        ],
+        [
+          "Map-And-Compass",
+          "Explore fog and control location and traffic information."
+        ],
+        [
+          "Binoculars-And-Scouting",
+          "Reveal terrain and identify distant subjects."
+        ]
+      ]
+    },
+    {
+      "title": "Saves and support",
+      "pages": [
+        [
+          "Saving-And-Backups",
+          "Create named snapshots and recover earlier versions."
+        ],
+        [
+          "Autosaves",
+          "Set warnings, retention and saving during travel."
+        ],
+        [
+          "World-Cleanup",
+          "Choose what happens to abandoned encounters and remains."
+        ],
+        [
+          "Updating-And-Old-Saves",
+          "Keep your world and disable replaced standalone mods."
+        ],
+        [
+          "Optional-Mods",
+          "See which separate additions have supported interactions."
+        ],
+        [
+          "Performance",
+          "Choose optional presets and assess their effect."
+        ],
+        [
+          "Troubleshooting",
+          "Resolve common questions or report a problem."
+        ]
+      ]
+    }
+  ],
+  "aliases": {
+    "AI-Overlay-And-Debug-Spawns": "Customizing-Vehicles",
+    "Adding-A-Module": "Customizing-Vehicles",
+    "Ambush-Predators": "Wildlife-And-Nests",
+    "Animation-Framework": "Character-And-Equipment",
+    "Armor-Overflow": "Inventory-And-Supplies",
+    "Automatic-Step-Up": "Climbing-And-Crawling",
+    "Backlog-Candidates": "Optional-Mods",
+    "Backpack-Overflow": "Ammo-And-Magazines",
+    "Binocular-Exploration": "Binoculars-And-Scouting",
+    "Blast-Lance-From-Car": "Driving-And-Seated-Combat",
+    "Boss-Health": "Melee-And-Vehicle-Damage",
+    "Burrowing-Scorpions": "Wildlife-And-Nests",
+    "Bus-Passenger-Pose-Editor": "Customizing-Vehicles",
+    "Camera-Culling": "Cameras-And-Aiming",
+    "Car-Explosions-And-Wrecks": "Crews-And-Vehicle-Combat",
+    "Character-Body": "Character-And-Equipment",
+    "CleanHUD-Compass": "Map-And-Compass",
+    "CleanHUD-Map": "Map-And-Compass",
+    "CleanHUD-Menus": "HUD-And-Menus",
+    "CleanHUD-Message-Log": "HUD-And-Menus",
+    "CleanHUD-Module": "HUD-And-Menus",
+    "CleanHUD-Panels": "HUD-And-Menus",
+    "Climbing": "Climbing-And-Crawling",
+    "Config-And-Tools": "Settings-And-Controls",
+    "Core-Services": "Getting-Started",
+    "Coyote-Merchants": "Merchants-And-Trading",
+    "Crosshair-Styles": "Combat-Feedback",
+    "Custom-Paintjobs": "Customizing-Vehicles",
+    "Damage-Numbers": "Combat-Feedback",
+    "Dog-Companion-Compatibility": "Optional-Mods",
+    "Driver-Seat-Body": "Driving-And-Seated-Combat",
+    "Driving-AI": "Crews-And-Vehicle-Combat",
+    "Engine-Sim-Compatibility": "Optional-Mods",
+    "EngineSimCompat-Module": "Optional-Mods",
+    "Equipment-On-Body": "Character-And-Equipment",
+    "F6-Settings": "Settings-And-Controls",
+    "F7-Tool-Window": "Settings-And-Controls",
+    "Faction-Battles": "Patrols-And-Convoys",
+    "Female-Pain-Sounds": "Character-And-Equipment",
+    "First-Person-Jump-Legs": "Climbing-And-Crawling",
+    "Friends-Pass-Through": "Enemy-Tactics",
+    "Gunmen-Animations": "Enemy-Tactics",
+    "Guns-Module": "Shooting-And-Projectiles",
+    "Guns-NPC-Aim": "Shooting-And-Projectiles",
+    "HUD-Module": "Combat-Feedback",
+    "HUD-Tools": "Combat-Feedback",
+    "Harmony-Hooks": "Optional-Mods",
+    "Headshot-Sound": "Combat-Feedback",
+    "Hit-Marker": "Combat-Feedback",
+    "Hold-To-Unload": "Ammo-And-Magazines",
+    "Human-Turrets": "Crews-And-Vehicle-Combat",
+    "Idle-Behaviour": "People-And-Settlements",
+    "Ignition-Key": "Driving-And-Seated-Combat",
+    "Integrated-Motorcycles": "Motorcycles",
+    "Ironsight-Zoom": "Cameras-And-Aiming",
+    "Melee-On-Corpses": "Melee-And-Vehicle-Damage",
+    "Melee-On-Wheels": "Melee-And-Vehicle-Damage",
+    "Merchant-Item-Placement": "Customizing-Vehicles",
+    "Migration-From-Standalone-Mods": "Updating-And-Old-Saves",
+    "Monster-Projectiles": "Shooting-And-Projectiles",
+    "NPC-Aim-And-Reloads": "Enemy-Tactics",
+    "NPC-Brain": "Enemy-Tactics",
+    "NPC-Debug-Overlay": "Enemy-Tactics",
+    "NPC-Dogs": "Wildlife-And-Nests",
+    "NPC-Module": "Enemy-Tactics",
+    "NPC-Sandstorms": "Weather-And-Storms",
+    "NPC-Senses": "Enemy-Awareness",
+    "NPC-Tools": "Enemy-Tactics",
+    "Native-Quests-And-Followers": "Quests-And-Reputation",
+    "Overview": "Getting-Started",
+    "Patrol-Editor": "Customizing-Vehicles",
+    "Patrols-Cleanup": "World-Cleanup",
+    "Patrols-Melee-Wheels": "Melee-And-Vehicle-Damage",
+    "Patrols-Module": "Patrols-And-Convoys",
+    "Patrols-Save-Data": "Saving-And-Backups",
+    "Per-Gun-Magazines": "Ammo-And-Magazines",
+    "Performance-Module": "Performance",
+    "Pick-Assist": "Cameras-And-Aiming",
+    "Player-Animations": "Character-And-Equipment",
+    "Player-Shout": "Enemy-Awareness",
+    "PlayerBody-Module": "Character-And-Equipment",
+    "Pouncing-Spiders": "Wildlife-And-Nests",
+    "Projectiles-And-Tracers": "Shooting-And-Projectiles",
+    "Quests-Compatibility": "Optional-Mods",
+    "Quests-Module": "Quests-And-Reputation",
+    "QuestsCompat-Module": "Optional-Mods",
+    "Raider-Crews": "Crews-And-Vehicle-Combat",
+    "Raider-Music": "Crews-And-Vehicle-Combat",
+    "Raider-Patrols-And-Convoys": "Patrols-And-Convoys",
+    "Ram-Damage": "Melee-And-Vehicle-Damage",
+    "Ranged-Combat": "Crews-And-Vehicle-Combat",
+    "Release-Process": "Installation",
+    "Rustliner-Doorways": "Driving-And-Seated-Combat",
+    "Saves-And-Compatibility": "Saving-And-Backups",
+    "Scheduler-And-Frame-Budget": "Performance",
+    "Seat-And-Arm-Poses": "Driving-And-Seated-Combat",
+    "Selection-Dot": "Combat-Feedback",
+    "Shotgun-Spread": "Shooting-And-Projectiles",
+    "Simple-Convoy-Bandits": "Crews-And-Vehicle-Combat",
+    "Smooth-Aim-Down-Sights": "Cameras-And-Aiming",
+    "Smooth-Weapon-Sway": "Cameras-And-Aiming",
+    "Smooth-Weapon-Switch": "Cameras-And-Aiming",
+    "Spawn-Warning": "Patrols-And-Convoys",
+    "Spider-Nests-And-Webs": "Wildlife-And-Nests",
+    "Steering-Wheel-Hands": "Driving-And-Seated-Combat",
+    "Stew-Pot": "Cooking-And-Stew",
+    "Structure-Maps": "Enemy-Tactics",
+    "Survival-Module": "Cooking-And-Stew",
+    "Template-Recorder": "Customizing-Vehicles",
+    "Third-Person-Camera": "Cameras-And-Aiming",
+    "Toggle-Ironsights": "Cameras-And-Aiming",
+    "Traffic-Debug-Map": "Map-And-Compass",
+    "Turret-Spot-Editor": "Customizing-Vehicles",
+    "Vehicle-HUD-And-Hotkeys": "Driving-And-Seated-Combat",
+    "Vehicle-Part-Damage": "Melee-And-Vehicle-Damage",
+    "Vehicle-Templates": "Customizing-Vehicles",
+    "War-Rig-Ground-Recovery": "War-Rig",
+    "War-Rig-Storm-Shelter": "War-Rig",
+    "Weapon-Pose-Editor": "Customizing-Vehicles",
+    "Women-Of-Wasteland": "People-And-Settlements",
+    "World-Traffic": "Patrols-And-Convoys"
+  }
+}

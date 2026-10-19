@@ -1,105 +1,76 @@
-# Wild Wasteland
+# Wild Wasteland 1.0
 
-One BepInEx 5 plugin for **Apocalypter** that combines five former mods as modules with one load order, one set of Harmony patches, one save / scene lifecycle and one shared frame budget. Every feature keeps its own on/off switch (F6), every technical setting and editor is on the F7 tool window. This wiki is generated from one page per feature; the page index below and [Feature-Status](Feature-Status) mirror the project board.
+**Wild Wasteland** expands single-player **Apocalypter** with visible characters, climbing and low crawling, more capable enemies, travelling crews and convoys, quests, cooking, dangerous weather and a named save library. Choose the features you want and learn how to use them here.
 
-**Start here**: [Installation](Installation) · [F6 Settings](F6-Settings) · [Internal SETTINGS menu (formerly F7)](F7-Tool-Window) · [Migration From Standalone Mods](Migration-From-Standalone-Mods) · [Troubleshooting](Troubleshooting) · [Performance](Performance) · [Saves And Compatibility](Saves-And-Compatibility)
+[Download 1.0.1](https://github.com/DeonUrist/WildWasteland/releases/tag/v1.0.1) · [Install](Installation) · [First steps](Getting-Started) · [Settings and controls](Settings-And-Controls)
 
-**Architecture** (for Denis and AI sessions): [Architecture Overview](Overview) · [Core Services](Core-Services) · [Scheduler And Frame Budget](Scheduler-And-Frame-Budget) · [Harmony Hooks](Harmony-Hooks) · [Config And Tools](Config-And-Tools) · [Adding A Module](Adding-A-Module) · [Release Process](Release-Process)
+## Explore the features
 
-## Modules
+### Start here
 
-| Module | Replaces | Features | Testing | Verified | Done | F7 pages |
-|---|---|---|---|---|---|---|
-| [Player body & animation (`PlayerBody`)](PlayerBody-Module) | Apocaplayer 2.3.9 (incl. the absorbed Apocaclimber) | 19 | 17 | 0 | 2 | Player body & animation → Animation framework, Body & model, Camera, Climbing, Weapon pose editor, Car seat poses, First person, Animation tuning, Vehicles & ModAPI |
-| [NPC AI & navigation (`NPC`)](NPC-Module) | NPC Overhaul (NPCAI) 1.9.15; WomenOfWasteland 1.0.0 / 21d05c6 | 19 | 19 | 0 | 0 | NPC AI & navigation → AI overview, Detection, Navigation & baking, Brain & combat, Idle & movement, Animals, Hazards (nests, webs, storms), Debug |
-| [Guns, ammo & tracers (`Guns`)](Guns-Module) | Gunplay 1.3.0 (incl. the absorbed Apocaunloader 1.3.0 ammo mechanics) | 15 | 15 | 0 | 0 | Weapons & HUD → Tracers & projectiles, NPC aim, Ammo & magazines, Armor & overflow, Bosses & orbs |
-| [Combat HUD (`HUD`)](HUD-Module) | Gunplay HUD 1.2.2 | 6 | 6 | 0 | 0 | Weapons & HUD → HUD |
-| [Patrols, traffic & War Rig (`Patrols`)](Patrols-Module) | Apocapatrol 2.14.4, War Rig 1.1.3, debug MerchantSpotter 1.0.2 | 29 | 29 | 0 | 0 | Patrols & vehicles → Patrol editor, Template recorder, World traffic, AI overlay & debug spawns, Driving AI tuning, Combat tuning, Spawning & cleanup, War Rig; Seat & turret poses → Turret spot editor, Bus passenger pose editor, Driver & passenger poses, Raider arm & weapon poses, Turret rider pose; Merchants → Merchant item placement, Merchants |
-| [CleanHUD (`CleanHUD`)](CleanHUD-Module) | CleanHUD 1.5.1 / 119a2f8 | 6 | 6 | 0 | 0 | Game → HUD; Modules → Performance; Debug → Clean HUD & menus |
-| [EngineSimCompat (`EngineSimCompat`)](EngineSimCompat-Module) | Optional Engine Sim 1.7.0 bridge (12d196d) | 1 | 1 | 0 | 0 | Modules → Engine Sim compatibility; Performance |
-| [Performance (`Performance`)](Performance-Module) | Wild Wasteland 0.1.26, issue 133 | 0 | 0 | 0 | 0 | F3 Performance: presets and measurements; Developer: individual modes, stats and tuning |
-| [Quests (`Quests`)](Quests-Module) | Apocalypter Quests 1.8.2 supplied source | 1 | 1 | 0 | 0 | Quests & hiring; Modules; Performance |
-| [QuestsCompat (`QuestsCompat`)](QuestsCompat-Module) | Apocatalker 2.0.0; optional external DLL | 1 | 1 | 0 | 0 | Quests & hiring; Modules; Performance |
-| [Survival (`Survival`)](Survival-Module) | Stew Pot 0.1.1, fd48061 | 1 | 1 | 0 | 0 | Debug → Switches → Survival; Developer |
-| [Future (candidates)](Backlog-Candidates) | - | 8 | - | - | - | - |
+| Guide | What you can do |
+| --- | --- |
+| [Your first trip into the wasteland](Getting-Started) | Choose your setup and try the new actions. |
+| [What is new in 1.0](Whats-New-In-1.0) | See the main additions in the 1.0 release. |
+| [Installing Wild Wasteland 1.0](Installation) | Install the complete package and open the settings. |
+| [Settings and controls](Settings-And-Controls) | Find everyday choices and rebind actions. |
 
-Status values: `Backlog`, `Working on`, `Testing`, `Verified`, `Done` (the GitHub project columns).
+### Your character and combat
 
-## Features
+| Guide | What you can do |
+| --- | --- |
+| [Your character and visible equipment](Character-And-Equipment) | Choose eight appearances and see your carried gear. |
+| [First person, third person and aiming](Cameras-And-Aiming) | Switch views, zoom, aim and interact in third person. |
+| [Climbing and low crawling](Climbing-And-Crawling) | Climb ledges and move through low spaces. |
+| [Driving and fighting from your seat](Driving-And-Seated-Combat) | Operate your vehicle and fight from the seat. |
+| [Shooting, range and projectiles](Shooting-And-Projectiles) | Use travelling bullets, bolts, range and cover. |
+| [Ammunition, magazines and unloading](Ammo-And-Magazines) | Keep individual gun loads and recover ammunition. |
+| [Melee combat and damaging vehicles](Melee-And-Vehicle-Damage) | Slash tyres, damage parts and survive road combat. |
+| [Crosshairs and combat feedback](Combat-Feedback) | Choose crosshairs, hit markers, damage numbers and sound. |
+| [Inventory, partial drops and medical supplies](Inventory-And-Supplies) | Drop part of a supply and top up medical charges. |
 
-### [Player body & animation](PlayerBody-Module)
+### People, creatures and road encounters
 
-- **Body**: [Character Body](Character-Body) (Testing), [Equipment On Body](Equipment-On-Body) (Testing), [Female Pain Sounds](Female-Pain-Sounds) (Testing), [Pick Assist](Pick-Assist) (Testing), [Blast Lance From Car](Blast-Lance-From-Car) (Testing)
-- **Camera**: [Third Person Camera](Third-Person-Camera) (Testing), [Camera Culling](Camera-Culling) (Testing), [Smooth Weapon Sway](Smooth-Weapon-Sway) (Testing), [First Person Jump Legs](First-Person-Jump-Legs) (Done)
-- **Animation**: [Player Animations](Player-Animations) (Testing), [Smooth Aim Down Sights](Smooth-Aim-Down-Sights) (Testing), [Animation Framework](Animation-Framework) (Testing), [Weapon Pose Editor](Weapon-Pose-Editor) (Testing)
-- **Climbing**: [Climbing](Climbing) (Testing)
-- **Vehicles**: [Driver Seat Body](Driver-Seat-Body) (Testing), [Steering Wheel Hands](Steering-Wheel-Hands) (Testing), [Vehicle HUD And Hotkeys](Vehicle-HUD-And-Hotkeys) (Done), [Ignition Key](Ignition-Key) (Testing), [Rustliner Doorways](Rustliner-Doorways) (Testing)
+| Guide | What you can do |
+| --- | --- |
+| [Being seen, heard and tracked](Enemy-Awareness) | Hide, distract enemies and break a pursuit. |
+| [How enemies fight and move](Enemy-Tactics) | Understand enemy movement, cover, aiming and reloads. |
+| [Hounds, scorpions, spiders and nests](Wildlife-And-Nests) | Face hounds, burrowing scorpions and webbed nests. |
+| [People and life around settlements](People-And-Settlements) | Meet raiders, guards and shopkeepers. |
+| [Patrols, convoys and travelling encounters](Patrols-And-Convoys) | Choose traffic progression and meet travelling groups. |
+| [Vehicle crews and road battles](Crews-And-Vehicle-Combat) | Fight drivers, gunners, lance riders and survivors. |
+| [Travelling merchants and trading stops](Merchants-And-Trading) | Signal a trader bus and make a shopping stop. |
+| [Motorcycles](Motorcycles) | Ride, capture and keep a two-wheel vehicle. |
+| [The War Rig](War-Rig) | Find a tanker, enter its interior and shelter from storms. |
+| [Custom vehicles and encounters](Customizing-Vehicles) | Build your own traffic, vehicles and crew setups. |
 
-### [NPC AI & navigation](NPC-Module)
+### Exploration, quests and survival
 
-- **Women**: [Women of Wasteland](Women-Of-Wasteland) (Testing)
-- **Detection**: [NPC Senses](NPC-Senses) (Testing), [Player Shout](Player-Shout) (Testing)
-- **Navigation**: [Structure Maps](Structure-Maps) (Testing), [Friends Pass Through](Friends-Pass-Through) (Testing)
-- **Brain**: [NPC Brain](NPC-Brain) (Testing), [NPC Aim And Reloads](NPC-Aim-And-Reloads) (Testing), [Gunmen Animations](Gunmen-Animations) (Testing), [Idle Behaviour](Idle-Behaviour) (Testing), [Ambush Predators](Ambush-Predators) (Testing), [Simple Convoy Bandits](Simple-Convoy-Bandits) (Testing)
-- **Animals**: [Burrowing Scorpions](Burrowing-Scorpions) (Testing), [Pouncing Spiders](Pouncing-Spiders) (Testing), [NPC Dogs](NPC-Dogs) (Testing), [Dog Companion Compatibility](Dog-Companion-Compatibility) (Testing)
-- **Hazards**: [Spider Nests And Webs](Spider-Nests-And-Webs) (Testing), [NPC Sandstorms](NPC-Sandstorms) (Testing)
-- **Debug**: [NPC Debug Overlay](NPC-Debug-Overlay) (Testing), [NPC Tools](NPC-Tools) (Testing)
+| Guide | What you can do |
+| --- | --- |
+| [New places to explore](New-Places-To-Explore) | Discover the abandoned War Rig encounter. |
+| [Sandstorms, hurricanes and shelter](Weather-And-Storms) | Navigate dust fronts, hurricane walls and safe eyes. |
+| [Quests, objectives and faction reputation](Quests-And-Reputation) | Take jobs, follow objectives and build faction standing. |
+| [Hiring a follower](Followers) | Spend reputation to hire help for your journey. |
+| [Cooking with a stew pot](Cooking-And-Stew) | Find a pot, add meat, cook and drink. |
+| [HUD, menus and loading screens](HUD-And-Menus) | Choose your displays, colors and menu presentation. |
+| [Map, compass and exploration](Map-And-Compass) | Explore fog and control location and traffic information. |
+| [Binoculars and scouting](Binoculars-And-Scouting) | Reveal terrain and identify distant subjects. |
 
-### [Guns, ammo & tracers](Guns-Module)
+### Saves and support
 
-- **Tracers**: [Projectiles And Tracers](Projectiles-And-Tracers) (Testing), [Shotgun Spread](Shotgun-Spread) (Testing), [Vehicle Part Damage](Vehicle-Part-Damage) (Testing), [Guns NPC Aim](Guns-NPC-Aim) (Testing), [Melee On Wheels](Melee-On-Wheels) (Testing), [Melee On Corpses](Melee-On-Corpses) (Testing), [Monster Projectiles](Monster-Projectiles) (Testing)
-- **Camera**: [Ironsight Zoom](Ironsight-Zoom) (Testing), [Toggle Ironsights](Toggle-Ironsights) (Testing), [Smooth Weapon Switch](Smooth-Weapon-Switch) (Testing)
-- **Bosses**: [Boss Health](Boss-Health) (Testing)
-- **Ammo**: [Per Gun Magazines](Per-Gun-Magazines) (Testing), [Hold To Unload](Hold-To-Unload) (Testing), [Backpack Overflow](Backpack-Overflow) (Testing), [Armor Overflow](Armor-Overflow) (Testing)
+| Guide | What you can do |
+| --- | --- |
+| [Named saves, screenshots and backups](Saving-And-Backups) | Create named snapshots and recover earlier versions. |
+| [Autosaves and saving during travel](Autosaves) | Set warnings, retention and saving during travel. |
+| [Keeping the world tidy](World-Cleanup) | Choose what happens to abandoned encounters and remains. |
+| [Updating, replaced mods and old saves](Updating-And-Old-Saves) | Keep your world and disable replaced standalone mods. |
+| [Optional mods and compatibility](Optional-Mods) | See which separate additions have supported interactions. |
+| [Performance options](Performance) | Choose optional presets and assess their effect. |
+| [Troubleshooting and reporting a problem](Troubleshooting) | Resolve common questions or report a problem. |
 
-### [Combat HUD](HUD-Module)
+## About this guide
 
-- **Crosshair**: [Crosshair Styles](Crosshair-Styles) (Testing), [Selection Dot](Selection-Dot) (Testing)
-- **HitFeedback**: [Hit Marker](Hit-Marker) (Testing), [Damage Numbers](Damage-Numbers) (Testing), [Headshot Sound](Headshot-Sound) (Testing)
-- **General**: [HUD Tools](HUD-Tools) (Testing)
+This guide describes the released **single-player 1.0 series**, including the **1.0.1** map-fog correction, as of **19 October 2026**. Existing settings and keybindings survive updates, so check your own choices. Some gameplay, visual and save-recovery behavior remains under testing across different setups. Optional mods are identified on their own page; multiplayer features belong to the separate WWMP project.
 
-### [Patrols, traffic & War Rig](Patrols-Module)
-
-- **Spawning**: [Raider Patrols And Convoys](Raider-Patrols-And-Convoys) (Testing), [Spawn Warning](Spawn-Warning) (Testing), [Patrols Cleanup](Patrols-Cleanup) (Testing)
-- **Vehicles**: [Vehicle Templates](Vehicle-Templates) (Testing), [Custom Paintjobs](Custom-Paintjobs) (Testing), [Car Explosions And Wrecks](Car-Explosions-And-Wrecks) (Testing), [Raider Music](Raider-Music) (Testing), [Integrated Motorcycles](Integrated-Motorcycles) (Testing)
-- **Crews**: [Raider Crews](Raider-Crews) (Testing), [Driving AI](Driving-AI) (Testing), [Ranged Combat](Ranged-Combat) (Testing), [Human Turrets](Human-Turrets) (Testing), [Ram Damage](Ram-Damage) (Testing), [Patrols Melee Wheels](Patrols-Melee-Wheels) (Testing), [Seat And Arm Poses](Seat-And-Arm-Poses) (Testing)
-- **Traffic**: [World Traffic](World-Traffic) (Testing), [Faction Battles](Faction-Battles) (Testing), [Traffic Debug Map](Traffic-Debug-Map) (Testing)
-- **Merchants**: [Coyote Merchants](Coyote-Merchants) (Testing)
-- **Editor**: [Merchant Item Placement](Merchant-Item-Placement) (Testing), [Patrol Editor](Patrol-Editor) (Testing), [Template Recorder](Template-Recorder) (Testing), [Turret Spot Editor](Turret-Spot-Editor) (Testing), [Bus Passenger Pose Editor](Bus-Passenger-Pose-Editor) (Testing), [AI Overlay And Debug Spawns](AI-Overlay-And-Debug-Spawns) (Testing)
-- **Persistence**: [Patrols Save Data](Patrols-Save-Data) (Testing)
-- **WarRig**: [War Rig](War-Rig) (Testing), [War Rig Storm Shelter](War-Rig-Storm-Shelter) (Testing), [War Rig Ground Recovery](War-Rig-Ground-Recovery) (Testing)
-
-### [CleanHUD](CleanHUD-Module)
-
-- **HUD**: [CleanHUD Panels](CleanHUD-Panels) (Testing)
-- **Menu**: [CleanHUD Menus](CleanHUD-Menus) (Testing)
-- **Compass**: [CleanHUD Compass](CleanHUD-Compass) (Testing)
-- **Map**: [CleanHUD Map](CleanHUD-Map) (Testing), [Binocular Exploration](Binocular-Exploration) (Testing)
-- **MessageLog**: [CleanHUD Message Log](CleanHUD-Message-Log) (Testing)
-
-### [EngineSimCompat](EngineSimCompat-Module)
-
-- **Compatibility**: [Optional Engine Sim bridge](Engine-Sim-Compatibility) (Testing)
-
-### Future (candidates)
-
-- **Inventory**: Apocapocket (Backlog)
-- **Guns / Ammo**: Apocaunloader (leftover) (Backlog)
-- **Player / Items**: Health Stacks (Backlog)
-- **NPC / Hazards**: Apocatremors (Backlog)
-- **Player / Camera**: Cave Darkness (Backlog)
-- **Vehicles / Tools**: Ultimate Tools (Backlog)
-- **PlayerBody / Climbing**: Apocaclimber (absorbed) (Backlog)
-- **Core / Fixes**: iTween Guard (Backlog)
-
-### [Quests](Quests-Module)
-
-- **Gameplay**: [Native quests and followers](Native-Quests-And-Followers) (Testing)
-
-### [QuestsCompat](QuestsCompat-Module)
-
-- **Compatibility**: [Optional Talk content](Quests-Compatibility) (Testing)
-
-### [Survival](Survival-Module)
-
-- **StewPot**: [Stew Pot](Stew-Pot) (Testing)
+[Feature overview](Feature-Status) · [Report a problem](https://github.com/DeonUrist/WildWasteland/issues)

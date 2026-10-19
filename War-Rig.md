@@ -1,28 +1,21 @@
-# War Rig
+# The War Rig
 
-| Field | Value |
-|---|---|
-| Module | Patrols |
-| Framework | WarRig |
-| Status | Testing |
-| F6 toggle | `[Patrols] War Rig spawns` |
-| F7 tools | Patrols & vehicles → War Rig |
-| Source | War Rig 1.1.3 (Factory.cs, Glb.cs, Layout.cs, Props.cs, WarRigUnit.cs, WorldSpawning.cs) |
-| Since | 0.1.0 |
+The War Rig is a **six-wheel tanker trailer** with a furnished interior and a climbable hatch ladder. It couples to the **Rustchief** and appears in vehicle encounters, suitable trailer spawn locations and the added abandoned-rig encounter.
 
-## What it does
-A six-wheel tanker semi-trailer built at runtime from the game's Trailer_Big and the `WarRig.glb` model with convex hull colliders: it hitches only to the Rustchief, has a second parking leg, a furnished interior (18 game props) and a climbable hatch ladder. It spawns as a bare frame in the game's trailer spawners (`WarRigPercent` of the Scrapwagon picks; never in caves or on unsupported ground), appears in Apocaspawner's catalog when that mod is installed, and is the trailer of the Truck War Rig template.
+## Find and use one
 
-## How to use
-Automatic. F7 → War Rig: status, spawn one 14 m ahead, re-apply the layout or rebind the visuals of the nearest rig.
+A tanker frame can appear among suitable trailer spawns. Patrol and convoy templates can carry a completed rig. With **New POI** enabled, you may also find an [abandoned War Rig site](New-Places-To-Explore).
 
-## Settings
-| Where | Setting | Default | Meaning |
-|---|---|---|---|
-| F6 | `[Patrols] War Rig spawns` | true | New natural / catalog spawns; existing rigs unaffected. |
-| F6 | `[Patrols / War Rig] WarRigPercent` | 50 | War Rig share of the trailer picks. |
+The trailer has parking supports and an interior you can enter through the hatch. Keep the tractor and trailer connected when travelling; its hitch is intended for the Rustchief rather than every vehicle in the game.
 
-## Notes
-Models: `Patrols\WarRig\WarRig.glb` and `WarRig_colliders.glb` (copied from `plugins\WarRig\`; without the collider file boxes are used). Saved rigs keep the ES3 prefab id 735710202610090001 and deterministic local reference ids.
+If you use the optional Apocaspawner mod, the War Rig also appears in its catalog. A spawner is not required for natural encounters.
 
-From RC32 (0.1.35), generated War Rig site markers use CleanHUD's diamond picture with map markers On. Ambiguous keeps the question mark; Clean HUD off or missing artwork retains the legacy fallback. Marker positions, detail controls and encounter state are unchanged. Check both marker modes and off/on restoration; status remains Testing.
+## Shelter
+
+Inside the tanker you are protected from the game's sandstorm damage, tornado suction, radial forces and screen dust. The supported standalone DustStorms mod also recognizes this interior as shelter. Being near the outside of the tanker is not the same as being inside it.
+
+## Saving and recovery
+
+The rig, attached vehicle, contents and supported crew state participate in saving. Keep Patrols and vehicles enabled when loading a world containing one.
+
+An optional **War Rig ground recovery** setting can rescue the vehicle, trailer and occupants after a confirmed fall through terrain. This is a recovery aid, not ordinary driving behavior, and is off by default. It is available among the advanced settings.

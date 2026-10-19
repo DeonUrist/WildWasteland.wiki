@@ -1,22 +1,5 @@
-# Blast Lance From Car
+# Driving and fighting from your seat
 
-| Field | Value |
-|---|---|
-| Module | PlayerBody |
-| Framework | Body |
-| Status | Testing |
-| F6 toggle | `[PlayerBody / Vehicles] LanceIgnoresOwnCar` |
-| F7 tools | - |
-| Source | Apocaplayer 2.3.9 (Projectiles.cs) |
-| Since | 0.1.0 |
+Your selected character occupies the driver's seat, with hands that follow the steering wheel. Motorcycle riders reach for the handlebars. With no steering wheel fitted, your hands rest on your knees and normal car steering input is blocked until a wheel is fitted.
 
-## What it does
-A blast lance thrown from the driver's seat starts inside your own car; without this fix it blew up on the car's body or doors. The lance now ignores your car and you, and only hits the world.
-
-## How to use
-Automatic while driving.
-
-## Settings
-| Where | Setting | Default | Meaning |
-|---|---|---|---|
-| F6 | `[PlayerBody / Vehicles] LanceIgnoresOwnCar` | true | The thrown lance ignores your own car's colliders. |
+Read the full 1.0 player guide: **[Driving and fighting from your seat](Driving-And-Seated-Combat)**.

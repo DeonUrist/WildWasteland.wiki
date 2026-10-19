@@ -1,22 +1,5 @@
-# Raider Music
+# Vehicle crews and road battles
 
-| Field | Value |
-|---|---|
-| Module | Patrols |
-| Framework | Vehicles |
-| Status | Testing |
-| F6 toggle | `[Patrols] Raider music` |
-| F7 tools | - |
-| Source | Apocapatrol 2.14.4 (Patrol.cs) |
-| Since | 0.1.0 |
+Encounter vehicles carry living drivers, passengers and roof or trailer fighters. Taking out the driver does not always end the fight.
 
-## What it does
-A raider car built from a template with a cassette in its radio plays it at full volume from the moment it spawns, until you switch the radio off.
-
-## How to use
-Automatic.
-
-## Settings
-| Where | Setting | Default | Meaning |
-|---|---|---|---|
-| F6 | `[Patrols] Raider music` | true | Off = the cassette sits silent in the radio. |
+Read the full 1.0 player guide: **[Vehicle crews and road battles](Crews-And-Vehicle-Combat)**.

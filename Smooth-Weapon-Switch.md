@@ -1,22 +1,5 @@
-# Smooth Weapon Switch
+# First person, third person and aiming
 
-| Field | Value |
-|---|---|
-| Module | Guns |
-| Framework | Camera |
-| Status | Testing |
-| F6 toggle | `[Guns] SmoothWeaponSwitch` |
-| F7 tools | - |
-| Source | Wild Wasteland 0.1.3 (WeaponTransition.cs) |
-| Since | 0.1.3 |
+Use the game's **Change Camera** key to switch views on foot and in vehicles. Enable the on-foot third-person camera under **F3 → PLAYER**.
 
-## What it does
-The current weapon lowers before switching slots or holstering, and the next weapon rises after drawing. The short transition follows the game's own weapon-switch events.
-
-## How to use
-Switch weapon slots or holster using the game's controls.
-
-## Settings
-| Where | Setting | Default | Meaning |
-|---|---|---|---|
-| F6 | `[Guns] SmoothWeaponSwitch` | true | Enables the lowering and raising transition. |
+Read the full 1.0 player guide: **[First person, third person and aiming](Cameras-And-Aiming)**.

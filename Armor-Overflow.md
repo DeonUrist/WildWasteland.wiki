@@ -1,25 +1,5 @@
-# Armor Overflow
+# Inventory, partial drops and medical supplies
 
-| Field | Value |
-|---|---|
-| Module | Guns |
-| Framework | Ammo |
-| Status | Testing |
-| F6 toggle | `[Guns] ArmorOverflow` |
-| F7 tools | Weapons & HUD → Armor & overflow |
-| Source | Gunplay 1.3.0 (ArmorOverflow.cs, ArmorOverflowTransfer.cs) |
-| Since | 0.1.0 |
+Open **Player Sheet**, normally **Tab**, for the replacement inventory. It shows your chosen character, equipment, ammunition, grenades, flashlight battery supply, Nuts and medical supplies. The screen pauses gameplay while you manage your gear.
 
-## What it does
-Switching to body armor with a lower capacity used to delete the armor points above it. Now one armor plate drops for each full 50 points of excess; less than 50 produces nothing.
-
-## How to use
-Automatic.
-
-## Settings
-| Where | Setting | Default | Meaning |
-|---|---|---|---|
-| F6 | `[Guns] ArmorOverflow` | true | Off = the game deletes the excess. |
-
-## Notes
-Plates are save-registered items. A failed drop keeps the armor and retries every second.
+Read the full 1.0 player guide: **[Inventory, partial drops and medical supplies](Inventory-And-Supplies)**.
