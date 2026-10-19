@@ -11,12 +11,10 @@ Start by checking the installed version, the affected feature group and any over
 | Models, icons or sounds are missing | Install the full release ZIP and asset folders, rather than copying only the DLL. |
 | New defaults did not change my game | Updates preserve saved choices. Review the relevant settings; RESET affects several pages, so read its scope first. |
 | I cannot stand after crawling | Move somewhere with enough headroom, then press Crawl again. |
-| A gun has a different ammo count | Each physical gun has its own magazine. Check which one you drew. |
 | A merchant will not leave | A signalled merchant waits at least five minutes and keeps waiting while you stay within about 100 m. |
 | Quest dialogue is silent | Authored quest voice playback is temporarily disabled in 1.0. Text, choices and rewards remain available. |
 | No new abandoned rig appeared | New POI affects newly generated areas and is chance based. Check the POI and Patrols groups, then explore farther. |
 | Loading a car save put me outside | This is the intended 1.0 behavior: the car is parked and you are restored beside it. |
-| An old world has missing mod objects | Keep the relevant feature groups and all save companions. The base game cannot recreate a mod-created motorcycle or War Rig on its own. |
 
 ## Save problems
 
