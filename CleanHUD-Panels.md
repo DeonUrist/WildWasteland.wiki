@@ -10,6 +10,10 @@
 | Source | CleanHUD 1.5.1 / 119a2f8 (Hud.cs, Bindings.cs, Assets.cs) |
 | Since | 0.1.4 |
 
+## Inventory additions in 1.0
+
+Click an ammo, grenade, flashlight-battery, Nuts, Bandages or First Aid row to open a quantity slider with minus/plus, Drop and Cancel. Choose part of the available stack and keep the remainder. Bandages and First Aid show their live x/3 counts. Equipment still drops through its existing native action; the portrait follows the selected one of eight player appearances. This is the single-player inventory and includes no multiplayer roster/reset controls. Status remains Testing.
+
 ## What it does
 
 Shows HP/armor bottom left, bandage/first-aid/weapon slots bottom centre and current weapon, ammo and grenades bottom right. Weapon silhouettes use embedded images for vanilla items; other items get a cached generated silhouette. Native radiation, crosshair and interaction prompts remain native. Clean menus owns the loading/autosave screen.

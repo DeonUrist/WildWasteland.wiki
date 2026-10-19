@@ -10,6 +10,12 @@
 | Source | CleanHUD 1.5.1 / 119a2f8 (Menu.cs, Keys.cs, GlyphText.cs) |
 | Since | 0.1.4 |
 
+## Current loading artwork and save menus — 1.0
+
+The package includes all 18 numbered loading images and their matching tips, plus BG_MAIN for title/pause menus. Loading/saving retains progress reporting, with gentle unscaled image movement and image/tip changes every ten seconds. Existing custom files survive missing-only extraction; added default tip entries fill gaps in an older custom screens.json. Preserve customized external artwork when updating.
+
+Save and Load open the integrated screenshot library, with separate Manual, Autosave and Backups views, search and explicit confirmations. Saving controls live on SYSTEM. See [[Saves-And-Compatibility]] for snapshot/backup behavior and vehicle loads. Main settings use PLAYER, WORLD and HUD; map-fog controls are in Debug. Optional recommendation popups default off; required restart/conflict notices remain independent. Status remains Testing.
+
 ## What it does
 
 Restyles title and pause menus with the CleanHUD font/panels. Native button FSM events still handle new/load/save/quit. Settings cover graphics, audio, gameplay, player/car and controls; cheats appear only with EnableCheats. Controls include game bindings and loaded mods' configurable and hardcoded keys, with duplicate warnings.

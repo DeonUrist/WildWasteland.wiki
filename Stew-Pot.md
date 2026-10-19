@@ -29,6 +29,8 @@ Since 0.1.31 RC28, empty pots replace 25% of natural gas-stove loot rolls, using
 
 ## Verification
 
+Version 1.0 assigns a renderer material slot to every imported GLB submesh, so multi-part pots display the body and both handles. Check spawned and loaded pots, filling/drinking and save/reload. No model or texture replacement is required; status remains Testing.
+
 Disable/restart the standalone replacement, spawn through optional Apocaspawner, then fill, drink, add meat, cook, save/reload and toggle Survival. Check no stream/content loss with spilling off, enable pouring, and disable during the stream. Detailed tests are in the source repository's `notes/port-Survival.md`. Status remains Testing.
 
 For natural loot, visit untriggered stove-bearing locations with Survival VerboseLog enabled. Expect `Natural Stew Pot selected: ItemSpawn...` and `StewPot registered: StewPot(Clone)` for successful substitutions. Check pickup/use and save/reload without duplicates; normal stoves should still appear. See the source repository's `notes/release-0.1.31-RC28.md`.
