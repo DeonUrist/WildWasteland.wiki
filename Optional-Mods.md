@@ -10,7 +10,7 @@ Wild Wasteland includes the gameplay described in this guide. The mods below are
 | Apocapocket | Additional item slots, supported by the inventory and visible carried gear. |
 | Apocatalker | Additional conversations. Native quests and hiring do not require it. |
 | ApocaLanguage | Language selection through the styled menus, when its language button is enabled. |
-| Vistas World Amp | Its own world and engine changes, with supported engine warnings and region/landmark banners. Wild Wasteland handles its own high-ground scouting and, while Weather is enabled, sandstorms; Vistas' other weather remains available. |
+| Vistas World Amp | Its own world and engine changes, with supported engine warnings and region/landmark banners. Wild Wasteland handles its own high-ground scouting and, while Weather is enabled, sandstorms; Vistas' other weather remains available. From 1.0.6, towns and added POIs leave terrain heights unchanged. Towns use naturally flatter sites without access roads; fewer may fit, and road-dependent town bus/convoy visits are unavailable. Terrain seams and natural-ground placement remain under testing. |
 | Dog Companion | A companion dog, with supported dog movement and riding poses. |
 | Apocaspawner | Item and vehicle spawning, including entries for the War Rig and stew pot. Natural spawns work without it. |
 
