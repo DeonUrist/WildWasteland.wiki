@@ -4,265 +4,265 @@
     "page": "Getting-Started",
     "category": "Start here",
     "summary": "Choose your setup and try the new actions.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "What is new in 1.0",
     "page": "Whats-New-In-1.0",
     "category": "Start here",
     "summary": "See the main additions in the 1.0 release.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Installing Wild Wasteland 1.0",
     "page": "Installation",
     "category": "Start here",
     "summary": "Install the complete package and open the settings.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Settings and controls",
     "page": "Settings-And-Controls",
     "category": "Start here",
     "summary": "Find everyday choices and rebind actions.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Your character and visible equipment",
     "page": "Character-And-Equipment",
     "category": "Your character and combat",
     "summary": "Choose eight appearances and see your carried gear.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "First person, third person and aiming",
     "page": "Cameras-And-Aiming",
     "category": "Your character and combat",
     "summary": "Switch views, zoom, aim and interact in third person.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Climbing and low crawling",
     "page": "Climbing-And-Crawling",
     "category": "Your character and combat",
     "summary": "Climb ledges and move through low spaces.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Driving and fighting from your seat",
     "page": "Driving-And-Seated-Combat",
     "category": "Your character and combat",
     "summary": "Operate your vehicle and fight from the seat.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Shooting, range and projectiles",
     "page": "Shooting-And-Projectiles",
     "category": "Your character and combat",
     "summary": "Use travelling bullets, bolts, range and cover.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Ammunition, magazines and unloading",
     "page": "Ammo-And-Magazines",
     "category": "Your character and combat",
     "summary": "Keep individual gun loads and recover ammunition.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Melee combat and damaging vehicles",
     "page": "Melee-And-Vehicle-Damage",
     "category": "Your character and combat",
     "summary": "Slash tyres, damage parts and survive road combat.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Crosshairs and combat feedback",
     "page": "Combat-Feedback",
     "category": "Your character and combat",
     "summary": "Choose crosshairs, hit markers, damage numbers and sound.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Inventory, partial drops and medical supplies",
     "page": "Inventory-And-Supplies",
     "category": "Your character and combat",
     "summary": "Drop part of a supply and top up medical charges.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Being seen, heard and tracked",
     "page": "Enemy-Awareness",
     "category": "People, creatures and road encounters",
     "summary": "Hide, distract enemies and break a pursuit.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "How enemies fight and move",
     "page": "Enemy-Tactics",
     "category": "People, creatures and road encounters",
     "summary": "Understand enemy movement, cover, aiming and reloads.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Hounds, scorpions, spiders and nests",
     "page": "Wildlife-And-Nests",
     "category": "People, creatures and road encounters",
     "summary": "Face hounds, burrowing scorpions and webbed nests.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "People and life around settlements",
     "page": "People-And-Settlements",
     "category": "People, creatures and road encounters",
     "summary": "Meet raiders, guards and shopkeepers.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Patrols, convoys and travelling encounters",
     "page": "Patrols-And-Convoys",
     "category": "People, creatures and road encounters",
     "summary": "Choose traffic progression and meet travelling groups.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Vehicle crews and road battles",
     "page": "Crews-And-Vehicle-Combat",
     "category": "People, creatures and road encounters",
     "summary": "Fight drivers, gunners, lance riders and survivors.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Travelling merchants and trading stops",
     "page": "Merchants-And-Trading",
     "category": "People, creatures and road encounters",
     "summary": "Signal a trader bus and make a shopping stop.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Motorcycles",
     "page": "Motorcycles",
     "category": "People, creatures and road encounters",
     "summary": "Ride, capture and keep a two-wheel vehicle.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "The War Rig",
     "page": "War-Rig",
     "category": "People, creatures and road encounters",
     "summary": "Find a tanker, enter its interior and shelter from storms.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Custom vehicles and encounters",
     "page": "Customizing-Vehicles",
     "category": "People, creatures and road encounters",
     "summary": "Build your own traffic, vehicles and crew setups.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "New places to explore",
     "page": "New-Places-To-Explore",
     "category": "Exploration, quests and survival",
     "summary": "Discover the abandoned War Rig encounter.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Sandstorms, hurricanes and shelter",
     "page": "Weather-And-Storms",
     "category": "Exploration, quests and survival",
     "summary": "Navigate dust fronts, hurricane walls and safe eyes.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Quests, objectives and faction reputation",
     "page": "Quests-And-Reputation",
     "category": "Exploration, quests and survival",
     "summary": "Take jobs, follow objectives and build faction standing.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Hiring a follower",
     "page": "Followers",
     "category": "Exploration, quests and survival",
     "summary": "Spend reputation to hire help for your journey.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Cooking with a stew pot",
     "page": "Cooking-And-Stew",
     "category": "Exploration, quests and survival",
     "summary": "Find a pot, add meat, cook and drink.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "HUD, menus and loading screens",
     "page": "HUD-And-Menus",
     "category": "Exploration, quests and survival",
     "summary": "Choose your displays, colors and menu presentation.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Map, compass and exploration",
     "page": "Map-And-Compass",
     "category": "Exploration, quests and survival",
     "summary": "Explore fog and control location and traffic information.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Binoculars and scouting",
     "page": "Binoculars-And-Scouting",
     "category": "Exploration, quests and survival",
     "summary": "Reveal terrain and identify distant subjects.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Named saves, screenshots and backups",
     "page": "Saving-And-Backups",
     "category": "Saves and support",
     "summary": "Create named snapshots and recover earlier versions.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Autosaves and saving during travel",
     "page": "Autosaves",
     "category": "Saves and support",
     "summary": "Set warnings, retention and saving during travel.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Keeping the world tidy",
     "page": "World-Cleanup",
     "category": "Saves and support",
     "summary": "Choose what happens to abandoned encounters and remains.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Updating, replaced mods and old saves",
     "page": "Updating-And-Old-Saves",
     "category": "Saves and support",
     "summary": "Keep your world and disable replaced standalone mods.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Optional mods and compatibility",
     "page": "Optional-Mods",
     "category": "Saves and support",
     "summary": "See which separate additions have supported interactions.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Performance options",
     "page": "Performance",
     "category": "Saves and support",
     "summary": "Choose optional presets and assess their effect.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   },
   {
     "title": "Troubleshooting and reporting a problem",
     "page": "Troubleshooting",
     "category": "Saves and support",
     "summary": "Resolve common questions or report a problem.",
-    "version": "1.0.7"
+    "version": "1.0.8"
   }
 ]

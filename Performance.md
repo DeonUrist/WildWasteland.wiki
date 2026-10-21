@@ -18,6 +18,8 @@ For display choices see [HUD and menus](HUD-And-Menus). For unwanted accumulatio
 
 ## Optional model detail
 
+From 1.0.8, Performance no longer skips native IK updates based on distance or visibility. This avoids interfering with IK-driven creatures such as Juggernaut. The separate off-screen animator-culling option remains available.
+
 Generated model-detail packs can simplify distant meshes. They are a separate optional installation; use the generator and instructions in the source repository to prepare a pack for your game assets. The release ZIP does not include one.
 
 With this feature enabled, zooming restores original model detail, and normal distance transitions occur farther away by default. Town walls retain simpler distant panels. Fog, camera visibility and world streaming still limit what you can see. More original detail while zoomed can increase rendering cost.

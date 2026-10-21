@@ -12,6 +12,8 @@ Wild Wasteland includes the gameplay described in this guide. The mods below are
 | ApocaLanguage | Language selection through the styled menus, when its language button is enabled. |
 | Vistas World Amp | Its own world and engine changes, with supported engine warnings and region/landmark banners. Wild Wasteland handles its own high-ground scouting and, while Weather is enabled, sandstorms; Vistas' other weather remains available. From 1.0.6, towns and added POIs leave terrain heights unchanged. Towns use naturally flatter sites without access roads; fewer may fit, and road-dependent town bus/convoy visits are unavailable. Terrain seams and natural-ground placement remain under testing. |
 | Dog Companion | A companion dog, with supported dog movement and riding poses. |
+| Apocalypter Weapons Pack 1.6.4 | Chainsaw/flamethrower with WW-style icons, first-person weapon shadows and slash contact sound. Burning sends eligible ground enemies to cover; chainsaw kills frighten nearby visible hostile humans. Drawn chainsaw footsteps have triple range. Dismemberment is disabled. |
+| BloodFX 0.2.0 | Optional blood effects. With WW Guns active, compatibility resumes its updater after the game destroys the plugin object during loading. Its F8 test action is suppressed at runtime; saved bindings are preserved. Denis confirmed effects work; behavior with every mod combination remains under testing. |
 | Apocaspawner | Item and vehicle spawning, including entries for the War Rig and stew pot. Natural spawns work without it. |
 
 ## Engine controls with Engine Sim

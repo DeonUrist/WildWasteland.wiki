@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "intro": "**Wild Wasteland** expands single-player **Apocalypter** with visible characters, climbing and low crawling, more capable enemies, travelling crews and convoys, quests, cooking, dangerous weather and a named save library. Choose the features you want and learn how to use them here.",
-  "scope": "This guide describes the released **single-player 1.0 series**, including the **1.0.7** towns, vehicle defence and optional model detail improvements, as of **21 October 2026**. Existing settings and keybindings survive updates, so check your own choices. Some gameplay, visual and save-recovery behavior remains under testing across different setups. Optional mods are identified on their own page; multiplayer features belong to the separate WWMP project.",
+  "scope": "This guide describes the released **single-player 1.0 series**, including the **1.0.8** optional Weapons Pack/BloodFX compatibility and native IK restoration, as of **21 October 2026**. Existing settings and keybindings survive updates, so check your own choices. Some gameplay, visual and save-recovery behavior remains under testing across different setups. Optional mods are identified on their own page; multiplayer features belong to the separate WWMP project.",
   "groups": [
     {
       "title": "Start here",

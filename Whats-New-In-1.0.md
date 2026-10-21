@@ -28,6 +28,10 @@ Saved choices and supported older data are retained; the tuned defaults fill mis
 
 This page highlights the release additions. [Home](Home) covers the complete 1.0 feature set, including enemy awareness, patrols, cooking and hiring. Some features remain in testing across different setups.
 
+## Optional-mod compatibility in 1.0.8
+
+[Weapons Pack and BloodFX](Optional-Mods) now have dedicated compatibility. Weapons Pack gains matching icons/shadows/audio, burning and chainsaw-witness retreats, and triple footstep hearing range while the chainsaw is drawn. Dismemberment is disabled. BloodFX recovers its existing updater after loading; its F8 debug effect is suppressed while WW Guns compatibility is active. [Performance](Performance) no longer gates native IK by distance or visibility. Gameplay/visual checks remain under testing; Denis confirmed BloodFX effects work.
+
 ## Town and vehicle improvements in 1.0.7
 
 [Towns and gas stations](New-Places-To-Explore) bring allegiance-aware station encounters, planned walls and authored scenery/spawn areas. [Parked Coyote crews](Crews-And-Vehicle-Combat) defend their buses, retaliate against wheel shots and can recover an original nearby wheel after combat. [Traffic](Patrols-And-Convoys) avoids the starting camp and uses exterior town parking routes.
