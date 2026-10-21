@@ -20,6 +20,8 @@ Foot groups can travel out from uncleared camps, visit places of interest and re
 
 Patrols are groups of faster combat vehicles. Convoys protect loot trucks with escorts and may carry cargo in their beds or trailers. Drivers follow travel routes, react to danger and can break into combat maneuvers near a target.
 
+From 1.0.9, patrol rosters can include authored trucks and buses; these are no longer excluded by the patrol vehicle-type filter. The editor accepts and counts them. Template availability, faction compatibility and your explicit group-size/spawn limits still apply. Existing saved groups keep their recorded vehicles and losses rather than rebuilding on update.
+
 Active raider camps help support traffic. Clearing them can reduce that source of patrols and convoys. Coyote groups have their own journeys and can visit places of interest.
 
 Some encounter spawns announce distant engines before you see the group. Keep listening as well as watching the road.

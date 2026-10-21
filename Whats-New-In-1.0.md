@@ -28,6 +28,10 @@ Saved choices and supported older data are retained; the tuned defaults fill mis
 
 This page highlights the release additions. [Home](Home) covers the complete 1.0 feature set, including enemy awareness, patrols, cooking and hiring. Some features remain in testing across different setups.
 
+## Authored patrol vehicles in 1.0.9
+
+[Patrol groups](Patrols-And-Convoys) now accept and count trucks and buses in their authored rosters. Existing size/availability/faction settings remain; saved groups are not rerolled. The reported one-car encounter remains unconfirmed, so this change should be checked on a newly generated group.
+
 ## Optional-mod compatibility in 1.0.8
 
 [Weapons Pack and BloodFX](Optional-Mods) now have dedicated compatibility. Weapons Pack gains matching icons/shadows/audio, burning and chainsaw-witness retreats, and triple footstep hearing range while the chainsaw is drawn. Dismemberment is disabled. BloodFX recovers its existing updater after loading; its F8 debug effect is suppressed while WW Guns compatibility is active. [Performance](Performance) no longer gates native IK by distance or visibility. Gameplay/visual checks remain under testing; Denis confirmed BloodFX effects work.
