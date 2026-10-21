@@ -23,3 +23,9 @@ Abandoned encounter cars may explode according to their vehicle setup, scatterin
 Vehicles you have sat in are protected from abandoned-patrol cleanup. Unclaimed encounter wrecks and their contents can eventually be removed, so do not treat an untouched wreck as permanent storage. See [World cleanup](World-Cleanup).
 
 For ways to stop a pursuit, see [Damaging vehicles](Melee-And-Vehicle-Damage). For attacking from your own driver's seat, see [Driving and seated combat](Driving-And-Seated-Combat).
+
+## Parked Coyote buses
+
+A parked Coyote bus can dismount its crew to defend against nearby visible mutants and other enemies. Defenders return toward the bus if they stray too far. Shooting a Coyote vehicle part, including a wheel, provokes retaliation even while you are otherwise friendly.
+
+After you leave more than 60 metres away, surviving crew can repair a damaged wheel and refit the original loose wheel nearby. Wait at least ten seconds after the hit with the vehicle stopped. They do not replace a destroyed wheel or reclaim one you have picked up or mounted elsewhere. Pending wheel recovery and temporary return orders do not survive loading a save.

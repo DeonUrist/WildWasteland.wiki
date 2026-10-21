@@ -27,3 +27,9 @@ Some encounter spawns announce distant engines before you see the group. Keep li
 Scrapyard and Coyote groups can fight when they meet. Nearby battles play out in front of you; distant battles can be resolved before you arrive, leaving an aftermath to discover.
 
 Traffic groups keep their vehicle damage, surviving crew and journey state across saving and loading. Use [Map and compass](Map-And-Compass) or [binoculars](Binoculars-And-Scouting) to choose how much you learn about distant groups.
+
+## Town visits and the starting camp
+
+Traffic can use parking beside inhabited towns. Town departures use groups matching the source faction, and vehicle routes stay outside town interiors. Patrol destinations exclude the starting camp, and planned travel routes go around it.
+
+Ordinary patrols can stop outside a location and dismount to pursue a player inside, then regroup when the engagement ends. Cargo convoys normally continue without pursuing a player into a location; direct attacks on Coyote vehicle parts still provoke defence.

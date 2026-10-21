@@ -15,3 +15,9 @@ Detailed measurement and individual optimization controls are available in Debug
 Performance features are experimental. The existence of measurements or a successful build does not guarantee a particular frame-rate improvement on your PC. Compare the same area, weather and mod setup before deciding whether a change helped.
 
 For display choices see [HUD and menus](HUD-And-Menus). For unwanted accumulation of encounter wrecks see [World cleanup](World-Cleanup).
+
+## Optional model detail
+
+Generated model-detail packs can simplify distant meshes. They are a separate optional installation; use the generator and instructions in the source repository to prepare a pack for your game assets. The release ZIP does not include one.
+
+With this feature enabled, zooming restores original model detail, and normal distance transitions occur farther away by default. Town walls retain simpler distant panels. Fog, camera visibility and world streaming still limit what you can see. More original detail while zoomed can increase rendering cost.

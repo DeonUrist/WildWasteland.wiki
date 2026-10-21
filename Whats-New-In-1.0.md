@@ -27,3 +27,9 @@ The current patch fully hides unexplored map terrain by default while keeping th
 Saved choices and supported older data are retained; the tuned defaults fill missing settings. Disable [replaced standalone plugins](Updating-And-Old-Saves), including Apocasaver, while keeping Apocasetter if you use it. Quest recordings are temporarily silent while the voice set is being completed.
 
 This page highlights the release additions. [Home](Home) covers the complete 1.0 feature set, including enemy awareness, patrols, cooking and hiring. Some features remain in testing across different setups.
+
+## Town and vehicle improvements in 1.0.7
+
+[Towns and gas stations](New-Places-To-Explore) bring allegiance-aware station encounters, planned walls and authored scenery/spawn areas. [Parked Coyote crews](Crews-And-Vehicle-Combat) defend their buses, retaliate against wheel shots and can recover an original nearby wheel after combat. [Traffic](Patrols-And-Convoys) avoids the starting camp and uses exterior town parking routes.
+
+[Optional distant model detail](Performance) supports original meshes while zooming. Nearby construction and spawning are paced, navigation preparation is spread over time, and storms prepare earlier and start farther away. Visual and performance results still vary with the world and setup.
