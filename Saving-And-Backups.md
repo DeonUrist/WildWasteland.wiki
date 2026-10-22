@@ -25,6 +25,8 @@ Deleting a save removes it from the ordinary list while retaining a recoverable 
 
 ## What belongs to a snapshot
 
+Wild Wasteland 1.0.10 fixes Windows error 1175 when publishing fog-of-war exploration files. The MP counterpart, 0.1.54 / RC18, covers personal and shared exploration. Save formats are unchanged. After an already failed transaction, reload the last good snapshot before saving again. Repeated save/overwrite and save-and-exit/reload verification remains Testing.
+
 Saving includes supported patrol/crew state, enemy knowledge, quests, exploration and other world data. Keep the complete set of companion files when moving or backing up a world. Copying only the main world file can omit mod progress.
 
 Interrupted-save recovery and previous-version backups are included. If recovery cannot finish, use the displayed recovery controls or an intact backup rather than continuing to overwrite the affected snapshot. These workflows remain under in-game testing across different setups; keep an independent backup of a valued world.

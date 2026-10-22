@@ -2,7 +2,7 @@
 
 **Wild Wasteland** expands single-player **Apocalypter** with visible characters, climbing and low crawling, more capable enemies, travelling crews and convoys, quests, cooking, dangerous weather and a named save library. Choose the features you want and learn how to use them here.
 
-[Download 1.0.9](https://github.com/DeonUrist/WildWasteland/releases/tag/v1.0.9) · [Install](Installation) · [First steps](Getting-Started) · [Settings and controls](Settings-And-Controls)
+[Download 1.0.10](https://github.com/DeonUrist/WildWasteland/releases/tag/v1.0.10) · [Install](Installation) · [First steps](Getting-Started) · [Settings and controls](Settings-And-Controls)
 
 ## Explore the features
 
@@ -71,6 +71,6 @@
 
 ## About this guide
 
-This guide describes the released **single-player 1.0 series**, including **1.0.9** authored patrol truck/bus support and the earlier optional Weapons Pack/BloodFX compatibility and native IK restoration, as of **21 October 2026**. Existing settings and keybindings survive updates, so check your own choices. Some gameplay, visual and save-recovery behavior remains under testing across different setups. Optional mods are identified on their own page; multiplayer features belong to the separate WWMP project.
+This guide describes the released **single-player 1.0 series**, including the **1.0.10** fog-save error1175 fix, **1.0.9** authored patrol truck/bus support and the earlier optional Weapons Pack/BloodFX compatibility and native IK restoration, as of **22 October 2026**. Existing settings and keybindings survive updates, so check your own choices. Some gameplay, visual and save-recovery behavior remains under testing across different setups. Optional mods are identified on their own page; multiplayer features belong to the separate WWMP project.
 
 [Feature overview](Feature-Status) · [Report a problem](https://github.com/DeonUrist/WildWasteland/issues)

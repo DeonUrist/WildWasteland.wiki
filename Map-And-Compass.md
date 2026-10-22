@@ -1,5 +1,7 @@
 # Map, compass and exploration
 
+Exploration saving in Wild Wasteland 1.0.10 (MP 0.1.54 / RC18) uses Windows-safe atomic file replacement to address error 1175. Save, overwrite and reload checks remain Testing; existing explored-map files keep their format.
+
 Exploration uncovers the map and identifies the places you visit. The strip compass and map share discovered locations and quest objectives.
 
 ## Reveal the wasteland
